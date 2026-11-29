@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:45:07.397Z",
+  "updatedAt": "2026-11-29T21:00:48.969Z",
   "jobs": [
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
@@ -566,6 +566,18 @@
       "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Twitch&job=a35acf4e-7070-40d8-b770-773404dcb6bc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8949388002"
+    },
+    {
+      "id": "e7d3fb39-e76f-4c03-9fbd-a65e5fad28a2",
+      "company": "AeroVironment",
+      "title": "Junior Software Engineer (TS/SCI w/ Poly)",
+      "location": "Jessup, MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-17",
+      "age": "12d",
+      "url": "https://applyguy.ai/jobs?company=AeroVironment&job=e7d3fb39-e76f-4c03-9fbd-a65e5fad28a2&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://avav.wd1.myworkdayjobs.com/avav/job/420-National-Business-Parkway-Jessup-MD/Junior-Software-Engineer_8322"
     },
     {
       "id": "c1059658-3f02-4f07-a877-5489ea1cd3ec",
