@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:15:12.751Z",
+  "updatedAt": "2026-11-29T18:30:06.403Z",
   "jobs": [
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
@@ -2022,18 +2022,6 @@
       "age": "59d",
       "url": "https://applyguy.ai/jobs?company=Pinterest&job=512f2455-62ed-4aee-8e03-bf43a80d4c78&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://www.pinterestcareers.com/jobs/?gh_jid=8140363"
-    },
-    {
-      "id": "cd3b1d14-71f4-4fe4-b7b0-1510cb00918b",
-      "company": "IMC",
-      "title": "Software Engineer, Early Career",
-      "location": "Chicago, IL",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-09-30",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=IMC&job=cd3b1d14-71f4-4fe4-b7b0-1510cb00918b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.eu.greenhouse.io/imc/jobs/4796143101"
     }
   ]
 }
