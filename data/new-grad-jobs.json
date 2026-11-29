@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:45:40.012Z",
+  "updatedAt": "2026-11-29T22:00:49.179Z",
   "jobs": [
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
@@ -240,6 +240,18 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Serko+Ltd&job=ec3a9a13-e7d9-4409-b9e5-1ac7971a7d7e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.workable.com/view/tja2RLmDxi4fs9WjwRwRRa/hybrid-software-engineer-1-in-seattle-at-serko-ltd"
+    },
+    {
+      "id": "60f743b9-bba3-4042-9f87-0b88f27d223d",
+      "company": "Tplink",
+      "title": "2026 Early Career Embedded Software Engineer",
+      "location": "US 10 Mauchly",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-11-24",
+      "age": "5d",
+      "url": "https://applyguy.ai/jobs?company=Tplink&job=60f743b9-bba3-4042-9f87-0b88f27d223d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://tplink.wd503.myworkdayjobs.com/External/job/US-10-Mauchly/XMLNAME-2026-Early-Career-Embedded-Software-Engineer_R26_0000000032"
     },
     {
       "id": "4b8e85b0-30c8-4b65-9b30-864c1c0f2351",
@@ -758,6 +770,18 @@
       "age": "17d",
       "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=f93f1454-e457-4749-8eed-a92582723b8b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008"
+    },
+    {
+      "id": "48338cd7-8503-4313-a838-515a539dbd06",
+      "company": "Gd Ais",
+      "title": "Platform Services Software Engineer &ndash; Entry Level sign-on & referral bonus",
+      "location": "Scottsdale, AZ",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-11-12",
+      "age": "17d",
+      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=48338cd7-8503-4313-a838-515a539dbd06&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/80580/platform-services-software-engineer-%e2%80%93-entry-level-sign-on-%26-referral-bonus/job"
     },
     {
       "id": "a8c18903-a992-45c4-9d2d-e0959562faf2",
@@ -1367,7 +1391,7 @@
       "id": "2560aa9d-5687-4c22-829a-3f4e84f73392",
       "company": "Saabusa",
       "title": "Associate Software Engineer",
-      "location": "East Syracuse, NY (Collamer)",
+      "location": "East Syracuse, NY",
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-10-30",
@@ -1592,6 +1616,18 @@
       "listingUrl": "https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/Algorithm-Developer-II---New-College-Grad--Masters---Santa-Clara--CA-_R2631924"
     },
     {
+      "id": "77df92f7-3deb-4824-9bfd-622fa941373c",
+      "company": "Gd Ais",
+      "title": "Software Engineer &ndash; Entry Level",
+      "location": "Manassas, VA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-10-26",
+      "age": "34d",
+      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=77df92f7-3deb-4824-9bfd-622fa941373c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/75277/software-engineer-%e2%80%93-entry-level/job"
+    },
+    {
       "id": "eabc1542-d688-4816-9d9e-06ec8cfadd26",
       "company": "Hntb",
       "title": "Returning New Grad Software Engineer I (For Current/Previous HNTB Interns ONLY)",
@@ -1724,6 +1760,18 @@
       "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8906750002"
     },
     {
+      "id": "54e9b910-19cc-4649-b324-0de9f8817d5f",
+      "company": "Gd Ais",
+      "title": "Entry Level Software Engineer (Spring 2027)",
+      "location": "Manassas, VA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-10-20",
+      "age": "40d",
+      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=54e9b910-19cc-4649-b324-0de9f8817d5f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/75608/entry-level-software-engineer-%28spring-2027%29/job"
+    },
+    {
       "id": "3b7a54bb-30a8-4d59-84fb-2a487d7ab0b7",
       "company": "Credence",
       "title": "Cloud Platform Engineer- Entry Level",
@@ -1770,6 +1818,18 @@
       "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Philadelphia+Corporation+for+Aging&job=f7ebb508-0882-4155-97d4-7fb2c364b3bc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4594019"
+    },
+    {
+      "id": "fef0e458-6379-4539-a7c6-c41cf50ca271",
+      "company": "Affirm",
+      "title": "Software Engineer I, Fullstack (Search)",
+      "location": "Remote, U.S.",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-10-15",
+      "age": "45d",
+      "url": "https://applyguy.ai/jobs?company=Affirm&job=fef0e458-6379-4539-a7c6-c41cf50ca271&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/affirm/jobs/8017340003"
     },
     {
       "id": "62c3f3e1-6e46-4980-9127-83135354d79c",
@@ -1926,6 +1986,18 @@
       "age": "53d",
       "url": "https://applyguy.ai/jobs?company=CACI&job=13211a10-d21e-4d33-9c80-cf62ea808102&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://caci.wd1.myworkdayjobs.com/external/job/Virginia-Beach-VA-US/Entry-Level-C--Software-Engineer_333249"
+    },
+    {
+      "id": "a4a9928b-67fd-4547-846f-b7f0b99cb111",
+      "company": "Gd Ais",
+      "title": "Embedded Software Engineer &ndash; Entry Level",
+      "location": "Bloomington, MN",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-10-07",
+      "age": "53d",
+      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=a4a9928b-67fd-4547-846f-b7f0b99cb111&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/75161/embedded-software-engineer-%e2%80%93-entry-level/job"
     },
     {
       "id": "84b7df16-971b-42f1-99ad-213d84852015",
