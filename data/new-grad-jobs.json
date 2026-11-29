@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:15:10.760Z",
+  "updatedAt": "2026-11-29T21:30:35.689Z",
   "jobs": [
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
@@ -336,6 +336,18 @@
       "age": "6d",
       "url": "https://applyguy.ai/jobs?company=webAI&job=50ae72e2-5241-47b4-9731-174150cf6658&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df"
+    },
+    {
+      "id": "0eae0794-1170-45cc-89a4-d6a4a19ad0e4",
+      "company": "Affirm",
+      "title": "Software Engineer I, Backend (Streaming Infra)",
+      "location": "Remote, U.S.",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-21",
+      "age": "8d",
+      "url": "https://applyguy.ai/jobs?company=Affirm&job=0eae0794-1170-45cc-89a4-d6a4a19ad0e4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/affirm/jobs/8201469003"
     },
     {
       "id": "6df94d00-1750-4239-a87b-a1b23206da47",
