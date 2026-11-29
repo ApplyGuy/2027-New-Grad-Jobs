@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:00:06.107Z",
+  "updatedAt": "2026-11-29T23:15:17.799Z",
   "jobs": [
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
@@ -781,6 +781,18 @@
       "posted": "2026-11-12",
       "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=48338cd7-8503-4313-a838-515a539dbd06&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/80580/platform-services-software-engineer-%e2%80%93-entry-level-sign-on-%26-referral-bonus/job"
+    },
+    {
+      "id": "5c2cfe9a-7660-4245-9a93-2a7b637769c8",
+      "company": "General Dynamics Mission Systems",
+      "title": "Platform Services Software Engineer &ndash; Entry Level sign-on & referral bonus",
+      "location": "Scottsdale, AZ",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-11-12",
+      "age": "17d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=5c2cfe9a-7660-4245-9a93-2a7b637769c8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-gdms.icims.com/jobs/80580/platform-services-software-engineer-%e2%80%93-entry-level-sign-on-%26-referral-bonus/job"
     },
     {
@@ -1628,6 +1640,18 @@
       "listingUrl": "https://careers-gdms.icims.com/jobs/75277/software-engineer-%e2%80%93-entry-level/job"
     },
     {
+      "id": "2d649494-a474-4364-a37b-02a8624aaaa7",
+      "company": "General Dynamics Mission Systems",
+      "title": "Software Engineer &ndash; Entry Level",
+      "location": "Manassas, VA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-10-26",
+      "age": "34d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=2d649494-a474-4364-a37b-02a8624aaaa7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/75277/software-engineer-%e2%80%93-entry-level/job"
+    },
+    {
       "id": "eabc1542-d688-4816-9d9e-06ec8cfadd26",
       "company": "Hntb",
       "title": "Returning New Grad Software Engineer I (For Current/Previous HNTB Interns ONLY)",
@@ -1769,6 +1793,18 @@
       "posted": "2026-10-20",
       "age": "40d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=54e9b910-19cc-4649-b324-0de9f8817d5f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/75608/entry-level-software-engineer-%28spring-2027%29/job"
+    },
+    {
+      "id": "a6db1bb9-f8e9-4f3b-938f-5fb6c7975b63",
+      "company": "General Dynamics Mission Systems",
+      "title": "Entry Level Software Engineer (Spring 2027)",
+      "location": "Manassas, VA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-10-20",
+      "age": "40d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=a6db1bb9-f8e9-4f3b-938f-5fb6c7975b63&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-gdms.icims.com/jobs/75608/entry-level-software-engineer-%28spring-2027%29/job"
     },
     {
@@ -1997,6 +2033,18 @@
       "posted": "2026-10-07",
       "age": "53d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=a4a9928b-67fd-4547-846f-b7f0b99cb111&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/75161/embedded-software-engineer-%e2%80%93-entry-level/job"
+    },
+    {
+      "id": "278b74ff-3807-42d7-a5ad-41423f10e36d",
+      "company": "General Dynamics Mission Systems",
+      "title": "Embedded Software Engineer &ndash; Entry Level",
+      "location": "Bloomington, MN",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-10-07",
+      "age": "53d",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=278b74ff-3807-42d7-a5ad-41423f10e36d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-gdms.icims.com/jobs/75161/embedded-software-engineer-%e2%80%93-entry-level/job"
     },
     {
