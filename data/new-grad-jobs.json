@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:45:06.386Z",
+  "updatedAt": "2026-11-29T17:00:06.495Z",
   "jobs": [
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
@@ -2034,18 +2034,6 @@
       "age": "60d",
       "url": "https://applyguy.ai/jobs?company=IMC&job=cd3b1d14-71f4-4fe4-b7b0-1510cb00918b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.eu.greenhouse.io/imc/jobs/4796143101"
-    },
-    {
-      "id": "506c80da-f642-499e-98c2-e4bd2ca84251",
-      "company": "JSL Technologies Inc.",
-      "title": "Entry Level Software Engineer",
-      "location": "Port Hueneme, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-09-30",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=JSL+Technologies+Inc.&job=506c80da-f642-499e-98c2-e4bd2ca84251&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548662"
     }
   ]
 }
