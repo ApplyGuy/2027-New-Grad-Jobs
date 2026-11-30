@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:10:20.745Z",
+  "updatedAt": "2026-11-30T04:15:17.896Z",
   "jobs": [
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
@@ -1159,18 +1159,6 @@
       "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Springfield/Jr-Data-Engineer_R0175096"
     },
     {
-      "id": "86195822-1d80-4836-b387-484c2b646092",
-      "company": "Kyndryl",
-      "title": "Early Career Consult Program - Associate Data Engineer",
-      "location": "Dallas (USDALFRI) Frisco AI HUB",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-09",
-      "age": "21d",
-      "url": "https://applyguy.ai/jobs?company=Kyndryl&job=86195822-1d80-4836-b387-484c2b646092&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://kyndryl.wd5.myworkdayjobs.com/kyndrylearlycareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Data-Engineer_R-66870-1"
-    },
-    {
       "id": "b40b14be-d79c-4e72-b696-56f4d494dcbf",
       "company": "Peraton",
       "title": "Junior Software Engineer (AWS Cloud Services)",
@@ -1904,6 +1892,18 @@
       "listingUrl": "https://careers-gdms.icims.com/jobs/75608/entry-level-software-engineer-%28spring-2027%29/job"
     },
     {
+      "id": "4f8758f2-999f-409b-851f-19018d5f99df",
+      "company": "Quora",
+      "title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
+      "location": "Remote, U.S.",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-10-20",
+      "age": "41d",
+      "url": "https://applyguy.ai/jobs?company=Quora&job=4f8758f2-999f-409b-851f-19018d5f99df&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52"
+    },
+    {
       "id": "3b7a54bb-30a8-4d59-84fb-2a487d7ab0b7",
       "company": "Credence",
       "title": "Cloud Platform Engineer- Entry Level",
@@ -1974,6 +1974,18 @@
       "age": "46d",
       "url": "https://applyguy.ai/jobs?company=Ascendanalytics&job=62c3f3e1-6e46-4980-9127-83135354d79c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://ascendanalytics.bamboohr.com/careers/42"
+    },
+    {
+      "id": "8597578a-6837-41e8-99d3-d10d77e26912",
+      "company": "Quora",
+      "title": "Machine Learning Engineer, New Grad - Quora (Remote)",
+      "location": "Remote, U.S.",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-10-15",
+      "age": "46d",
+      "url": "https://applyguy.ai/jobs?company=Quora&job=8597578a-6837-41e8-99d3-d10d77e26912&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://jobs.ashbyhq.com/quora/40659fe7-545e-4b08-b6d7-2567b18b9ed3"
     },
     {
       "id": "8703eabc-5fa5-42db-9786-dfc9a33fd321",
