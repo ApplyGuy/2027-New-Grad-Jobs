@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:30:37.969Z",
+  "updatedAt": "2026-11-30T01:45:09.135Z",
   "jobs": [
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
@@ -457,6 +457,18 @@
       "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Formlabs&job=ac523264-70e7-47ec-81e1-10910e61986a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093"
+    },
+    {
+      "id": "23f6208d-0e52-41cb-8987-4f315c837518",
+      "company": "Highmarkhealth",
+      "title": "Associate Software Engineer",
+      "location": "PA Working at Home Pennsylvania",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-19",
+      "age": "11d",
+      "url": "https://applyguy.ai/jobs?company=Highmarkhealth&job=23f6208d-0e52-41cb-8987-4f315c837518&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J288021-1"
     },
     {
       "id": "9d460b0a-54e0-40cb-9542-d65d2c6c756b",
@@ -1075,6 +1087,18 @@
       "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Springfield/Jr-Data-Engineer_R0175096"
     },
     {
+      "id": "1653cd15-d1b4-4984-9005-98167805b911",
+      "company": "Kyndryl",
+      "title": "Early Career Consult Program - Associate Data Engineer",
+      "location": "Dallas (USDALFRI) Frisco AI HUB",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-11-09",
+      "age": "21d",
+      "url": "https://applyguy.ai/jobs?company=Kyndryl&job=1653cd15-d1b4-4984-9005-98167805b911&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://kyndryl.wd5.myworkdayjobs.com/kyndrylprofessionalcareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Data-Engineer_R-66870"
+    },
+    {
       "id": "b40b14be-d79c-4e72-b696-56f4d494dcbf",
       "company": "Peraton",
       "title": "Junior Software Engineer (AWS Cloud Services)",
@@ -1133,6 +1157,18 @@
       "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Chewy&job=196db239-3368-4576-9f5f-781ab8647f08&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://chewy.wd5.myworkdayjobs.com/external/job/Boston-MA/Software-Engineer-I_R31431"
+    },
+    {
+      "id": "b134a460-6a4d-4ebf-b5f4-93c0fe2402bd",
+      "company": "Jorieai",
+      "title": "Software Engineer I",
+      "location": "Illinois",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-06",
+      "age": "24d",
+      "url": "https://applyguy.ai/jobs?company=Jorieai&job=b134a460-6a4d-4ebf-b5f4-93c0fe2402bd&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://jorieai.bamboohr.com/careers/165"
     },
     {
       "id": "eb52706c-00ef-48bd-9611-6ee568f4fcc3",
