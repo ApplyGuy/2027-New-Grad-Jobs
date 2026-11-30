@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:05:06.446Z",
+  "updatedAt": "2026-11-30T08:20:04.871Z",
   "jobs": [
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
@@ -192,30 +192,6 @@
       "age": "6d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=49188e27-3425-452d-84ad-f043df816d74&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-PR-AGUADILLA-110--Rd-110-N-Km-288--RD110/Software-Engineer-I--Hybrid---Aguadilla--PR-_01890334"
-    },
-    {
-      "id": "411ce7f4-5c0c-4e52-b528-4ac08f73e564",
-      "company": "RTX",
-      "title": "Software Engineer I (E2DVA-P1-1)",
-      "location": "Sterling, VA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-24",
-      "age": "6d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=411ce7f4-5c0c-4e52-b528-4ac08f73e564&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--E2DVA-P1-1-_01888039"
-    },
-    {
-      "id": "1a4db7c9-7132-44af-a7f8-fbd6ad9acd36",
-      "company": "RTX",
-      "title": "Software Engineer I (E2DNY-P1-1)",
-      "location": "Binghamton, NY",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-24",
-      "age": "6d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=1a4db7c9-7132-44af-a7f8-fbd6ad9acd36&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-NY-BINGHAMTON-288--31-Lewis-Rd--LEWIS/Software-Engineer-I--E2DNY-P1-1-_01888023"
     },
     {
       "id": "a1c78da4-fce8-4725-b191-652df36558e3",
