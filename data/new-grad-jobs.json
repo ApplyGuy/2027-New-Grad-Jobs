@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-11-30T20:00:05.713Z",
+  "updatedAt": "2026-11-30T20:15:07.733Z",
   "jobs": [
+    {
+      "id": "a56b16eb-dee2-4198-9b95-c6be8554d57b",
+      "company": "RTX",
+      "title": "Full Stack Software Engineer I (Onsite)",
+      "location": "San Diego, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=a56b16eb-dee2-4198-9b95-c6be8554d57b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-SAN-DIEGO-SD1--8650-Balboa-Ave--SAN-ANTONIO-BLDG/Full-Stack-Software-Engineer-I--Onsite-_01881492"
+    },
+    {
+      "id": "59047d19-ab68-4974-8898-09e6f2d1c256",
+      "company": "RTX",
+      "title": "Embedded Security Software Engineer I (Onsite)",
+      "location": "Tucson, AZ",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-30",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=59047d19-ab68-4974-8898-09e6f2d1c256&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-800--1151-E-Hermans-Rd--BLDG-800/Embedded-Security-Software-Engineer-I--Onsite-_01881370"
+    },
     {
       "id": "d69ca0e4-b695-4a45-a951-744421bb3220",
       "company": "Veradigm",
@@ -180,18 +204,6 @@
       "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Pae&job=667abf65-f4b3-4812-a2f6-d194e55cad46&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0176224"
-    },
-    {
-      "id": "49188e27-3425-452d-84ad-f043df816d74",
-      "company": "RTX",
-      "title": "Software Engineer I (Hybrid - Aguadilla, PR)",
-      "location": "Aguadilla, PR",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-24",
-      "age": "6d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=49188e27-3425-452d-84ad-f043df816d74&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-PR-AGUADILLA-110--Rd-110-N-Km-288--RD110/Software-Engineer-I--Hybrid---Aguadilla--PR-_01890334"
     },
     {
       "id": "a1c78da4-fce8-4725-b191-652df36558e3",
@@ -1195,18 +1207,6 @@
       "listingUrl": "https://chewy.wd5.myworkdayjobs.com/external/job/Boston-MA/Software-Engineer-I--Full-Stack--Promotions_R31442"
     },
     {
-      "id": "196db239-3368-4576-9f5f-781ab8647f08",
-      "company": "Chewy",
-      "title": "Software Engineer I",
-      "location": "Boston, MA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-06",
-      "age": "24d",
-      "url": "https://applyguy.ai/jobs?company=Chewy&job=196db239-3368-4576-9f5f-781ab8647f08&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://chewy.wd5.myworkdayjobs.com/external/job/Boston-MA/Software-Engineer-I_R31431"
-    },
-    {
       "id": "b134a460-6a4d-4ebf-b5f4-93c0fe2402bd",
       "company": "Jorieai",
       "title": "Software Engineer I",
@@ -1805,18 +1805,6 @@
       "age": "39d",
       "url": "https://applyguy.ai/jobs?company=Palantir+Technologies&job=349ddc0b-5eb8-4daa-80c4-676d4ed3657b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7"
-    },
-    {
-      "id": "d24be80e-3315-43b9-b444-9fa06c83be2e",
-      "company": "RTX",
-      "title": "Embedded Software Developer I  (Onsite)",
-      "location": "El Segundo, CA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-10-22",
-      "age": "39d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=d24be80e-3315-43b9-b444-9fa06c83be2e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Embedded-Software-Developer-I---Onsite-_01880909"
     },
     {
       "id": "1a8be1f5-9113-4cb8-ab21-8ccfd76363d6",
