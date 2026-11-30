@@ -4,6 +4,13 @@
 
 A continuously verified list of **2027 New Grad software engineering jobs**, **entry-level software engineer jobs**, and early-career developer roles in the United States. Listings come directly from employer career pages and are maintained by [Apply Guy](https://applyguy.ai/?utm_source=github&utm_medium=repository&utm_campaign=new-grad-jobs).
 
+> [!IMPORTANT]
+> 📱 **Get a push notification the moment a new New Grad role is posted.** [Download Apply Guy for iPhone →](https://apps.apple.com/us/app/apply-guy/id6839440154)
+>
+> Pick your categories (software, AI/ML, product, quant, finance, and more) and get one instant alert per batch of new postings. No account needed.
+>
+> [![Download Apply Guy on the App Store](https://img.shields.io/badge/App_Store-Get_instant_job_alerts-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/apply-guy/id6839440154)
+
 > [!TIP]
 > **Bring new-grad jobs to your Discord.** [Connect your channel →](https://applyguy.ai/community-feeds?feed=new-grad&utm_source=github&utm_medium=repository&utm_campaign=new-grad-jobs)
 >
@@ -17,7 +24,7 @@ A continuously verified list of **2027 New Grad software engineering jobs**, **e
 
 - **192** active U.S. software roles posted within the last **60 days**
 - **81** explicitly labeled New Grad / university graduate / early career
-- Last refresh: **Nov 29, 2026, 10:45 PM PST**
+- Last refresh: **Nov 29, 2026, 11:00 PM PST**
 - Machine-readable feed: [data/new-grad-jobs.json](data/new-grad-jobs.json)
 
 Listings with the orange **Apply Guy** button support one-click apply through [Apply Guy](https://applyguy.ai/new-grad?utm_source=github&utm_medium=repository&utm_campaign=new-grad-jobs). Blue **View** buttons open the employer's career site directly.
