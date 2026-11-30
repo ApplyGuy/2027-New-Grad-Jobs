@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:00:05.737Z",
+  "updatedAt": "2026-11-30T17:15:05.921Z",
   "jobs": [
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
@@ -2237,42 +2237,6 @@
       "age": "56d",
       "url": "https://applyguy.ai/jobs?company=Iqvia&job=7fc3183c-8ff4-4580-8a18-5aec9228e429&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Batesville-Indiana-United-States/MedTech-Field-Service-Software-Tech-Entry-level---Batesville--IN_R1572568"
-    },
-    {
-      "id": "8a04a03f-0345-428b-b6da-e3aa237b9d47",
-      "company": "Pinterest",
-      "title": "University Grad Software Engineer 2027 (USA)",
-      "location": "Remote, U.S.",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-01",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Pinterest&job=8a04a03f-0345-428b-b6da-e3aa237b9d47&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://www.pinterestcareers.com/jobs/?gh_jid=7838591"
-    },
-    {
-      "id": "39c0381d-0d9f-48f6-a69e-ff104b2e5d93",
-      "company": "Pinterest",
-      "title": "Master's University Grad Machine Learning Engineer 2027 (USA)",
-      "location": "San Francisco, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-01",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Pinterest&job=39c0381d-0d9f-48f6-a69e-ff104b2e5d93&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://www.pinterestcareers.com/jobs/?gh_jid=8140219"
-    },
-    {
-      "id": "512f2455-62ed-4aee-8e03-bf43a80d4c78",
-      "company": "Pinterest",
-      "title": "PhD University Grad Machine Learning Engineer (USA)",
-      "location": "San Francisco, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-01",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Pinterest&job=512f2455-62ed-4aee-8e03-bf43a80d4c78&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://www.pinterestcareers.com/jobs/?gh_jid=8140363"
     }
   ]
 }
