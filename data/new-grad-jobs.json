@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T02:00:45.456Z",
+  "updatedAt": "2026-11-30T02:15:57.050Z",
   "jobs": [
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
@@ -221,7 +221,7 @@
       "id": "c7889160-d9c9-4604-8175-ced1693f4814",
       "company": "Serko Ltd",
       "title": "Software Engineer 1",
-      "location": "Washington",
+      "location": "Washington, PA",
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-24",
