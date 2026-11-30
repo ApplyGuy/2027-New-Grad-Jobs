@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:15:12.984Z",
+  "updatedAt": "2026-11-30T19:30:07.289Z",
   "jobs": [
     {
       "id": "d69ca0e4-b695-4a45-a951-744421bb3220",
@@ -156,18 +156,6 @@
       "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Boeing&job=d3e62c68-22c4-4e97-86e2-28c7d11c4cec&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---El-Segundo-CA/Associate-Software-Engineer-Developer_JR2026527316"
-    },
-    {
-      "id": "7b5496fd-3148-481f-b596-8f0b5e74db4e",
-      "company": "Cox",
-      "title": "Software Engineer I  - 13851",
-      "location": "Atlanta, GA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-24",
-      "age": "6d",
-      "url": "https://applyguy.ai/jobs?company=Cox&job=7b5496fd-3148-481f-b596-8f0b5e74db4e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://cox.wd1.myworkdayjobs.com/cox_external_career_site_1/job/Atlanta-GA/Software-Engineer-I----13851_R202684592-1"
     },
     {
       "id": "3669db57-a8c1-4e28-94db-7b1590b188f9",
