@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:15:09.242Z",
+  "updatedAt": "2026-11-30T06:30:12.686Z",
   "jobs": [
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
@@ -72,6 +72,18 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Parallel+Web+Systems&job=1a7cd59b-e91e-4aec-9e5e-08742896d5fc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c"
+    },
+    {
+      "id": "f2ed72cf-9812-4b1f-ac4e-36c14a8fe309",
+      "company": "Usaa",
+      "title": "Software Engineer I",
+      "location": "Plano Legacy",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-25",
+      "age": "5d",
+      "url": "https://applyguy.ai/jobs?company=Usaa&job=f2ed72cf-9812-4b1f-ac4e-36c14a8fe309&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/Plano-Legacy/Software-Engineer-I_R0122824"
     },
     {
       "id": "ab1ca117-d1a9-44ee-9198-6842ab8bb097",
