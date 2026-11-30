@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:00:31.361Z",
+  "updatedAt": "2026-11-30T07:15:12.621Z",
   "jobs": [
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
@@ -1421,19 +1421,6 @@
       "age": "27d",
       "url": "https://applyguy.ai/jobs?company=SambaNova+Systems&job=c6c15d25-c05d-4aca-b999-c84e2492df48&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004"
-    },
-    {
-      "id": "custom:google:109116638069957318",
-      "company": "Google",
-      "title": "Software Engineer II, Early Career",
-      "location": "Multiple U.S. locations",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-02",
-      "age": "28d",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/109116638069957318-software-engineer-ii-early-career",
-      "listingUrl": "https://www.google.com/about/careers/applications/jobs/results/109116638069957318-software-engineer-ii-early-career",
-      "applySupported": false
     },
     {
       "id": "00b0fcb0-c058-4958-a0e5-cef1794061ea",
