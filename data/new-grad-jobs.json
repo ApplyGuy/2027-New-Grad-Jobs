@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:00:08.934Z",
+  "updatedAt": "2026-12-01T01:15:06.670Z",
   "jobs": [
     {
       "id": "22218cbc-a175-4bee-af70-c916777a4d2c",
@@ -12,6 +12,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=22218cbc-a175-4bee-af70-c916777a4d2c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1"
+    },
+    {
+      "id": "055e83a6-71fb-4750-b3da-2878925f274f",
+      "company": "Meyer Distributing",
+      "title": "Junior Full Stack Developer",
+      "location": "Indianapolis, IN",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-30",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Meyer+Distributing&job=055e83a6-71fb-4750-b3da-2878925f274f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129"
     },
     {
       "id": "a56b16eb-dee2-4198-9b95-c6be8554d57b",
