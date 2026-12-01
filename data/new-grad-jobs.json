@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:05:06.400Z",
+  "updatedAt": "2026-12-01T02:15:12.919Z",
   "jobs": [
     {
       "id": "22218cbc-a175-4bee-af70-c916777a4d2c",
@@ -24,6 +24,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Meyer+Distributing&job=055e83a6-71fb-4750-b3da-2878925f274f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129"
+    },
+    {
+      "id": "b1a02f23-1b6e-42f6-a88f-92487391530a",
+      "company": "RTX",
+      "title": "Software Engineer I (Onsite)",
+      "location": "Cedar Rapids, IA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-30",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=b1a02f23-1b6e-42f6-a88f-92487391530a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149"
     },
     {
       "id": "a56b16eb-dee2-4198-9b95-c6be8554d57b",
@@ -650,18 +662,6 @@
       "age": "13d",
       "url": "https://applyguy.ai/jobs?company=Quickenloans&job=7da3e9ab-204b-45e9-8873-1fb2d959bab6&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083877"
-    },
-    {
-      "id": "810774ac-d24d-4ef5-a001-c3071c4f77b7",
-      "company": "RTX",
-      "title": "Software Engineer I (Onsite)",
-      "location": "Cedar Rapids, IA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-18",
-      "age": "13d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=810774ac-d24d-4ef5-a001-c3071c4f77b7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-124--400-Collins-Rd-NE--BLDG-124/Software-Engineer-I--Onsite-_01889952"
     },
     {
       "id": "5b64be3d-1b6c-467c-9b72-7cc4a0b40b3e",
