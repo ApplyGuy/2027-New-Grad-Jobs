@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:30:07.198Z",
+  "updatedAt": "2026-12-01T23:40:07.252Z",
   "jobs": [
     {
       "id": "918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5",
@@ -1231,18 +1231,6 @@
       "listingUrl": "https://careers-peraton.icims.com/jobs/173227/junior-software-engineer-%28aws-cloud-services%29/job"
     },
     {
-      "id": "8e393c79-5c58-4f97-9525-c1da68604eb3",
-      "company": "Shield",
-      "title": "Software Engineer I - Internal Tools (New Grad) - R6052",
-      "location": "Seattle, WA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-07",
-      "age": "24d",
-      "url": "https://applyguy.ai/jobs?company=Shield&job=8e393c79-5c58-4f97-9525-c1da68604eb3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://jobs.ashbyhq.com/shield/986a26e9-0597-4402-85ee-0f05a6012902"
-    },
-    {
       "id": "1268a5e8-04d3-491c-b50c-0f105c79b9dd",
       "company": "ASM",
       "title": "Software Engineer - Early Career",
@@ -1337,6 +1325,18 @@
       "age": "26d",
       "url": "https://applyguy.ai/jobs?company=StubHub&job=59b88b37-788a-4279-a252-1fbe5e72d747&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101"
+    },
+    {
+      "id": "3bcfa991-f4ab-4e6a-baf2-dd8471549654",
+      "company": "The Hartford",
+      "title": "Associate Software Engineer - Tech Catalyst Program (All Locations)",
+      "location": "Hartford, CT",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-05",
+      "age": "26d",
+      "url": "https://applyguy.ai/jobs?company=The+Hartford&job=3bcfa991-f4ab-4e6a-baf2-dd8471549654&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Hartford-CT/Associate-Software-Engineer---Tech-Catalyst-Program--All-Locations-_R2627074"
     },
     {
       "id": "449976de-4007-4dd9-8353-42bfd1fd8916",
