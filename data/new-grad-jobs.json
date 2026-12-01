@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:00:08.351Z",
+  "updatedAt": "2026-12-01T19:10:05.226Z",
   "jobs": [
     {
       "id": "a1183af5-4137-48a7-9f4c-84cb00c65212",
@@ -36,6 +36,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Sparksoft+Corporation&job=4600597b-ee57-4da6-b281-459b934f0f75&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007"
+    },
+    {
+      "id": "5e7ac56d-d505-4dac-8c7e-7b7c37c6a772",
+      "company": "Verkada",
+      "title": "Embedded Software Engineer - University Graduate 2027",
+      "location": "San Mateo, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Verkada&job=5e7ac56d-d505-4dac-8c7e-7b7c37c6a772&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/verkada/jobs/5298961007"
     },
     {
       "id": "22218cbc-a175-4bee-af70-c916777a4d2c",
