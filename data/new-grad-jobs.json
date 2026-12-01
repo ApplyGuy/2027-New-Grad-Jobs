@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:50:16.057Z",
+  "updatedAt": "2026-12-01T23:00:11.665Z",
   "jobs": [
     {
       "id": "918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5",
@@ -36,19 +36,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Intuitive+Research+and+Technology+Corporation+%28INTUITIVE%C2%AE%29&job=71efa85e-1d2d-44ea-af5f-cff7d6955fc7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168"
-    },
-    {
-      "id": "custom:microsoft:03d65b2b10e701c197e7",
-      "company": "Microsoft",
-      "title": "Software Engineering - Commercial Engineering & AI (CEAI)",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-01",
-      "age": "Today",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556914839",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556914839",
-      "applySupported": false
     },
     {
       "id": "4600597b-ee57-4da6-b281-459b934f0f75",
