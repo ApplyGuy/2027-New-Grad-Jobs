@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-01T16:30:07.355Z",
+  "updatedAt": "2026-12-01T16:40:05.129Z",
   "jobs": [
+    {
+      "id": "a1183af5-4137-48a7-9f4c-84cb00c65212",
+      "company": "Gruve",
+      "title": "Junior Full Stack Developer",
+      "location": "Remote, U.S.",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Gruve&job=a1183af5-4137-48a7-9f4c-84cb00c65212&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://gruve.ai/careers/?gh_jid=5496553008"
+    },
     {
       "id": "ce96d44b-b584-4e68-b58d-738e41fabaa3",
       "company": "Infleqtion",
