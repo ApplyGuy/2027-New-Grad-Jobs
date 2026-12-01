@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:50:17.750Z",
+  "updatedAt": "2026-12-01T03:05:09.319Z",
   "jobs": [
     {
       "id": "22218cbc-a175-4bee-af70-c916777a4d2c",
@@ -372,30 +372,6 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=M1+Technology&job=65a80b58-8c9a-4f2e-82c1-473783fb1bf0&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://m1technology.com/careers?gh_jid=4510473009"
-    },
-    {
-      "id": "127d149e-6448-4af7-93b3-f314d51c1724",
-      "company": "Snc",
-      "title": "Software Engineer I",
-      "location": "Lone Tree, CO",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-23",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=Snc&job=127d149e-6448-4af7-93b3-f314d51c1724&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031455"
-    },
-    {
-      "id": "01f8827e-d31e-4134-8359-2dc9724d7f67",
-      "company": "Snc",
-      "title": "Software Engineer I (Current Military Fellows Only)",
-      "location": "Southern Pines, NC",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-23",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=Snc&job=01f8827e-d31e-4134-8359-2dc9724d7f67&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Southern-Pines-NC/Software-Engineer-I--Current-Military-Fellows-Only-_R0031452-1"
     },
     {
       "id": "50ae72e2-5241-47b4-9731-174150cf6658",
@@ -830,6 +806,18 @@
       "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=9e0977c6-8bbb-4d4f-aeef-b8fe4a412360&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527"
+    },
+    {
+      "id": "09af8bbe-5702-4e8a-9e20-366dcdd7a657",
+      "company": "Snc",
+      "title": "Software Engineer I",
+      "location": "Lone Tree, CO",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-13",
+      "age": "18d",
+      "url": "https://applyguy.ai/jobs?company=Snc&job=09af8bbe-5702-4e8a-9e20-366dcdd7a657&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031292"
     },
     {
       "id": "cd7cbcd1-dc23-4b8f-98fe-d9ebbb951c7a",
