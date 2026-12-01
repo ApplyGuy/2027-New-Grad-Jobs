@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:10:07.590Z",
+  "updatedAt": "2026-12-01T20:20:04.678Z",
   "jobs": [
     {
       "id": "918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5",
@@ -120,6 +120,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=b1a02f23-1b6e-42f6-a88f-92487391530a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149"
+    },
+    {
+      "id": "59047d19-ab68-4974-8898-09e6f2d1c256",
+      "company": "RTX",
+      "title": "Embedded Security Software Engineer I (Onsite)",
+      "location": "Tucson, AZ",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-30",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=59047d19-ab68-4974-8898-09e6f2d1c256&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-800--1151-E-Hermans-Rd--BLDG-800/Embedded-Security-Software-Engineer-I--Onsite-_01881370"
     },
     {
       "id": "1ab1c959-242c-47dd-8817-8666bde2ac8e",
