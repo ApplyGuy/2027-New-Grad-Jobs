@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T03:50:08.368Z",
+  "updatedAt": "2026-12-01T04:25:07.815Z",
   "jobs": [
     {
       "id": "22218cbc-a175-4bee-af70-c916777a4d2c",
@@ -14,7 +14,7 @@
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1"
     },
     {
-      "id": "f79c24fa-35df-4312-9f3f-cd2e22e96692",
+      "id": "4380e5a9-3511-40cc-8603-e403a8479e06",
       "company": "Marvell",
       "title": "Software/Firmware Engineer - Early Career (Dec 2026/Jan 2027 Start)",
       "location": "Santa Clara, CA",
@@ -22,8 +22,8 @@
       "matchKind": "explicit",
       "posted": "2026-11-30",
       "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=Marvell&job=f79c24fa-35df-4312-9f3f-cd2e22e96692&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933"
+      "url": "https://applyguy.ai/jobs?company=Marvell&job=4380e5a9-3511-40cc-8603-e403a8479e06&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2"
     },
     {
       "id": "055e83a6-71fb-4750-b3da-2878925f274f",
@@ -36,6 +36,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Meyer+Distributing&job=055e83a6-71fb-4750-b3da-2878925f274f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129"
+    },
+    {
+      "id": "9d49a272-11a4-43e9-8528-fcf5ff024ced",
+      "company": "NVIDIA",
+      "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
+      "location": "Santa Clara, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-11-30",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=9d49a272-11a4-43e9-8528-fcf5ff024ced&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
     },
     {
       "id": "b1a02f23-1b6e-42f6-a88f-92487391530a",
