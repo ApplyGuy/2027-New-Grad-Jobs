@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:10:07.111Z",
+  "updatedAt": "2026-12-01T23:20:05.102Z",
   "jobs": [
     {
       "id": "918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5",
@@ -1913,18 +1913,6 @@
       "age": "41d",
       "url": "https://applyguy.ai/jobs?company=Twitch&job=9eac2dfb-758c-4612-b619-544bd45cea9a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8906750002"
-    },
-    {
-      "id": "a6db1bb9-f8e9-4f3b-938f-5fb6c7975b63",
-      "company": "General Dynamics Mission Systems",
-      "title": "Entry Level Software Engineer (Spring 2027)",
-      "location": "Manassas, VA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-20",
-      "age": "42d",
-      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=a6db1bb9-f8e9-4f3b-938f-5fb6c7975b63&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://careers-gdms.icims.com/jobs/75608/entry-level-software-engineer-%28spring-2027%29/job"
     },
     {
       "id": "4f8758f2-999f-409b-851f-19018d5f99df",
