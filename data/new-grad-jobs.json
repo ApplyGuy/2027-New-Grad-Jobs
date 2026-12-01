@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:05:08.380Z",
+  "updatedAt": "2026-12-01T00:25:15.063Z",
   "jobs": [
     {
       "id": "22218cbc-a175-4bee-af70-c916777a4d2c",
@@ -36,6 +36,30 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=59047d19-ab68-4974-8898-09e6f2d1c256&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-800--1151-E-Hermans-Rd--BLDG-800/Embedded-Security-Software-Engineer-I--Onsite-_01881370"
+    },
+    {
+      "id": "1ab1c959-242c-47dd-8817-8666bde2ac8e",
+      "company": "Starfish",
+      "title": "Entry Level Software Engineer",
+      "location": "Huntsville, AL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-11-30",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Starfish&job=1ab1c959-242c-47dd-8817-8666bde2ac8e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://starfish.wd501.myworkdayjobs.com/careers/job/Huntsville-AL/Entry-Level-Software-Engineer_R2232"
+    },
+    {
+      "id": "48c66ce6-777a-40c8-9717-1f10ac728034",
+      "company": "Thinkbrg",
+      "title": "Junior Software Engineer",
+      "location": "Chicago, IL",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-30",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Thinkbrg&job=48c66ce6-777a-40c8-9717-1f10ac728034&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://thinkbrg.wd5.myworkdayjobs.com/brg_external_career_site/job/Chicago-IL/Junior-Software-Engineer_JR101279"
     },
     {
       "id": "d69ca0e4-b695-4a45-a951-744421bb3220",
