@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:50:05.192Z",
+  "updatedAt": "2026-12-01T09:00:04.910Z",
   "jobs": [
     {
       "id": "22218cbc-a175-4bee-af70-c916777a4d2c",
@@ -432,18 +432,6 @@
       "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Boeing&job=9a49fa61-c579-4425-82b1-5b071f8e010d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382"
-    },
-    {
-      "id": "6df94d00-1750-4239-a87b-a1b23206da47",
-      "company": "Boeing",
-      "title": "Entry-Level Software Engineer–Test & Verification",
-      "location": "Tinker AFB, OK",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-20",
-      "age": "11d",
-      "url": "https://applyguy.ai/jobs?company=Boeing&job=6df94d00-1750-4239-a87b-a1b23206da47&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tinker-AFB-OK/Entry-Level-Software-Engineer-Test---Verification_JR2026523081"
     },
     {
       "id": "c424b317-8841-4943-8fb8-5755e6c7e0f1",
@@ -975,18 +963,6 @@
       "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Bask+Health&job=4678eba5-5085-421a-a7a1-9754bd034e87&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.workable.com/view/aAqxSxgnFjA3Lc1h8Cv1dB/remote-software-engineer%2C-early-career-in-united-states-at-bask-health"
-    },
-    {
-      "id": "7c2897b8-b173-4d85-8909-8460aa62732c",
-      "company": "Boeing",
-      "title": "Associate Software Engineer",
-      "location": "Multiple U.S. locations",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-11",
-      "age": "20d",
-      "url": "https://applyguy.ai/jobs?company=Boeing&job=7c2897b8-b173-4d85-8909-8460aa62732c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Albuquerque-NM/Associate-Software-Engineer_JR2026528420-1"
     },
     {
       "id": "388a45fc-6d91-4804-8675-6c0f3850a0fc",
