@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:40:20.528Z",
+  "updatedAt": "2026-12-01T18:50:08.486Z",
   "jobs": [
     {
       "id": "a1183af5-4137-48a7-9f4c-84cb00c65212",
@@ -24,6 +24,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Infleqtion&job=8d559019-e732-4d5f-af02-a3f70a0f7f27&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.workable.com/view/x3eRFgGx3R9oqicKyEJQr9/hybrid-associate-machine-learning-engineer-in-chicago-at-infleqtion"
+    },
+    {
+      "id": "4600597b-ee57-4da6-b281-459b934f0f75",
+      "company": "Sparksoft Corporation",
+      "title": "Junior Software Engineer",
+      "location": "Columbia, MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Sparksoft+Corporation&job=4600597b-ee57-4da6-b281-459b934f0f75&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007"
     },
     {
       "id": "22218cbc-a175-4bee-af70-c916777a4d2c",
