@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-01T16:10:10.172Z",
+  "updatedAt": "2026-12-01T16:20:06.127Z",
   "jobs": [
+    {
+      "id": "ce96d44b-b584-4e68-b58d-738e41fabaa3",
+      "company": "Infleqtion",
+      "title": "Associate Machine Learning Engineer",
+      "location": "Chicago, IL",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-01",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Infleqtion&job=ce96d44b-b584-4e68-b58d-738e41fabaa3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://apply.workable.com/j/F1497F18F3"
+    },
     {
       "id": "22218cbc-a175-4bee-af70-c916777a4d2c",
       "company": "Leidos",
