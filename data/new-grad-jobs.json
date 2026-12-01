@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T03:40:07.726Z",
+  "updatedAt": "2026-12-01T03:50:08.368Z",
   "jobs": [
     {
       "id": "22218cbc-a175-4bee-af70-c916777a4d2c",
@@ -1565,6 +1565,18 @@
       "age": "33d",
       "url": "https://applyguy.ai/jobs?company=Costar&job=2a78b327-42f7-4beb-ba26-016e94fc0f99&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://costar.wd1.myworkdayjobs.com/costarcareers/job/US-VA-Arlington/Software-Engineer-I--C--NET-_R40234"
+    },
+    {
+      "id": "38193204-f09a-45a1-b354-694cc9fe2b4e",
+      "company": "Leidos",
+      "title": "Jr Software Developer",
+      "location": "Eagan, MN",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-10-29",
+      "age": "33d",
+      "url": "https://applyguy.ai/jobs?company=Leidos&job=38193204-f09a-45a1-b354-694cc9fe2b4e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Eagan-MN/Jr-Software-Developer_R-00195855"
     },
     {
       "id": "bdc1aa6e-8d9f-4307-b947-4b701492c2a2",
