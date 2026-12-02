@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-02T07:40:05.716Z",
+  "updatedAt": "2026-12-02T07:50:05.493Z",
   "jobs": [
+    {
+      "id": "5e24df24-c84b-4229-acfd-9414bad07cb6",
+      "company": "Affirm",
+      "title": "Software Engineer I, Fullstack (Disputes Platform)",
+      "location": "Remote, U.S.",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Affirm&job=5e24df24-c84b-4229-acfd-9414bad07cb6&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/affirm/jobs/8221921003"
+    },
     {
       "id": "custom:microsoft:25dae0737b280d944110",
       "company": "Microsoft",
