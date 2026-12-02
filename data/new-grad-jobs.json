@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-02T02:00:05.361Z",
+  "updatedAt": "2026-12-02T02:10:09.970Z",
   "jobs": [
-    {
-      "id": "918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5",
-      "company": "AST SpaceMobile",
-      "title": "ATE Associate Software Engineer",
-      "location": "Midland, TX",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-01",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=AST+SpaceMobile&job=918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://ast-science.com/company/careers/?gh_jid=4758334005"
-    },
     {
       "id": "8d559019-e732-4d5f-af02-a3f70a0f7f27",
       "company": "Infleqtion",
