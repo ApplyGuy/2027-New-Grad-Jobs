@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T01:30:05.280Z",
+  "updatedAt": "2026-12-02T01:40:04.788Z",
   "jobs": [
     {
       "id": "918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5",
@@ -205,6 +205,18 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Veradigm&job=d69ca0e4-b695-4a45-a951-744421bb3220&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://veradigm.wd12.myworkdayjobs.com/vr/job/Raleigh-NC/Associate-Software-Engineer_JR11219"
+    },
+    {
+      "id": "8330be4c-1227-4680-a595-b0f146b09768",
+      "company": "Rivet Industries",
+      "title": "Software Engineer, XR Team (New Grads)",
+      "location": "Bellevue, WA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-11-29",
+      "age": "3d",
+      "url": "https://applyguy.ai/jobs?company=Rivet+Industries&job=8330be4c-1227-4680-a595-b0f146b09768&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df"
     },
     {
       "id": "9bb12c0f-6316-4f02-845c-5ad34a9051a0",
