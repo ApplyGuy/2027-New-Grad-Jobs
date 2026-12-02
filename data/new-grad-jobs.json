@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:10:05.224Z",
+  "updatedAt": "2026-12-02T17:20:11.163Z",
   "jobs": [
     {
       "id": "5e24df24-c84b-4229-acfd-9414bad07cb6",
@@ -23,6 +23,18 @@
       "posted": "2026-12-02",
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=d706c0cd-0c1f-4716-8bc4-097d117ac295&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/84313/software-engineer-%e2%80%93-entry-level/job"
+    },
+    {
+      "id": "036057d3-f200-411f-b5e0-d5e791a227a8",
+      "company": "General Dynamics Mission Systems",
+      "title": "Software Engineer &ndash; Entry Level",
+      "location": "Huntsville, AL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=036057d3-f200-411f-b5e0-d5e791a227a8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-gdms.icims.com/jobs/84313/software-engineer-%e2%80%93-entry-level/job"
     },
     {
