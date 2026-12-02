@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:40:06.255Z",
+  "updatedAt": "2026-12-02T22:50:05.188Z",
   "jobs": [
     {
       "id": "5e24df24-c84b-4229-acfd-9414bad07cb6",
@@ -1349,18 +1349,6 @@
       "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Csiweb&job=2484e81e-7343-4644-b571-77faa77a037c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://csiweb.wd1.myworkdayjobs.com/csi_careers/job/Paducah-KY-Corporate/Software-Engineer-I---C--NET---Hybrid---Paducah--KY_R-100739"
-    },
-    {
-      "id": "c18bb249-f588-4f7a-a8a4-e03d1675ac85",
-      "company": "Pae",
-      "title": "Jr. Data Engineer",
-      "location": "Springfield, VA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-10",
-      "age": "22d",
-      "url": "https://applyguy.ai/jobs?company=Pae&job=c18bb249-f588-4f7a-a8a4-e03d1675ac85&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Springfield/Jr-Data-Engineer_R0175096"
     },
     {
       "id": "6f7f05d5-9868-4aad-b082-977fb7e3aa17",
