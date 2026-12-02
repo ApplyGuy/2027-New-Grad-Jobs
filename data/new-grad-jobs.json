@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:10:04.592Z",
+  "updatedAt": "2026-12-02T19:20:05.081Z",
   "jobs": [
     {
       "id": "5e24df24-c84b-4229-acfd-9414bad07cb6",
@@ -1073,18 +1073,6 @@
       "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=37538e7f-0215-4fdb-9a07-3aeb3dbb7204&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606"
-    },
-    {
-      "id": "90881b66-7296-41a4-ada0-b15b63deeb8f",
-      "company": "SpaceX",
-      "title": "New Graduate Engineer, Aerospace Software (Starfall)",
-      "location": "Hawthorne, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-12",
-      "age": "20d",
-      "url": "https://applyguy.ai/jobs?company=SpaceX&job=90881b66-7296-41a4-ada0-b15b63deeb8f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002"
     },
     {
       "id": "custom:amazon:a3207ea071dd1e98d26a",
