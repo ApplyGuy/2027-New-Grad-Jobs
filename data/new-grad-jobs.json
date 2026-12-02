@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:10:05.810Z",
+  "updatedAt": "2026-12-02T16:20:08.243Z",
   "jobs": [
     {
       "id": "5e24df24-c84b-4229-acfd-9414bad07cb6",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Affirm&job=5e24df24-c84b-4229-acfd-9414bad07cb6&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/affirm/jobs/8221921003"
+    },
+    {
+      "id": "d706c0cd-0c1f-4716-8bc4-097d117ac295",
+      "company": "Gd Ais",
+      "title": "Software Engineer &ndash; Entry Level",
+      "location": "Huntsville, AL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=d706c0cd-0c1f-4716-8bc4-097d117ac295&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/84313/software-engineer-%e2%80%93-entry-level/job"
     },
     {
       "id": "8d559019-e732-4d5f-af02-a3f70a0f7f27",
