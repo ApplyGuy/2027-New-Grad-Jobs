@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:30:05.098Z",
+  "updatedAt": "2026-12-02T19:40:11.147Z",
   "jobs": [
     {
       "id": "5e24df24-c84b-4229-acfd-9414bad07cb6",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Affirm&job=5e24df24-c84b-4229-acfd-9414bad07cb6&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/affirm/jobs/8221921003"
+    },
+    {
+      "id": "caaabde4-ecf0-49dd-834c-45c1b14e9529",
+      "company": "Blackrock",
+      "title": "Associate Data Engineer, Data Management – Data Office",
+      "location": "New York",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Blackrock&job=caaabde4-ecf0-49dd-834c-45c1b14e9529&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/NY7---50-Hudson-Yards-New-York/Associate-Data-Engineer--Data-Management---Data-Office_R266266"
     },
     {
       "id": "d706c0cd-0c1f-4716-8bc4-097d117ac295",
