@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:50:09.465Z",
+  "updatedAt": "2026-12-02T03:00:28.748Z",
   "jobs": [
     {
       "id": "8d559019-e732-4d5f-af02-a3f70a0f7f27",
@@ -480,6 +480,18 @@
       "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Wonder&job=bc4371ac-ad29-49da-8b3f-06416234a922&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://wonder.wd1.myworkdayjobs.com/WG/job/Spyce/Associate-Software-Engineer--Robotics_JR101475"
+    },
+    {
+      "id": "7b6f6f03-538d-45fd-8a38-42f00d81b36c",
+      "company": "Wsrb",
+      "title": "Software Engineer I",
+      "location": "Washington",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-23",
+      "age": "9d",
+      "url": "https://applyguy.ai/jobs?company=Wsrb&job=7b6f6f03-538d-45fd-8a38-42f00d81b36c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://wsrb.bamboohr.com/careers/25"
     },
     {
       "id": "0eae0794-1170-45cc-89a4-d6a4a19ad0e4",
