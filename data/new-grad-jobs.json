@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T20:20:04.901Z",
+  "updatedAt": "2026-12-02T20:30:06.338Z",
   "jobs": [
     {
       "id": "5e24df24-c84b-4229-acfd-9414bad07cb6",
@@ -74,6 +74,42 @@
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
       "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
       "applySupported": false
+    },
+    {
+      "id": "e585a0d1-5daf-447c-aaa2-87674c46268d",
+      "company": "RTX",
+      "title": "Software Engineer I (Hybrid - Aguadilla, PR)",
+      "location": "Aguadilla, PR",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=e585a0d1-5daf-447c-aaa2-87674c46268d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-PR-AGUADILLA-110--Rd-110-N-Km-288--RD110/Software-Engineer-I--Hybrid---Aguadilla--PR-_01892653"
+    },
+    {
+      "id": "dfc2da48-02bf-49c9-aeb7-15ba364d9466",
+      "company": "RTX",
+      "title": "Associate Software Engineer I – CDS / Engine System Software - Onsite",
+      "location": "East Hartford, CT",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=dfc2da48-02bf-49c9-aeb7-15ba364d9466&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098"
+    },
+    {
+      "id": "5a8d87b2-9e93-4de2-961a-9d14471cc48c",
+      "company": "RTX",
+      "title": "Software Engineer I (Onsite)",
+      "location": "West Valley City, UT",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=5a8d87b2-9e93-4de2-961a-9d14471cc48c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-UT-WEST-VALLEY-CITY-338--1127--1128-w-2400-S--BLDG-338/Software-Engineer-I--Onsite-_01875568"
     },
     {
       "id": "8d559019-e732-4d5f-af02-a3f70a0f7f27",
@@ -219,18 +255,6 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=b1a02f23-1b6e-42f6-a88f-92487391530a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149"
-    },
-    {
-      "id": "59047d19-ab68-4974-8898-09e6f2d1c256",
-      "company": "RTX",
-      "title": "Embedded Security Software Engineer I (Onsite)",
-      "location": "Tucson, AZ",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-30",
-      "age": "2d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=59047d19-ab68-4974-8898-09e6f2d1c256&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-800--1151-E-Hermans-Rd--BLDG-800/Embedded-Security-Software-Engineer-I--Onsite-_01881370"
     },
     {
       "id": "1ab1c959-242c-47dd-8817-8666bde2ac8e",
@@ -1414,6 +1438,18 @@
       "listingUrl": "https://priceline.wd1.myworkdayjobs.com/priceline/job/New-York/Associate-Software-Engineer_R5911"
     },
     {
+      "id": "02ecb29b-9992-42f0-993d-f69e908403e5",
+      "company": "RTX",
+      "title": "Embedded Software Engineer I (Hybrid - Aguadilla, PR)",
+      "location": "Aguadilla, PR",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-05",
+      "age": "27d",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=02ecb29b-9992-42f0-993d-f69e908403e5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-PR-AGUADILLA-110--Rd-110-N-Km-288--RD110/Software-Engineer-I--Hybrid---Aguadilla--PR-_01887705"
+    },
+    {
       "id": "59b88b37-788a-4279-a252-1fbe5e72d747",
       "company": "StubHub",
       "title": "Software Engineer I (New Grad) - Consumer Experience",
@@ -2120,6 +2156,18 @@
       "age": "48d",
       "url": "https://applyguy.ai/jobs?company=SirenOpt&job=8703eabc-5fa5-42db-9786-dfc9a33fd321&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/sirenopt/jobs/4452002009"
+    },
+    {
+      "id": "286fee4b-85a6-4dd2-a8f3-d7afe06e1cef",
+      "company": "Southeast Consolidators Inc",
+      "title": "Junior Software Developer",
+      "location": "Ellenwood, GA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-10-15",
+      "age": "48d",
+      "url": "https://applyguy.ai/jobs?company=Southeast+Consolidators+Inc&job=286fee4b-85a6-4dd2-a8f3-d7afe06e1cef&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4575930"
     },
     {
       "id": "265754fa-6d05-4dc2-a93c-cd599f96ed33",
