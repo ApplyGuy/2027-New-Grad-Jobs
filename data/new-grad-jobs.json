@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:10:06.170Z",
+  "updatedAt": "2026-12-03T18:25:10.145Z",
   "jobs": [
     {
       "id": "4c1622d9-988c-41d4-8c1b-adc187b3004d",
@@ -384,18 +384,6 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=b1a02f23-1b6e-42f6-a88f-92487391530a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149"
-    },
-    {
-      "id": "48c66ce6-777a-40c8-9717-1f10ac728034",
-      "company": "Thinkbrg",
-      "title": "Junior Software Engineer",
-      "location": "Chicago, IL",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-30",
-      "age": "3d",
-      "url": "https://applyguy.ai/jobs?company=Thinkbrg&job=48c66ce6-777a-40c8-9717-1f10ac728034&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://thinkbrg.wd5.myworkdayjobs.com/brg_external_career_site/job/Chicago-IL/Junior-Software-Engineer_JR101279"
     },
     {
       "id": "d69ca0e4-b695-4a45-a951-744421bb3220",
