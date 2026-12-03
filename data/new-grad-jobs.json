@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:50:05.202Z",
+  "updatedAt": "2026-12-03T17:00:07.256Z",
   "jobs": [
     {
       "id": "4c1622d9-988c-41d4-8c1b-adc187b3004d",
@@ -132,32 +132,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
-    },
-    {
-      "id": "custom:microsoft:6d6c90f7032131386171",
-      "company": "Microsoft",
-      "title": "Software Engineer IDNA",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "1d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
-      "applySupported": false
-    },
-    {
-      "id": "custom:microsoft:25dae0737b280d944110",
-      "company": "Microsoft",
-      "title": "Software Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "1d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "applySupported": false
     },
     {
       "id": "53746e77-ff5f-48a0-8d9a-ea477c715942",
@@ -940,18 +914,6 @@
       "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Kira&job=10d9e5b3-78ca-4963-a9e9-0f988e62e888&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7"
-    },
-    {
-      "id": "a0cbcbe8-2319-4853-80cf-f3724cde0f68",
-      "company": "Northwesternmutual",
-      "title": "Software Engineer I",
-      "location": "Milwaukee, WI Corporate",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-18",
-      "age": "15d",
-      "url": "https://applyguy.ai/jobs?company=Northwesternmutual&job=a0cbcbe8-2319-4853-80cf-f3724cde0f68&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Software-Engineer-I_JR-46395-1"
     },
     {
       "id": "7da3e9ab-204b-45e9-8873-1fb2d959bab6",
