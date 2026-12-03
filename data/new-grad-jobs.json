@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:50:05.674Z",
+  "updatedAt": "2026-12-03T21:00:09.142Z",
   "jobs": [
     {
       "id": "5ca39604-fdaa-4190-b587-d12a7580bdf8",
@@ -156,32 +156,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
-    },
-    {
-      "id": "custom:microsoft:6d6c90f7032131386171",
-      "company": "Microsoft",
-      "title": "Software Engineer IDNA",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "1d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
-      "applySupported": false
-    },
-    {
-      "id": "custom:microsoft:25dae0737b280d944110",
-      "company": "Microsoft",
-      "title": "Software Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "1d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "applySupported": false
     },
     {
       "id": "53746e77-ff5f-48a0-8d9a-ea477c715942",
@@ -1012,18 +986,6 @@
       "age": "16d",
       "url": "https://applyguy.ai/jobs?company=Relativity+Space&job=fe846b19-54fa-445b-90af-9fbdad78f706&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boards.greenhouse.io/relativity/jobs/8949325002?gh_jid=8949325002"
-    },
-    {
-      "id": "65669682-ee1e-473b-ac55-ea198f7637ef",
-      "company": "AeroVironment",
-      "title": "Associate Software Engineer",
-      "location": "Moorpark, CA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-16",
-      "age": "17d",
-      "url": "https://applyguy.ai/jobs?company=AeroVironment&job=65669682-ee1e-473b-ac55-ea198f7637ef&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://avav.wd1.myworkdayjobs.com/avav/job/Moorpark-CA/Associate-Software-Engineer_9016"
     },
     {
       "id": "d2facbaf-a198-409f-9a95-b1180f2b9f46",
