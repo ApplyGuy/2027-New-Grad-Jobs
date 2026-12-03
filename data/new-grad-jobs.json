@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:50:06.030Z",
+  "updatedAt": "2026-12-03T06:05:34.601Z",
   "jobs": [
     {
       "id": "4c1622d9-988c-41d4-8c1b-adc187b3004d",
@@ -146,18 +146,6 @@
       "listingUrl": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300"
     },
     {
-      "id": "c1a7808e-78a5-4fa3-bb5b-9e04b16c3f5f",
-      "company": "Northrop Grumman",
-      "title": "2027 Associate Software Engineer/Software Engineer",
-      "location": "Melbourne, FL",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=c1a7808e-78a5-4fa3-bb5b-9e04b16c3f5f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Florida-Melbourne/XMLNAME-2027-Associate-Software-Engineer-Software-Engineer_R10245233"
-    },
-    {
       "id": "ff7e2383-e864-4193-923e-bed678cedab8",
       "company": "Northrop Grumman",
       "title": "2027 Associate Software Engineer - San Diego CA",
@@ -180,6 +168,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=d3788f3a-3f4c-4531-a64a-748836f14f1d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843"
+    },
+    {
+      "id": "c1a7808e-78a5-4fa3-bb5b-9e04b16c3f5f",
+      "company": "Northrop Grumman",
+      "title": "2027 Associate Software Engineer/Software Engineer",
+      "location": "Melbourne, FL",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=c1a7808e-78a5-4fa3-bb5b-9e04b16c3f5f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Florida-Melbourne/XMLNAME-2027-Associate-Software-Engineer-Software-Engineer_R10245233"
     },
     {
       "id": "e585a0d1-5daf-447c-aaa2-87674c46268d",
@@ -240,6 +240,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=U.S.+Bank&job=5df9abb9-bcf0-42bc-b05b-9d14d2825e22&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Chicago-IL/Software-engineer-1---AI-ML-Engineer--Generative-AI-_2026-0027055"
+    },
+    {
+      "id": "9a566cdb-3b27-4c4f-9c1c-c8d78075ca5d",
+      "company": "Wexinc",
+      "title": "Software Development Engineer 1",
+      "location": "Portland, ME",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Wexinc&job=9a566cdb-3b27-4c4f-9c1c-c8d78075ca5d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://wexinc.wd5.myworkdayjobs.com/wexinc/job/Portland-ME/Software-Development-Engineer-1_R23233"
     },
     {
       "id": "8d559019-e732-4d5f-af02-a3f70a0f7f27",
