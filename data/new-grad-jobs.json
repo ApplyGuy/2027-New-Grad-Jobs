@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-03T01:10:05.175Z",
+  "updatedAt": "2026-12-03T01:20:05.912Z",
   "jobs": [
+    {
+      "id": "4c1622d9-988c-41d4-8c1b-adc187b3004d",
+      "company": "Adobe",
+      "title": "2027 University Graduate - Machine Learning Engineer",
+      "location": "San Jose, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-02",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Adobe&job=4c1622d9-988c-41d4-8c1b-adc187b3004d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575"
+    },
     {
       "id": "5e24df24-c84b-4229-acfd-9414bad07cb6",
       "company": "Affirm",
