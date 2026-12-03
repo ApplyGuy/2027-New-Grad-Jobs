@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-03T19:10:07.961Z",
+  "updatedAt": "2026-12-03T19:20:06.756Z",
   "jobs": [
+    {
+      "id": "5ca39604-fdaa-4190-b587-d12a7580bdf8",
+      "company": "Bcbst",
+      "title": "Associate Data Engineer I",
+      "location": "Remote, U.S.",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Bcbst&job=5ca39604-fdaa-4190-b587-d12a7580bdf8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187"
+    },
+    {
+      "id": "d9beae8a-db21-41e4-9573-ea489acd3759",
+      "company": "Visa",
+      "title": "Associate Data Engineer",
+      "location": "Foster City, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-03",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Visa&job=d9beae8a-db21-41e4-9573-ea489acd3759&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://visa.wd5.myworkdayjobs.com/visa/job/US---Foster-City-CA/Associate-Data-Engineer_REF089618W"
+    },
     {
       "id": "4c1622d9-988c-41d4-8c1b-adc187b3004d",
       "company": "Adobe",
@@ -1829,18 +1853,6 @@
       "age": "35d",
       "url": "https://applyguy.ai/jobs?company=Tsc&job=27486e1a-f062-44c7-aa01-41299db69665&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896"
-    },
-    {
-      "id": "de42505e-b669-448f-9062-bb95865207d1",
-      "company": "Boeing",
-      "title": "Entry-Level F-15 Flight Test Data Engineer",
-      "location": "Eglin AFB, FL",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-28",
-      "age": "36d",
-      "url": "https://applyguy.ai/jobs?company=Boeing&job=de42505e-b669-448f-9062-bb95865207d1&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_recall/job/USA---Eglin-AFB-FL/Entry-Level-F-15-Flight-Test-Data-Engineer_JR2026506850-3"
     },
     {
       "id": "3d1f7bf1-3d8d-4976-bca0-3f47e8149ad4",
