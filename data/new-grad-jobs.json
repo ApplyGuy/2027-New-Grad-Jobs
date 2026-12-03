@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:40:05.342Z",
+  "updatedAt": "2026-12-03T19:50:06.459Z",
   "jobs": [
     {
       "id": "5ca39604-fdaa-4190-b587-d12a7580bdf8",
@@ -156,6 +156,32 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
+    },
+    {
+      "id": "custom:microsoft:6d6c90f7032131386171",
+      "company": "Microsoft",
+      "title": "Software Engineer IDNA",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "1d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
+      "applySupported": false
+    },
+    {
+      "id": "custom:microsoft:25dae0737b280d944110",
+      "company": "Microsoft",
+      "title": "Software Engineer",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "1d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "applySupported": false
     },
     {
       "id": "53746e77-ff5f-48a0-8d9a-ea477c715942",
@@ -1601,18 +1627,6 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Captivation+Software&job=82b5ff1a-1291-4ca5-90ae-3a0257e90909&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/captivation/jobs/5473266008"
-    },
-    {
-      "id": "5462bcd6-bd51-46b5-98f1-20c232e123ec",
-      "company": "Parsons",
-      "title": "Software Engineer I - Top Secret",
-      "location": "Remote, U.S.",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-04",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=Parsons&job=5462bcd6-bd51-46b5-98f1-20c232e123ec&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://parsons.wd5.myworkdayjobs.com/Search/job/US---Remote-Any-Location/Software-Engineer-I---Top-Secret_R188151"
     },
     {
       "id": "28571bdf-0ff9-4260-a4de-35eb36588c60",
