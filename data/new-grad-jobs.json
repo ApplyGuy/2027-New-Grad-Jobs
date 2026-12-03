@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:10:08.043Z",
+  "updatedAt": "2026-12-03T21:20:07.836Z",
   "jobs": [
     {
       "id": "5ca39604-fdaa-4190-b587-d12a7580bdf8",
@@ -831,18 +831,6 @@
       "listingUrl": "https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093"
     },
     {
-      "id": "23f6208d-0e52-41cb-8987-4f315c837518",
-      "company": "Highmarkhealth",
-      "title": "Associate Software Engineer",
-      "location": "PA Working at Home Pennsylvania",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-19",
-      "age": "14d",
-      "url": "https://applyguy.ai/jobs?company=Highmarkhealth&job=23f6208d-0e52-41cb-8987-4f315c837518&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J288021-1"
-    },
-    {
       "id": "9d460b0a-54e0-40cb-9542-d65d2c6c756b",
       "company": "Hpe",
       "title": "Systems / Software Engineer I Graduate",
@@ -877,18 +865,6 @@
       "age": "14d",
       "url": "https://applyguy.ai/jobs?company=Themis+Insight&job=a76d77c4-61f4-4f47-928f-830c1e5e4935&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://themis-insight.breezy.hr/p/95e32cca797f-software-engineer-1-3-data"
-    },
-    {
-      "id": "27c79d44-4a84-4815-b8fb-b0b5d787f1f0",
-      "company": "U.S. Bank",
-      "title": "Software Engineer 1 – Full-stack, Generative AI, Cloud",
-      "location": "Hopkins, MN",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-19",
-      "age": "14d",
-      "url": "https://applyguy.ai/jobs?company=U.S.+Bank&job=27c79d44-4a84-4815-b8fb-b0b5d787f1f0&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Hopkins-MN/Software-Engineer-1---Full-stack--Generative-AI--Cloud_2026-0032031"
     },
     {
       "id": "custom:amazon:7fa8c5c978dbc33b20fc",
