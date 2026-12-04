@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:40:05.950Z",
+  "updatedAt": "2026-12-04T20:50:13.925Z",
   "jobs": [
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -24,6 +24,19 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Comcast&job=75e83e81-69db-4c6e-9521-5ce3e6d99884&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162"
+    },
+    {
+      "id": "custom:microsoft:442e8d5dab9a4b94b597",
+      "company": "Microsoft",
+      "title": "Software Engineer- CTJ - POLY",
+      "location": "MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "Today",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+      "applySupported": false
     },
     {
       "id": "0665f1ef-b0a8-4d50-a186-467d09e06a64",
@@ -264,6 +277,19 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
+    },
+    {
+      "id": "custom:microsoft:25dae0737b280d944110",
+      "company": "Microsoft",
+      "title": "Software Engineer",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "2d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "applySupported": false
     },
     {
       "id": "53746e77-ff5f-48a0-8d9a-ea477c715942",
@@ -2344,18 +2370,6 @@
       "age": "59d",
       "url": "https://applyguy.ai/jobs?company=Sparksoft+Corporation&job=d3adc955-b9ba-45e2-8daf-cb64ab892fe4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5257361007"
-    },
-    {
-      "id": "4d1395bc-4785-4673-be31-225affebf552",
-      "company": "ID.me",
-      "title": "Software Development Engineer II – Life Hub (Super App) (New Grad / Early Career)",
-      "location": "Mountain View, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-05",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=ID.me&job=4d1395bc-4785-4673-be31-225affebf552&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/idme/jobs/8011095003"
     }
   ]
 }
