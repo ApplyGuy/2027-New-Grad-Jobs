@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:20:18.229Z",
+  "updatedAt": "2026-12-04T23:30:06.153Z",
   "jobs": [
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -50,6 +50,18 @@
       "listingUrl": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162"
     },
     {
+      "id": "6b954ed6-a9d9-40f9-a4c3-af4f00070b8b",
+      "company": "Dover",
+      "title": "Associate Data Engineer",
+      "location": "Watertown, MA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Dover&job=6b954ed6-a9d9-40f9-a4c3-af4f00070b8b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://dover.wd103.myworkdayjobs.com/Dover/job/Watertown-Massachusetts-USA/Associate-Data-Engineer_JR103603"
+    },
+    {
       "id": "91facc32-b508-4808-a069-ab25884f8fde",
       "company": "Generalmotors",
       "title": "Software Engineer AV HIL Platform and Services (Early Career)",
@@ -72,19 +84,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
-    },
-    {
-      "id": "custom:microsoft:442e8d5dab9a4b94b597",
-      "company": "Microsoft",
-      "title": "Software Engineer- CTJ - POLY",
-      "location": "MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "Today",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "applySupported": false
     },
     {
       "id": "6f4f9df8-3016-45a1-8a2d-37715a0dd0af",
@@ -337,19 +336,6 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
-    },
-    {
-      "id": "custom:microsoft:25dae0737b280d944110",
-      "company": "Microsoft",
-      "title": "Software Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "2d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "applySupported": false
     },
     {
       "id": "ff7e2383-e864-4193-923e-bed678cedab8",
