@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:25:07.767Z",
+  "updatedAt": "2026-12-04T08:40:05.435Z",
   "jobs": [
     {
       "id": "5ca39604-fdaa-4190-b587-d12a7580bdf8",
@@ -228,6 +228,19 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
+    },
+    {
+      "id": "custom:microsoft:25dae0737b280d944110",
+      "company": "Microsoft",
+      "title": "Software Engineer",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "2d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "applySupported": false
     },
     {
       "id": "53746e77-ff5f-48a0-8d9a-ea477c715942",
@@ -1217,18 +1230,6 @@
       "listingUrl": "https://job-boards.greenhouse.io/edmentum/jobs/6255572004"
     },
     {
-      "id": "4c90151e-da8d-466b-b3ee-12c50382b6ad",
-      "company": "RTX",
-      "title": "Software Engineer I (Onsite)",
-      "location": "Cedar Rapids, IA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-11",
-      "age": "23d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=4c90151e-da8d-466b-b3ee-12c50382b6ad&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214"
-    },
-    {
       "id": "a863da16-1e5b-46e8-b4bc-88eabdb35585",
       "company": "Salesforce",
       "title": "Software Engineering AMTS (College Grad)",
@@ -1480,18 +1481,6 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Priceline&job=add09e27-0922-4568-bc6b-8e50969633fb&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://priceline.wd1.myworkdayjobs.com/priceline/job/New-York/Associate-Software-Engineer_R5911"
-    },
-    {
-      "id": "02ecb29b-9992-42f0-993d-f69e908403e5",
-      "company": "RTX",
-      "title": "Embedded Software Engineer I (Hybrid - Aguadilla, PR)",
-      "location": "Aguadilla, PR",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-05",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=02ecb29b-9992-42f0-993d-f69e908403e5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-PR-AGUADILLA-110--Rd-110-N-Km-288--RD110/Software-Engineer-I--Hybrid---Aguadilla--PR-_01887705"
     },
     {
       "id": "59b88b37-788a-4279-a252-1fbe5e72d747",
