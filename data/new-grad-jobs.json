@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:10:09.537Z",
+  "updatedAt": "2026-12-04T03:20:07.369Z",
   "jobs": [
     {
       "id": "5ca39604-fdaa-4190-b587-d12a7580bdf8",
@@ -60,6 +60,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Roche&job=80e1066e-61a3-49b6-bcc0-c159b2c5c2aa&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Boston/Software-Engineer-I_202611-129668"
+    },
+    {
+      "id": "a951b407-7f72-4765-af71-c1374227a2c8",
+      "company": "U.S. Bank",
+      "title": "Software Engineer 1 (Java, Spring Boot, APIs)",
+      "location": "Hopkins, MN",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-03",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=U.S.+Bank&job=a951b407-7f72-4765-af71-c1374227a2c8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Hopkins-MN/Software-Engineer-1---Java-Spring-Boot-Developer_2026-0028523"
     },
     {
       "id": "d9beae8a-db21-41e4-9573-ea489acd3759",
