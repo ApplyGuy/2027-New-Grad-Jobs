@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:50:22.948Z",
+  "updatedAt": "2026-12-04T19:05:12.376Z",
   "jobs": [
     {
       "id": "75e83e81-69db-4c6e-9521-5ce3e6d99884",
@@ -468,18 +468,6 @@
       "age": "4d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=a7db34d9-f7ad-41d3-b0cf-f7376b93efe7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
-    },
-    {
-      "id": "d69ca0e4-b695-4a45-a951-744421bb3220",
-      "company": "Veradigm",
-      "title": "Associate Software Engineer",
-      "location": "Raleigh, NC",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-30",
-      "age": "4d",
-      "url": "https://applyguy.ai/jobs?company=Veradigm&job=d69ca0e4-b695-4a45-a951-744421bb3220&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://veradigm.wd12.myworkdayjobs.com/vr/job/Raleigh-NC/Associate-Software-Engineer_JR11219"
     },
     {
       "id": "8330be4c-1227-4680-a595-b0f146b09768",
