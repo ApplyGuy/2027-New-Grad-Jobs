@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:10:07.278Z",
+  "updatedAt": "2026-12-04T19:20:22.524Z",
   "jobs": [
     {
       "id": "75e83e81-69db-4c6e-9521-5ce3e6d99884",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Comcast&job=75e83e81-69db-4c6e-9521-5ce3e6d99884&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162"
+    },
+    {
+      "id": "0665f1ef-b0a8-4d50-a186-467d09e06a64",
+      "company": "Twitch",
+      "title": "Software Engineer I, Ads",
+      "location": "San Francisco, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Twitch&job=0665f1ef-b0a8-4d50-a186-467d09e06a64&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8971865002"
     },
     {
       "id": "5ca39604-fdaa-4190-b587-d12a7580bdf8",
@@ -240,6 +252,19 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
+    },
+    {
+      "id": "custom:microsoft:25dae0737b280d944110",
+      "company": "Microsoft",
+      "title": "Software Engineer",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "2d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "applySupported": false
     },
     {
       "id": "53746e77-ff5f-48a0-8d9a-ea477c715942",
