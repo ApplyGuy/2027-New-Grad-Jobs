@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:02:29.110Z",
+  "updatedAt": "2026-12-04T22:10:11.581Z",
   "jobs": [
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -48,6 +48,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Generalmotors&job=91facc32-b508-4808-a069-ab25884f8fde&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139"
+    },
+    {
+      "id": "25661e86-3517-46ef-82d4-78c11387721a",
+      "company": "Leidos",
+      "title": "Junior Software Engineer",
+      "location": "Maryland",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
     },
     {
       "id": "0665f1ef-b0a8-4d50-a186-467d09e06a64",
@@ -1468,6 +1480,18 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=ISN+IGM&job=6316c502-f4c4-4f51-8138-26e440f81ce3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/applications/jobs/6250513004"
+    },
+    {
+      "id": "b970822f-2621-46ac-9ad6-6b97dc729477",
+      "company": "Leidos",
+      "title": "Entry Level Software Tester",
+      "location": "Huntsville, AL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-11-05",
+      "age": "29d",
+      "url": "https://applyguy.ai/jobs?company=Leidos&job=b970822f-2621-46ac-9ad6-6b97dc729477&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Huntsville-AL/Entry-Level-Software-Tester_R-00196288"
     },
     {
       "id": "add09e27-0922-4568-bc6b-8e50969633fb",
