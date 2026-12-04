@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:00:05.858Z",
+  "updatedAt": "2026-12-04T09:10:08.350Z",
   "jobs": [
     {
       "id": "5ca39604-fdaa-4190-b587-d12a7580bdf8",
@@ -768,18 +768,6 @@
       "age": "13d",
       "url": "https://applyguy.ai/jobs?company=Affirm&job=0eae0794-1170-45cc-89a4-d6a4a19ad0e4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/affirm/jobs/8201469003"
-    },
-    {
-      "id": "9a49fa61-c579-4425-82b1-5b071f8e010d",
-      "company": "Boeing",
-      "title": "Entry-Level Software Engineer–Developer",
-      "location": "Richardson, TX",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-20",
-      "age": "14d",
-      "url": "https://applyguy.ai/jobs?company=Boeing&job=9a49fa61-c579-4425-82b1-5b071f8e010d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382"
     },
     {
       "id": "c424b317-8841-4943-8fb8-5755e6c7e0f1",
