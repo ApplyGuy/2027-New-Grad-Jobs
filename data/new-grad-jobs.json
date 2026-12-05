@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:50:08.947Z",
+  "updatedAt": "2026-12-05T05:10:11.813Z",
   "jobs": [
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -120,6 +120,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Nike&job=6f4f9df8-3016-45a1-8a2d-37715a0dd0af&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392"
+    },
+    {
+      "id": "c9070d99-61cb-46d2-8871-853011221f8d",
+      "company": "Northwesternmutual",
+      "title": "Associate Software Engineer",
+      "location": "Milwaukee, WI Corporate",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Northwesternmutual&job=c9070d99-61cb-46d2-8871-853011221f8d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Associate-Software-Engineer_JR-46340"
     },
     {
       "id": "d8d8356c-c84d-4186-8dcf-0b0b63e20fe6",
