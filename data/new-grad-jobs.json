@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:35:10.180Z",
+  "updatedAt": "2026-12-05T01:40:06.209Z",
   "jobs": [
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -12,6 +12,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Affirm&job=e99f3751-eb45-42a2-8693-107fa517dc9d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
+    },
+    {
+      "id": "3bf1be64-852b-401a-872b-2e74e1d335ec",
+      "company": "Amat",
+      "title": "Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA)",
+      "location": "Santa Clara, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-04",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Amat&job=3bf1be64-852b-401a-872b-2e74e1d335ec&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1"
     },
     {
       "id": "e995c99d-2df5-4a34-bca3-5f1fde2db2e7",
@@ -84,6 +96,19 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
+    },
+    {
+      "id": "custom:microsoft:442e8d5dab9a4b94b597",
+      "company": "Microsoft",
+      "title": "Software Engineer- CTJ - POLY",
+      "location": "MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "1d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+      "applySupported": false
     },
     {
       "id": "6f4f9df8-3016-45a1-8a2d-37715a0dd0af",
@@ -336,6 +361,19 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
+    },
+    {
+      "id": "custom:microsoft:25dae0737b280d944110",
+      "company": "Microsoft",
+      "title": "Software Engineer",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "3d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "applySupported": false
     },
     {
       "id": "ff7e2383-e864-4193-923e-bed678cedab8",
@@ -2044,18 +2082,6 @@
       "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Palantir+Technologies&job=349ddc0b-5eb8-4daa-80c4-676d4ed3657b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7"
-    },
-    {
-      "id": "1a8be1f5-9113-4cb8-ab21-8ccfd76363d6",
-      "company": "Amat",
-      "title": "Global Software Support Engineer II New College Grad- Master's (Phoenix, AZ)",
-      "location": "Phoenix, AZ",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-21",
-      "age": "45d",
-      "url": "https://applyguy.ai/jobs?company=Amat&job=1a8be1f5-9113-4cb8-ab21-8ccfd76363d6&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://amat.wd1.myworkdayjobs.com/external/job/PhoenixAZ/Global-Software-Support-Engineer-III----E3-_R2631569"
     },
     {
       "id": "40aa3264-3910-4214-b500-e8708387d313",
