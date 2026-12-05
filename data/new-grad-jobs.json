@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:00:08.836Z",
+  "updatedAt": "2026-12-05T13:10:05.127Z",
   "jobs": [
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -2416,18 +2416,6 @@
       "age": "59d",
       "url": "https://applyguy.ai/jobs?company=Sierraspace&job=5486d342-2bb7-4050-85d9-5e11f3e264ff&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://sierraspace.wd1.myworkdayjobs.com/sierra_space_external_career_site/job/Centennial-CO/Software-Engineer-I---Ground-Software_R26393-1"
-    },
-    {
-      "id": "d3adc955-b9ba-45e2-8daf-cb64ab892fe4",
-      "company": "Sparksoft Corporation",
-      "title": "Jr. Full Stack Developer",
-      "location": "Remote, U.S.",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-10-06",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Sparksoft+Corporation&job=d3adc955-b9ba-45e2-8daf-cb64ab892fe4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5257361007"
     }
   ]
 }
