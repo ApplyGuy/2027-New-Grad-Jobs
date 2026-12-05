@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:50:14.571Z",
+  "updatedAt": "2026-12-05T14:05:10.406Z",
   "jobs": [
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -96,19 +96,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
-    },
-    {
-      "id": "custom:microsoft:442e8d5dab9a4b94b597",
-      "company": "Microsoft",
-      "title": "Software Engineer- CTJ - POLY",
-      "location": "MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "1d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "applySupported": false
     },
     {
       "id": "6f4f9df8-3016-45a1-8a2d-37715a0dd0af",
@@ -387,19 +374,6 @@
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
     },
     {
-      "id": "custom:microsoft:25dae0737b280d944110",
-      "company": "Microsoft",
-      "title": "Software Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "3d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "applySupported": false
-    },
-    {
       "id": "ff7e2383-e864-4193-923e-bed678cedab8",
       "company": "Northrop Grumman",
       "title": "2027 Associate Software Engineer - San Diego CA",
@@ -410,18 +384,6 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=ff7e2383-e864-4193-923e-bed678cedab8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-San-Diego/XMLNAME-2027-Associate-Software-Engineer---San-Diego-CA_R10262862"
-    },
-    {
-      "id": "d3788f3a-3f4c-4531-a64a-748836f14f1d",
-      "company": "Northrop Grumman",
-      "title": "2027 Associate Software Engineer",
-      "location": "Palmdale, CA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "3d",
-      "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=d3788f3a-3f4c-4531-a64a-748836f14f1d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843"
     },
     {
       "id": "e585a0d1-5daf-447c-aaa2-87674c46268d",
