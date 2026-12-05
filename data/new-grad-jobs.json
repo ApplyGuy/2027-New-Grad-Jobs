@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:25:11.722Z",
+  "updatedAt": "2026-12-05T11:40:06.988Z",
   "jobs": [
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -72,18 +72,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Comcast&job=75e83e81-69db-4c6e-9521-5ce3e6d99884&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162"
-    },
-    {
-      "id": "6b954ed6-a9d9-40f9-a4c3-af4f00070b8b",
-      "company": "Dover",
-      "title": "Associate Data Engineer",
-      "location": "Watertown, MA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=Dover&job=6b954ed6-a9d9-40f9-a4c3-af4f00070b8b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://dover.wd103.myworkdayjobs.com/Dover/job/Watertown-Massachusetts-USA/Associate-Data-Engineer_JR103603"
     },
     {
       "id": "91facc32-b508-4808-a069-ab25884f8fde",
