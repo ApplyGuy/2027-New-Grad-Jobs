@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:50:05.014Z",
+  "updatedAt": "2026-12-05T21:00:20.966Z",
   "jobs": [
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -120,18 +120,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Northwesternmutual&job=c9070d99-61cb-46d2-8871-853011221f8d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Associate-Software-Engineer_JR-46340"
-    },
-    {
-      "id": "d8d8356c-c84d-4186-8dcf-0b0b63e20fe6",
-      "company": "RTX",
-      "title": "HWIL Software Engineer I",
-      "location": "Tucson, AZ",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=d8d8356c-c84d-4186-8dcf-0b0b63e20fe6&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/HWIL-Software-Engineer-I_01874565"
     },
     {
       "id": "0665f1ef-b0a8-4d50-a186-467d09e06a64",
