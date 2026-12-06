@@ -24,7 +24,7 @@ A continuously verified list of **2027 New Grad software engineering jobs**, **e
 
 - **191** active U.S. software roles posted within the last **60 days**
 - **75** explicitly labeled New Grad / university graduate / early career
-- Last refresh: **Dec 6, 2026, 8:50 AM PST**
+- Last refresh: **Dec 6, 2026, 9:00 AM PST**
 - Machine-readable feed: [data/new-grad-jobs.json](data/new-grad-jobs.json)
 
 Listings with the orange **Apply Guy** button support one-click apply through [Apply Guy](https://applyguy.ai/new-grad?utm_source=github&utm_medium=repository&utm_campaign=new-grad-jobs). Blue **View** buttons open the employer's career site directly.
