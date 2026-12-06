@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:40:05.948Z",
+  "updatedAt": "2026-12-06T21:50:10.889Z",
   "jobs": [
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -2284,18 +2284,6 @@
       "age": "59d",
       "url": "https://applyguy.ai/jobs?company=Twitch&job=14140795-1b30-4b71-a47c-e00b2883f4fd&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8879673002"
-    },
-    {
-      "id": "84b7df16-971b-42f1-99ad-213d84852015",
-      "company": "IXL Learning",
-      "title": "Software Engineer, New Grad",
-      "location": "San Mateo, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-07",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=IXL+Learning&job=84b7df16-971b-42f1-99ad-213d84852015&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://www.ixl.com/company/jobs?gh_jid=8862043002"
     }
   ]
 }
