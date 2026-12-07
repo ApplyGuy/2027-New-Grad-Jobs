@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:25:07.316Z",
+  "updatedAt": "2026-12-07T20:40:05.032Z",
   "jobs": [
     {
       "id": "28a98340-fd35-4f13-9881-34e9febb2e3a",
@@ -1144,18 +1144,6 @@
       "age": "25d",
       "url": "https://applyguy.ai/jobs?company=Affirm&job=b93509a4-8c56-4800-9b89-f07345dad3f8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/affirm/jobs/8181183003"
-    },
-    {
-      "id": "f93f1454-e457-4749-8eed-a92582723b8b",
-      "company": "DMC Engineering - Campus Recruiting",
-      "title": "Entry Level Software Engineer",
-      "location": "Chicago, IL",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-12",
-      "age": "25d",
-      "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=f93f1454-e457-4749-8eed-a92582723b8b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008"
     },
     {
       "id": "48338cd7-8503-4313-a838-515a539dbd06",
