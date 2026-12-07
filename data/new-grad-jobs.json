@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:50:10.387Z",
+  "updatedAt": "2026-12-07T04:10:22.767Z",
   "jobs": [
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -1120,18 +1120,6 @@
       "listingUrl": "https://job-boards.greenhouse.io/affirm/jobs/8181183003"
     },
     {
-      "id": "e9c240b7-1bda-413a-8d4f-2c71d80d2787",
-      "company": "CCR Media",
-      "title": "Associate Software Developer",
-      "location": "Cedar Rapids, IA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-12",
-      "age": "25d",
-      "url": "https://applyguy.ai/jobs?company=CCR+Media&job=e9c240b7-1bda-413a-8d4f-2c71d80d2787&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4662681"
-    },
-    {
       "id": "f93f1454-e457-4749-8eed-a92582723b8b",
       "company": "DMC Engineering - Campus Recruiting",
       "title": "Entry Level Software Engineer",
@@ -1530,42 +1518,6 @@
       "listingUrl": "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Hartford-CT/Associate-Software-Engineer---Tech-Catalyst-Program--All-Locations-_R2627074"
     },
     {
-      "id": "449976de-4007-4dd9-8353-42bfd1fd8916",
-      "company": "Captivation Software",
-      "title": "Software Engineer 1 - Python/PySpark/AWS",
-      "location": "Annapolis Junction, MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-04",
-      "age": "33d",
-      "url": "https://applyguy.ai/jobs?company=Captivation+Software&job=449976de-4007-4dd9-8353-42bfd1fd8916&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/captivation/jobs/5473268008"
-    },
-    {
-      "id": "2286ac21-ae5b-436f-8b28-bc5215a57b40",
-      "company": "Captivation Software",
-      "title": "Software Engineer 1 - Python/Kotlin/Java/Terraform/Elasticsearch/Opensearch/AWS",
-      "location": "Annapolis Junction, MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-04",
-      "age": "33d",
-      "url": "https://applyguy.ai/jobs?company=Captivation+Software&job=2286ac21-ae5b-436f-8b28-bc5215a57b40&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/captivation/jobs/5473267008"
-    },
-    {
-      "id": "82b5ff1a-1291-4ca5-90ae-3a0257e90909",
-      "company": "Captivation Software",
-      "title": "Software Engineer 1 - Java/Confluence/Jira/AWS/Maven/MapReduce",
-      "location": "Annapolis Junction, MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-04",
-      "age": "33d",
-      "url": "https://applyguy.ai/jobs?company=Captivation+Software&job=82b5ff1a-1291-4ca5-90ae-3a0257e90909&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/captivation/jobs/5473266008"
-    },
-    {
       "id": "28571bdf-0ff9-4260-a4de-35eb36588c60",
       "company": "Shield",
       "title": "Engineer I, Software Test and Automation - New Grad - 6218",
@@ -1588,18 +1540,6 @@
       "age": "33d",
       "url": "https://applyguy.ai/jobs?company=The+Bison+Group&job=878e25b7-d32b-4ac3-afd0-b70b9e2722c4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640828"
-    },
-    {
-      "id": "514ebcd1-5e20-4df8-8c0c-f6095e5b2d88",
-      "company": "Captivation Software",
-      "title": "Software Engineer 1 - MongoDB/Scala/Java/AWS",
-      "location": "Annapolis Junction, MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-03",
-      "age": "34d",
-      "url": "https://applyguy.ai/jobs?company=Captivation+Software&job=514ebcd1-5e20-4df8-8c0c-f6095e5b2d88&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/captivation/jobs/5471546008"
     },
     {
       "id": "f52a01c7-4e0d-408c-9109-5e63c36068bf",
