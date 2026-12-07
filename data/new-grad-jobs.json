@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:00:08.948Z",
+  "updatedAt": "2026-12-07T09:10:05.141Z",
   "jobs": [
     {
       "id": "5a6ecfeb-ec72-4541-9db8-5d16976e8bc1",
@@ -372,18 +372,6 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=dfc2da48-02bf-49c9-aeb7-15ba364d9466&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098"
-    },
-    {
-      "id": "2c402c50-c47c-4876-9b60-ff53ac8a96f1",
-      "company": "RTX",
-      "title": "Software Engineer I (Onsite)",
-      "location": "Sterling, VA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "5d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=2c402c50-c47c-4876-9b60-ff53ac8a96f1&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--Onsite-_01892376"
     },
     {
       "id": "5df9abb9-bcf0-42bc-b05b-9d14d2825e22",
