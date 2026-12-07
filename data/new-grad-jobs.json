@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:40:05.168Z",
+  "updatedAt": "2026-12-07T05:50:05.589Z",
   "jobs": [
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -1542,18 +1542,6 @@
       "age": "32d",
       "url": "https://applyguy.ai/jobs?company=The+Hartford&job=3bcfa991-f4ab-4e6a-baf2-dd8471549654&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Hartford-CT/Associate-Software-Engineer---Tech-Catalyst-Program--All-Locations-_R2627074"
-    },
-    {
-      "id": "28571bdf-0ff9-4260-a4de-35eb36588c60",
-      "company": "Shield",
-      "title": "Engineer I, Software Test and Automation - New Grad - 6218",
-      "location": "San Diego, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-04",
-      "age": "33d",
-      "url": "https://applyguy.ai/jobs?company=Shield&job=28571bdf-0ff9-4260-a4de-35eb36588c60&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d"
     },
     {
       "id": "878e25b7-d32b-4ac3-afd0-b70b9e2722c4",
