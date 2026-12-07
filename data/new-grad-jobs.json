@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:30:10.309Z",
+  "updatedAt": "2026-12-07T09:40:05.583Z",
   "jobs": [
     {
       "id": "5a6ecfeb-ec72-4541-9db8-5d16976e8bc1",
@@ -110,19 +110,6 @@
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
     },
     {
-      "id": "custom:microsoft:442e8d5dab9a4b94b597",
-      "company": "Microsoft",
-      "title": "Software Engineer- CTJ - POLY",
-      "location": "MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "3d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "applySupported": false
-    },
-    {
       "id": "6f4f9df8-3016-45a1-8a2d-37715a0dd0af",
       "company": "Nike",
       "title": "Software Engineer I",
@@ -205,18 +192,6 @@
       "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Relativity+Space&job=d973421d-1638-4232-b08c-e13f2012a396&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002"
-    },
-    {
-      "id": "a951b407-7f72-4765-af71-c1374227a2c8",
-      "company": "U.S. Bank",
-      "title": "Software Engineer 1 (Java, Spring Boot, APIs)",
-      "location": "Hopkins, MN",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-03",
-      "age": "4d",
-      "url": "https://applyguy.ai/jobs?company=U.S.+Bank&job=a951b407-7f72-4765-af71-c1374227a2c8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Hopkins-MN/Software-Engineer-1---Java-Spring-Boot-Developer_2026-0028523"
     },
     {
       "id": "d9beae8a-db21-41e4-9573-ea489acd3759",
@@ -375,19 +350,6 @@
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
     },
     {
-      "id": "custom:microsoft:25dae0737b280d944110",
-      "company": "Microsoft",
-      "title": "Software Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "5d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "applySupported": false
-    },
-    {
       "id": "dfc2da48-02bf-49c9-aeb7-15ba364d9466",
       "company": "RTX",
       "title": "Associate Software Engineer I – CDS / Engine System Software - Onsite",
@@ -398,18 +360,6 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=dfc2da48-02bf-49c9-aeb7-15ba364d9466&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098"
-    },
-    {
-      "id": "5df9abb9-bcf0-42bc-b05b-9d14d2825e22",
-      "company": "U.S. Bank",
-      "title": "Software engineer 1 – AI/ML Engineer (MLOps)",
-      "location": "Chicago, IL",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "5d",
-      "url": "https://applyguy.ai/jobs?company=U.S.+Bank&job=5df9abb9-bcf0-42bc-b05b-9d14d2825e22&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Chicago-IL/Software-engineer-1---AI-ML-Engineer--Generative-AI-_2026-0027055"
     },
     {
       "id": "9a566cdb-3b27-4c4f-9c1c-c8d78075ca5d",
