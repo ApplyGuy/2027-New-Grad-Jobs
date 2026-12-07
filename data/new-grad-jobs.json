@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:00:09.625Z",
+  "updatedAt": "2026-12-07T23:10:06.149Z",
   "jobs": [
     {
       "id": "fc5cdbc1-3a28-4d2f-9c7d-8f03d75283d2",
@@ -1578,18 +1578,6 @@
       "listingUrl": "https://maxar.wd1.myworkdayjobs.com/vantor/job/Herndon-VA/Junior-Data-Engineer--TS-SCI-_R24862-3"
     },
     {
-      "id": "5dea96b2-b474-4b49-b6f0-d975b41d70f9",
-      "company": "Pae",
-      "title": "Software Tools Developer, Entry Level",
-      "location": "Huntsville, AL",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-03",
-      "age": "34d",
-      "url": "https://applyguy.ai/jobs?company=Pae&job=5dea96b2-b474-4b49-b6f0-d975b41d70f9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Software-Tools-Developer--Entry-Level_R0174727"
-    },
-    {
       "id": "93a9b971-43bb-4614-98a5-f36531806b93",
       "company": "Relx",
       "title": "Tech Accelerate Graduate Program - Software Engineer I",
@@ -2188,18 +2176,6 @@
       "age": "59d",
       "url": "https://applyguy.ai/jobs?company=JND&job=d2dc07ab-fcb7-463f-b58e-23ff9934359c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jnd-inc.breezy.hr/p/dab2f4d1a81a-entry-level-korean-bilingual-qa-test-engineer-mobile-software-ai-5g-field-product-quality-testing-261001-2"
-    },
-    {
-      "id": "543cf392-8039-4399-b215-2f4f4e67e53a",
-      "company": "Forge Nano",
-      "title": "Software Engineer I",
-      "location": "Thornton, CO",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-10-08",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Forge+Nano&job=543cf392-8039-4399-b215-2f4f4e67e53a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://forge-nano.breezy.hr/p/66630c61f7e4-software-engineer-i"
     }
   ]
 }
