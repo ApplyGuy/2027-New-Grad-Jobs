@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-07T19:50:12.885Z",
+  "updatedAt": "2026-12-07T20:25:07.316Z",
   "jobs": [
+    {
+      "id": "28a98340-fd35-4f13-9881-34e9febb2e3a",
+      "company": "CACI",
+      "title": "Early Career NASA Spacecraft Data Services Web Software Developer",
+      "location": "Houston, TX",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-07",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=CACI&job=28a98340-fd35-4f13-9881-34e9febb2e3a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816"
+    },
     {
       "id": "75e83e81-69db-4c6e-9521-5ce3e6d99884",
       "company": "Comcast",
