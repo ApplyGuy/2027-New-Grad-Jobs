@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:40:10.668Z",
+  "updatedAt": "2026-12-07T22:50:06.673Z",
   "jobs": [
     {
       "id": "fc5cdbc1-3a28-4d2f-9c7d-8f03d75283d2",
@@ -168,6 +168,19 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
+    },
+    {
+      "id": "custom:microsoft:442e8d5dab9a4b94b597",
+      "company": "Microsoft",
+      "title": "Software Engineer - CTJ - POLY",
+      "location": "MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "3d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+      "applySupported": false
     },
     {
       "id": "6f4f9df8-3016-45a1-8a2d-37715a0dd0af",
@@ -396,6 +409,19 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
+    },
+    {
+      "id": "custom:microsoft:25dae0737b280d944110",
+      "company": "Microsoft",
+      "title": "Software Engineer",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "5d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "applySupported": false
     },
     {
       "id": "dfc2da48-02bf-49c9-aeb7-15ba364d9466",
