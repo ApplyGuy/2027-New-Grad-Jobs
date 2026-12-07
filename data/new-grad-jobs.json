@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:25:13.630Z",
+  "updatedAt": "2026-12-07T18:40:31.432Z",
   "jobs": [
     {
       "id": "75e83e81-69db-4c6e-9521-5ce3e6d99884",
@@ -36,6 +36,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Vals+AI&job=5a6ecfeb-ec72-4541-9db8-5d16976e8bc1&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742"
+    },
+    {
+      "id": "aae36a28-8d59-44ec-9220-5ad11a3f4d17",
+      "company": "Wgu",
+      "title": "Associate Software Engineer",
+      "location": "Salt Lake City, UT",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-07",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Wgu&job=aae36a28-8d59-44ec-9220-5ad11a3f4d17&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://wgu.wd5.myworkdayjobs.com/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835"
     },
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -216,18 +228,6 @@
       "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Visa&job=d9beae8a-db21-41e4-9573-ea489acd3759&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://visa.wd5.myworkdayjobs.com/visa/job/US---Foster-City-CA/Associate-Data-Engineer_REF089618W"
-    },
-    {
-      "id": "eccddd0d-47d7-46d2-89b4-d7eec9b0a1a2",
-      "company": "Wgu",
-      "title": "Associate Software Engineer",
-      "location": "Salt Lake City, UT",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-03",
-      "age": "4d",
-      "url": "https://applyguy.ai/jobs?company=Wgu&job=eccddd0d-47d7-46d2-89b4-d7eec9b0a1a2&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://wgu.wd5.myworkdayjobs.com/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778"
     },
     {
       "id": "4c1622d9-988c-41d4-8c1b-adc187b3004d",
