@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:20:12.994Z",
+  "updatedAt": "2026-12-07T15:30:12.737Z",
   "jobs": [
     {
       "id": "158c962c-748e-4e93-9fa8-357f63c2cc97",
@@ -120,19 +120,6 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
-    },
-    {
-      "id": "custom:microsoft:442e8d5dab9a4b94b597",
-      "company": "Microsoft",
-      "title": "Software Engineer- CTJ - POLY",
-      "location": "MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "3d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "applySupported": false
     },
     {
       "id": "6f4f9df8-3016-45a1-8a2d-37715a0dd0af",
@@ -373,19 +360,6 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
-    },
-    {
-      "id": "custom:microsoft:25dae0737b280d944110",
-      "company": "Microsoft",
-      "title": "Software Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "5d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "applySupported": false
     },
     {
       "id": "dfc2da48-02bf-49c9-aeb7-15ba364d9466",
@@ -806,6 +780,18 @@
       "age": "16d",
       "url": "https://applyguy.ai/jobs?company=Affirm&job=0eae0794-1170-45cc-89a4-d6a4a19ad0e4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/affirm/jobs/8201469003"
+    },
+    {
+      "id": "9a49fa61-c579-4425-82b1-5b071f8e010d",
+      "company": "Boeing",
+      "title": "Entry-Level Software Engineer–Developer",
+      "location": "Richardson, TX",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-11-20",
+      "age": "17d",
+      "url": "https://applyguy.ai/jobs?company=Boeing&job=9a49fa61-c579-4425-82b1-5b071f8e010d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382"
     },
     {
       "id": "c424b317-8841-4943-8fb8-5755e6c7e0f1",
