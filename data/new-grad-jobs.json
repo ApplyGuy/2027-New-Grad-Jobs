@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:10:06.552Z",
+  "updatedAt": "2026-12-07T21:20:21.201Z",
   "jobs": [
     {
       "id": "28a98340-fd35-4f13-9881-34e9febb2e3a",
@@ -144,19 +144,6 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
-    },
-    {
-      "id": "custom:microsoft:442e8d5dab9a4b94b597",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - POLY",
-      "location": "MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "3d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "applySupported": false
     },
     {
       "id": "6f4f9df8-3016-45a1-8a2d-37715a0dd0af",
@@ -385,19 +372,6 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
-    },
-    {
-      "id": "custom:microsoft:25dae0737b280d944110",
-      "company": "Microsoft",
-      "title": "Software Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "5d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "applySupported": false
     },
     {
       "id": "dfc2da48-02bf-49c9-aeb7-15ba364d9466",
@@ -2178,18 +2152,6 @@
       "age": "59d",
       "url": "https://applyguy.ai/jobs?company=JND&job=d2dc07ab-fcb7-463f-b58e-23ff9934359c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jnd-inc.breezy.hr/p/dab2f4d1a81a-entry-level-korean-bilingual-qa-test-engineer-mobile-software-ai-5g-field-product-quality-testing-261001-2"
-    },
-    {
-      "id": "aed08cf6-d982-485a-850b-438a873f2045",
-      "company": "Brain Corp",
-      "title": "Software Engineer I, Firmware",
-      "location": "San Diego, CA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-10-08",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Brain+Corp&job=aed08cf6-d982-485a-850b-438a873f2045&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://www.braincorp.com/open-positions?gh_jid=8879726002"
     },
     {
       "id": "543cf392-8039-4399-b215-2f4f4e67e53a",
