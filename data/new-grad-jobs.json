@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:50:08.261Z",
+  "updatedAt": "2026-12-07T18:25:13.630Z",
   "jobs": [
     {
       "id": "75e83e81-69db-4c6e-9521-5ce3e6d99884",
@@ -2176,18 +2176,6 @@
       "age": "60d",
       "url": "https://applyguy.ai/jobs?company=Forge+Nano&job=543cf392-8039-4399-b215-2f4f4e67e53a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://forge-nano.breezy.hr/p/66630c61f7e4-software-engineer-i"
-    },
-    {
-      "id": "14140795-1b30-4b71-a47c-e00b2883f4fd",
-      "company": "Twitch",
-      "title": "Software Engineer I - Community Growth",
-      "location": "San Francisco, CA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-10-08",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Twitch&job=14140795-1b30-4b71-a47c-e00b2883f4fd&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8879673002"
     }
   ]
 }
