@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:40:10.257Z",
+  "updatedAt": "2026-12-08T19:50:12.369Z",
   "jobs": [
     {
       "id": "d809898a-aa4d-4c4b-b87a-b69c013b45bc",
@@ -2176,18 +2176,6 @@
       "age": "58d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=96ff10af-76dd-4baa-8d7f-a9dffc407a1e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337"
-    },
-    {
-      "id": "e9edebe5-2561-46b1-9cb7-6a8782674724",
-      "company": "Galatea Associates",
-      "title": "Entry-Level Financial Software Consultant",
-      "location": "St. Petersburg, FL",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-09",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Galatea+Associates&job=e9edebe5-2561-46b1-9cb7-6a8782674724&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://jobs.lever.co/galatea-associates/d5bceaf1-0137-4cc3-9353-72cc7a4f937b"
     }
   ]
 }
