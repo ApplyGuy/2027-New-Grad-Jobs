@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:20:10.883Z",
+  "updatedAt": "2026-12-08T03:30:05.937Z",
   "jobs": [
     {
       "id": "fc5cdbc1-3a28-4d2f-9c7d-8f03d75283d2",
@@ -36,6 +36,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=CACI&job=28a98340-fd35-4f13-9881-34e9febb2e3a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816"
+    },
+    {
+      "id": "db2524d3-6982-4e91-bb40-e37185cf6fcd",
+      "company": "DHI Group, Inc.",
+      "title": "Associate Software Engineer",
+      "location": "Denver, CO",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-07",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=DHI+Group%2C+Inc.&job=db2524d3-6982-4e91-bb40-e37185cf6fcd&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003"
     },
     {
       "id": "580d576e-df6f-4818-b28c-877e6c40f8e9",
