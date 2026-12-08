@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:00:12.821Z",
+  "updatedAt": "2026-12-08T23:10:06.879Z",
   "jobs": [
     {
       "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
@@ -84,6 +84,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Nike&job=36b4a612-9a18-4e72-8334-d54cdb977628&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294"
+    },
+    {
+      "id": "941be51f-2b3e-44c0-8080-0d88965ac592",
+      "company": "Quantum Space",
+      "title": "Flight Software Engineer I",
+      "location": "Rockville, MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Quantum+Space&job=941be51f-2b3e-44c0-8080-0d88965ac592&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009"
     },
     {
       "id": "a8c3c747-a046-473e-9fba-63fcf429018c",
