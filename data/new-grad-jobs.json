@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:05:14.047Z",
+  "updatedAt": "2026-12-08T05:10:23.443Z",
   "jobs": [
     {
       "id": "fc5cdbc1-3a28-4d2f-9c7d-8f03d75283d2",
@@ -60,6 +60,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Ds+2+Llc&job=580d576e-df6f-4818-b28c-877e6c40f8e9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://www.ds2.com/jobs/?gh_jid=4535099009"
+    },
+    {
+      "id": "22218cbc-a175-4bee-af70-c916777a4d2c",
+      "company": "Leidos",
+      "title": "Junior Software Engineer",
+      "location": "Clarksburg, WV",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-07",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Leidos&job=22218cbc-a175-4bee-af70-c916777a4d2c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1"
     },
     {
       "id": "158c962c-748e-4e93-9fa8-357f63c2cc97",
@@ -516,18 +528,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Verkada&job=5e7ac56d-d505-4dac-8c7e-7b7c37c6a772&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/verkada/jobs/5298961007"
-    },
-    {
-      "id": "22218cbc-a175-4bee-af70-c916777a4d2c",
-      "company": "Leidos",
-      "title": "Junior Software Engineer",
-      "location": "Clarksburg, WV",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-30",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=Leidos&job=22218cbc-a175-4bee-af70-c916777a4d2c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1"
     },
     {
       "id": "4380e5a9-3511-40cc-8603-e403a8479e06",
