@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-08T16:10:05.158Z",
+  "updatedAt": "2026-12-08T16:20:08.374Z",
   "jobs": [
+    {
+      "id": "d809898a-aa4d-4c4b-b87a-b69c013b45bc",
+      "company": "Isu",
+      "title": "Software Developer I",
+      "location": "Ames, IA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Isu&job=d809898a-aa4d-4c4b-b87a-b69c013b45bc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://isu.wd1.myworkdayjobs.com/iowastatejobs/job/Ames-IA/Software-Developer-I_R20304"
+    },
     {
       "id": "3f3ef361-c211-408b-a2a8-7e1080e00f57",
       "company": "RTX",
