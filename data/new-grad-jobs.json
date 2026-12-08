@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:30:05.209Z",
+  "updatedAt": "2026-12-08T22:40:05.884Z",
   "jobs": [
     {
       "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
@@ -2190,18 +2190,6 @@
       "age": "54d",
       "url": "https://applyguy.ai/jobs?company=Ascendanalytics&job=62c3f3e1-6e46-4980-9127-83135354d79c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://ascendanalytics.bamboohr.com/careers/42"
-    },
-    {
-      "id": "8597578a-6837-41e8-99d3-d10d77e26912",
-      "company": "Quora",
-      "title": "Machine Learning Engineer, New Grad - Quora (Remote)",
-      "location": "Remote, U.S.",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-15",
-      "age": "54d",
-      "url": "https://applyguy.ai/jobs?company=Quora&job=8597578a-6837-41e8-99d3-d10d77e26912&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://jobs.ashbyhq.com/quora/40659fe7-545e-4b08-b6d7-2567b18b9ed3"
     },
     {
       "id": "8703eabc-5fa5-42db-9786-dfc9a33fd321",
