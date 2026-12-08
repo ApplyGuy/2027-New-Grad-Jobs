@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:00:23.939Z",
+  "updatedAt": "2026-12-08T17:10:08.988Z",
   "jobs": [
     {
       "id": "d809898a-aa4d-4c4b-b87a-b69c013b45bc",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Isu&job=d809898a-aa4d-4c4b-b87a-b69c013b45bc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://isu.wd1.myworkdayjobs.com/iowastatejobs/job/Ames-IA/Software-Developer-I_R20304"
+    },
+    {
+      "id": "36b4a612-9a18-4e72-8334-d54cdb977628",
+      "company": "Nike",
+      "title": "Software Engineer I",
+      "location": "Beaverton, OR",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Nike&job=36b4a612-9a18-4e72-8334-d54cdb977628&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294"
     },
     {
       "id": "3f3ef361-c211-408b-a2a8-7e1080e00f57",
@@ -240,18 +252,6 @@
       "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
-    },
-    {
-      "id": "6f4f9df8-3016-45a1-8a2d-37715a0dd0af",
-      "company": "Nike",
-      "title": "Software Engineer I",
-      "location": "Beaverton, OR",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "4d",
-      "url": "https://applyguy.ai/jobs?company=Nike&job=6f4f9df8-3016-45a1-8a2d-37715a0dd0af&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392"
     },
     {
       "id": "c9070d99-61cb-46d2-8871-853011221f8d",
