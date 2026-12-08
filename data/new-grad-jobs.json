@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:10:07.521Z",
+  "updatedAt": "2026-12-08T21:20:34.634Z",
   "jobs": [
     {
       "id": "d809898a-aa4d-4c4b-b87a-b69c013b45bc",
@@ -14,6 +14,18 @@
       "listingUrl": "https://isu.wd1.myworkdayjobs.com/iowastatejobs/job/Ames-IA/Software-Developer-I_R20304"
     },
     {
+      "id": "11d64b88-1c71-4617-9764-22e1d33a2c74",
+      "company": "Motorolasolutions",
+      "title": "Entry level software engineer",
+      "location": "Schaumburg, IL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=11d64b88-1c71-4617-9764-22e1d33a2c74&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668"
+    },
+    {
       "id": "36b4a612-9a18-4e72-8334-d54cdb977628",
       "company": "Nike",
       "title": "Software Engineer I",
@@ -24,6 +36,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Nike&job=36b4a612-9a18-4e72-8334-d54cdb977628&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294"
+    },
+    {
+      "id": "a8c3c747-a046-473e-9fba-63fcf429018c",
+      "company": "RTX",
+      "title": "Software Engineer I, Mission Systems (Onsite)",
+      "location": "Fullerton, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=a8c3c747-a046-473e-9fba-63fcf429018c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineer-I--Mission-Systems--Onsite-_01893685"
     },
     {
       "id": "3f3ef361-c211-408b-a2a8-7e1080e00f57",
@@ -1624,6 +1648,18 @@
       "age": "35d",
       "url": "https://applyguy.ai/jobs?company=Relx&job=93a9b971-43bb-4614-98a5-f36531806b93&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://relx.wd3.myworkdayjobs.com/risksolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836"
+    },
+    {
+      "id": "c831e85f-0cd5-4395-bbe7-54e30cbe14dd",
+      "company": "RTX",
+      "title": "Embedded Security Software Engineer I (Onsite)",
+      "location": "El Segundo, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-03",
+      "age": "35d",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=c831e85f-0cd5-4395-bbe7-54e30cbe14dd&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Embedded-Security-Software-Engineer-I--Onsite-_01881355"
     },
     {
       "id": "c6c15d25-c05d-4aca-b999-c84e2492df48",
