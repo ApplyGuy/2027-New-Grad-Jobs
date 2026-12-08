@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:55:07.436Z",
+  "updatedAt": "2026-12-08T21:00:05.246Z",
   "jobs": [
     {
       "id": "d809898a-aa4d-4c4b-b87a-b69c013b45bc",
@@ -254,19 +254,6 @@
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
     },
     {
-      "id": "custom:microsoft:442e8d5dab9a4b94b597",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - POLY",
-      "location": "MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "4d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "applySupported": false
-    },
-    {
       "id": "c9070d99-61cb-46d2-8871-853011221f8d",
       "company": "Northwesternmutual",
       "title": "Associate Software Engineer",
@@ -481,19 +468,6 @@
       "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
-    },
-    {
-      "id": "custom:microsoft:25dae0737b280d944110",
-      "company": "Microsoft",
-      "title": "Software Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "6d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "applySupported": false
     },
     {
       "id": "dfc2da48-02bf-49c9-aeb7-15ba364d9466",
@@ -2012,7 +1986,7 @@
       "listingUrl": "https://zact-inc.breezy.hr/p/ad4e8b4a2a69-software-development-engineer-in-test-sdet-us-recent-grad-remote"
     },
     {
-      "id": "37702e10-fba2-4bec-aad9-e2a64bd87a9c",
+      "id": "da8cb5f0-b6c8-40fa-b7c9-95c6a9526cc9",
       "company": "Jda",
       "title": "Software Engineer I (Java Required)",
       "location": "Dallas, TX",
@@ -2020,8 +1994,8 @@
       "matchKind": "entry_level",
       "posted": "2026-10-22",
       "age": "47d",
-      "url": "https://applyguy.ai/jobs?company=Jda&job=37702e10-fba2-4bec-aad9-e2a64bd87a9c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://jda.wd5.myworkdayjobs.com/university/job/Dallas/Software-Engineer-I--Java-Required-_263368"
+      "url": "https://applyguy.ai/jobs?company=Jda&job=da8cb5f0-b6c8-40fa-b7c9-95c6a9526cc9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://jda.wd5.myworkdayjobs.com/jda_careers/job/Dallas/Software-Engineer-I--Java-Required-_263368-1"
     },
     {
       "id": "349ddc0b-5eb8-4daa-80c4-676d4ed3657b",
