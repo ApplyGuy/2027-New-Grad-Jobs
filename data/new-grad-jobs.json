@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-08T21:20:34.634Z",
+  "updatedAt": "2026-12-08T21:30:14.711Z",
   "jobs": [
+    {
+      "id": "b1cf20cd-808f-4e91-9b2f-4a3af22203a9",
+      "company": "Highmarkhealth",
+      "title": "Associate Software Engineer",
+      "location": "Working at Home - Pennsylvania, PA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Highmarkhealth&job=b1cf20cd-808f-4e91-9b2f-4a3af22203a9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J290145"
+    },
     {
       "id": "d809898a-aa4d-4c4b-b87a-b69c013b45bc",
       "company": "Isu",
