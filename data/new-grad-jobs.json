@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-08T22:10:06.325Z",
+  "updatedAt": "2026-12-08T22:20:11.946Z",
   "jobs": [
+    {
+      "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
+      "company": "GRVTY",
+      "title": "Junior Software Engineer",
+      "location": "Sterling, VA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=GRVTY&job=4d4d3f5a-f2a8-49be-aca5-d312f3217933&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/grvty/jobs/4540874009"
+    },
+    {
+      "id": "d701cf5c-ed36-4cc4-84a6-695902fef63c",
+      "company": "GRVTY",
+      "title": "Junior Software Engineer",
+      "location": "Cambridge, MA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=GRVTY&job=d701cf5c-ed36-4cc4-84a6-695902fef63c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/grvty/jobs/4541078009"
+    },
+    {
+      "id": "93962371-407f-483f-8a99-ade6057db7b1",
+      "company": "GRVTY",
+      "title": "Junior Software Engineer",
+      "location": "Denver, CO",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-08",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=GRVTY&job=93962371-407f-483f-8a99-ade6057db7b1&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/grvty/jobs/4540894009"
+    },
     {
       "id": "b1cf20cd-808f-4e91-9b2f-4a3af22203a9",
       "company": "Highmarkhealth",
@@ -14,7 +50,7 @@
       "listingUrl": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J290145"
     },
     {
-      "id": "d809898a-aa4d-4c4b-b87a-b69c013b45bc",
+      "id": "e311bca6-85eb-4ed4-b6d8-4c5d41447b44",
       "company": "Isu",
       "title": "Software Developer I",
       "location": "Ames, IA",
@@ -22,8 +58,8 @@
       "matchKind": "entry_level",
       "posted": "2026-12-08",
       "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Isu&job=d809898a-aa4d-4c4b-b87a-b69c013b45bc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://isu.wd1.myworkdayjobs.com/iowastatejobs/job/Ames-IA/Software-Developer-I_R20304"
+      "url": "https://applyguy.ai/jobs?company=Isu&job=e311bca6-85eb-4ed4-b6d8-4c5d41447b44&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://isu.wd1.myworkdayjobs.com/iowastatejobs/job/Ames-IA/Software-Developer-I_R20356"
     },
     {
       "id": "11d64b88-1c71-4617-9764-22e1d33a2c74",
