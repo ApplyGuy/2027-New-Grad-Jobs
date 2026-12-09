@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:40:28.433Z",
+  "updatedAt": "2026-12-09T00:50:33.904Z",
   "jobs": [
     {
       "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
@@ -62,6 +62,18 @@
       "listingUrl": "https://isu.wd1.myworkdayjobs.com/iowastatejobs/job/Ames-IA/Software-Developer-I_R20356"
     },
     {
+      "id": "3010f6e0-2d7d-40e7-999c-002dd7654b72",
+      "company": "MetroStar",
+      "title": "Associate Software Engineer (6932)",
+      "location": "Reston, VA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-08",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=MetroStar&job=3010f6e0-2d7d-40e7-999c-002dd7654b72&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://metrostar.com/job-post/?gh_jid=8228702003"
+    },
+    {
       "id": "11d64b88-1c71-4617-9764-22e1d33a2c74",
       "company": "Motorolasolutions",
       "title": "Entry level software engineer",
@@ -96,6 +108,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Quantum+Space&job=941be51f-2b3e-44c0-8080-0d88965ac592&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009"
+    },
+    {
+      "id": "395fb083-2ebe-4a5a-a310-4fa62af2a0a4",
+      "company": "Rocket Lab Corporation",
+      "title": "Flight Software Engineer I",
+      "location": "Littleton, CO",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-08",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Rocket+Lab+Corporation&job=395fb083-2ebe-4a5a-a310-4fa62af2a0a4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/rocketlab/jobs/7785980003"
     },
     {
       "id": "a8c3c747-a046-473e-9fba-63fcf429018c",
