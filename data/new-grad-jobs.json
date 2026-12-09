@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:10:10.750Z",
+  "updatedAt": "2026-12-09T03:20:15.662Z",
   "jobs": [
     {
       "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
@@ -120,6 +120,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Rocket+Lab+Corporation&job=395fb083-2ebe-4a5a-a310-4fa62af2a0a4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/rocketlab/jobs/7785980003"
+    },
+    {
+      "id": "4c626680-9825-4669-b7b6-ec64c7cd12eb",
+      "company": "RTX",
+      "title": "Software Engineer I",
+      "location": "Tewksbury, MA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-08",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=4c626680-9825-4669-b7b6-ec64c7cd12eb&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-I_01885871-1"
     },
     {
       "id": "3f3ef361-c211-408b-a2a8-7e1080e00f57",
@@ -362,6 +374,32 @@
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
     },
     {
+      "id": "custom:microsoft:442e8d5dab9a4b94b597",
+      "company": "Microsoft",
+      "title": "Software Engineer - CTJ - POLY",
+      "location": "MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "5d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+      "applySupported": false
+    },
+    {
+      "id": "custom:microsoft:e786f1049c966782798d",
+      "company": "Microsoft",
+      "title": "Software Engineer - Red Team",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "5d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
+      "applySupported": false
+    },
+    {
       "id": "c9070d99-61cb-46d2-8871-853011221f8d",
       "company": "Northwesternmutual",
       "title": "Associate Software Engineer",
@@ -576,6 +614,19 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
+    },
+    {
+      "id": "custom:microsoft:25dae0737b280d944110",
+      "company": "Microsoft",
+      "title": "Software Engineer",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "7d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "applySupported": false
     },
     {
       "id": "dfc2da48-02bf-49c9-aeb7-15ba364d9466",
