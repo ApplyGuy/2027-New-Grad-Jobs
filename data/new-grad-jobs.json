@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:40:04.792Z",
+  "updatedAt": "2026-12-09T05:50:07.253Z",
   "jobs": [
     {
       "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
@@ -264,18 +264,6 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=158c962c-748e-4e93-9fa8-357f63c2cc97&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252"
-    },
-    {
-      "id": "5a6ecfeb-ec72-4541-9db8-5d16976e8bc1",
-      "company": "Vals AI",
-      "title": "Platform Engineer (Early Career)",
-      "location": "San Francisco, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-07",
-      "age": "2d",
-      "url": "https://applyguy.ai/jobs?company=Vals+AI&job=5a6ecfeb-ec72-4541-9db8-5d16976e8bc1&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742"
     },
     {
       "id": "aae36a28-8d59-44ec-9220-5ad11a3f4d17",
