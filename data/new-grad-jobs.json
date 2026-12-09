@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:20:09.575Z",
+  "updatedAt": "2026-12-09T01:35:09.504Z",
   "jobs": [
     {
       "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
@@ -122,18 +122,6 @@
       "listingUrl": "https://job-boards.greenhouse.io/rocketlab/jobs/7785980003"
     },
     {
-      "id": "a8c3c747-a046-473e-9fba-63fcf429018c",
-      "company": "RTX",
-      "title": "Software Engineer I, Mission Systems (Onsite)",
-      "location": "Fullerton, CA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-08",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=a8c3c747-a046-473e-9fba-63fcf429018c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineer-I--Mission-Systems--Onsite-_01893685"
-    },
-    {
       "id": "3f3ef361-c211-408b-a2a8-7e1080e00f57",
       "company": "RTX",
       "title": "Software Engineer I (Onsite)",
@@ -144,6 +132,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=3f3ef361-c211-408b-a2a8-7e1080e00f57&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01874693"
+    },
+    {
+      "id": "a8c3c747-a046-473e-9fba-63fcf429018c",
+      "company": "RTX",
+      "title": "Software Engineer I, Mission Systems (Onsite)",
+      "location": "Fullerton, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-08",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=a8c3c747-a046-473e-9fba-63fcf429018c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineer-I--Mission-Systems--Onsite-_01893685"
     },
     {
       "id": "9f1699b1-83e1-4234-a1a9-1672e5e85009",
@@ -1057,18 +1057,6 @@
       "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Bracco&job=49db9bbe-df50-4c72-87d9-0486e6601b64&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Software-Engineer-I---Bracco-Medical-Technologies_JR100481"
-    },
-    {
-      "id": "97a148c2-cafd-4e2a-9d15-6c4acd0bdc08",
-      "company": "Cadence",
-      "title": "Software Engineering, Verification IP Team (Recent Grad 2026)",
-      "location": "San Jose, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-19",
-      "age": "20d",
-      "url": "https://applyguy.ai/jobs?company=Cadence&job=97a148c2-cafd-4e2a-9d15-6c4acd0bdc08&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://cadence.wd1.myworkdayjobs.com/university_talent_ncg/job/SAN-JOSE/Software-Engineering--Verification-IP-Team--Recent-Grad-2026-_R55884"
     },
     {
       "id": "8b5a3868-1d57-4cce-bd1d-704c52afc648",
