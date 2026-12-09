@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:25:12.723Z",
+  "updatedAt": "2026-12-09T02:40:06.034Z",
   "jobs": [
     {
       "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
@@ -1117,18 +1117,6 @@
       "age": "20d",
       "url": "https://applyguy.ai/jobs?company=Themis+Insight&job=a76d77c4-61f4-4f47-928f-830c1e5e4935&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://themis-insight.breezy.hr/p/95e32cca797f-software-engineer-1-3-data"
-    },
-    {
-      "id": "655897c4-b87a-4157-9172-b9d4ef2aea31",
-      "company": "Trinity Logistics",
-      "title": "Software Engineer I",
-      "location": "Remote, U.S.",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-19",
-      "age": "20d",
-      "url": "https://applyguy.ai/jobs?company=Trinity+Logistics&job=655897c4-b87a-4157-9172-b9d4ef2aea31&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://trinitylogistics.com/join-us/job/?gh_jid=8933277002"
     },
     {
       "id": "custom:amazon:7fa8c5c978dbc33b20fc",
