@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:50:08.249Z",
+  "updatedAt": "2026-12-09T14:10:06.665Z",
   "jobs": [
     {
       "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
@@ -504,18 +504,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Boeing&job=1ba008ab-c50b-4846-999a-9febcc517fb1&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Maryland-Heights-MO/Entry-Level-Software-Test-Engineer_JR2026526326"
-    },
-    {
-      "id": "7fa0f890-bd0d-4eb6-a08d-45dd30acd118",
-      "company": "Citjpl",
-      "title": "Embedded Software Engineer I",
-      "location": "JPL Campus",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Citjpl&job=7fa0f890-bd0d-4eb6-a08d-45dd30acd118&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://citjpl.wd5.myworkdayjobs.com/jobs/job/JPL-Campus/Embedded-Software-Engineer-I_R6360"
     },
     {
       "id": "bff5e059-3a96-465b-a6cd-1d62e59cba67",
@@ -1660,18 +1648,6 @@
       "age": "34d",
       "url": "https://applyguy.ai/jobs?company=The+Hartford&job=3bcfa991-f4ab-4e6a-baf2-dd8471549654&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Hartford-CT/Associate-Software-Engineer---Tech-Catalyst-Program--All-Locations-_R2627074"
-    },
-    {
-      "id": "878e25b7-d32b-4ac3-afd0-b70b9e2722c4",
-      "company": "The Bison Group",
-      "title": "Junior Data Engineer",
-      "location": "Springfield, VA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-04",
-      "age": "35d",
-      "url": "https://applyguy.ai/jobs?company=The+Bison+Group&job=878e25b7-d32b-4ac3-afd0-b70b9e2722c4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640828"
     },
     {
       "id": "f52a01c7-4e0d-408c-9109-5e63c36068bf",
