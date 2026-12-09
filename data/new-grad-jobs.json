@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-09T16:40:06.841Z",
+  "updatedAt": "2026-12-09T16:50:06.424Z",
   "jobs": [
+    {
+      "id": "9f4d3445-d824-4871-81de-4c95eddfdd73",
+      "company": "Lifefitness",
+      "title": "Software Engineer I",
+      "location": "Schaumburg, IL",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-09",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Lifefitness&job=9f4d3445-d824-4871-81de-4c95eddfdd73&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://lifefitness.wd1.myworkdayjobs.com/searchlfn/job/Schaumburg-IL/Software-Engineer-I_JR-025378"
+    },
     {
       "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
       "company": "GRVTY",
