@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:00:06.235Z",
+  "updatedAt": "2026-12-09T23:10:11.817Z",
   "jobs": [
     {
       "id": "custom:amazon:8c89c86380832db7e0ec",
@@ -49,6 +49,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Lifefitness&job=9f4d3445-d824-4871-81de-4c95eddfdd73&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://lifefitness.wd1.myworkdayjobs.com/searchlfn/job/Schaumburg-IL/Software-Engineer-I_JR-025378"
+    },
+    {
+      "id": "17cf2b07-625d-405b-a78a-b82e210e774e",
+      "company": "nCino, Inc.",
+      "title": "Associate Software Engineer - AWS Platform",
+      "location": "North Carolina",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-09",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=nCino%2C+Inc.&job=17cf2b07-625d-405b-a78a-b82e210e774e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009"
     },
     {
       "id": "8279f72f-43a4-48b2-b7f3-1a586fa82a2e",
