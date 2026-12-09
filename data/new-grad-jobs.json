@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:50:16.526Z",
+  "updatedAt": "2026-12-09T20:10:05.401Z",
   "jobs": [
     {
       "id": "custom:amazon:8c89c86380832db7e0ec",
@@ -1218,18 +1218,6 @@
       "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Relativity+Space&job=fe846b19-54fa-445b-90af-9fbdad78f706&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boards.greenhouse.io/relativity/jobs/8949325002?gh_jid=8949325002"
-    },
-    {
-      "id": "d2facbaf-a198-409f-9a95-b1180f2b9f46",
-      "company": "Cox",
-      "title": "Entry Level Software Engineer - Atlanta, GA",
-      "location": "Atlanta, GA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-16",
-      "age": "23d",
-      "url": "https://applyguy.ai/jobs?company=Cox&job=d2facbaf-a198-409f-9a95-b1180f2b9f46&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://cox.wd1.myworkdayjobs.com/cox_external_career_site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202680858-1"
     },
     {
       "id": "97aee489-a02f-4839-9ee1-217382efa6c9",
