@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:35:09.504Z",
+  "updatedAt": "2026-12-09T01:40:16.069Z",
   "jobs": [
     {
       "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
@@ -1564,6 +1564,18 @@
       "url": "https://www.amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc",
       "applySupported": false
+    },
+    {
+      "id": "ee29415c-63ca-4210-9f31-ee4e29c9e596",
+      "company": "Bakertilly",
+      "title": "Associate Data Engineer",
+      "location": "Madison, WI",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-10",
+      "age": "29d",
+      "url": "https://applyguy.ai/jobs?company=Bakertilly&job=ee29415c-63ca-4210-9f31-ee4e29c9e596&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://bakertilly.wd5.myworkdayjobs.com/btcareers/job/Madison-WI/Associate-Data-Engineer_JR108679"
     },
     {
       "id": "6f7f05d5-9868-4aad-b082-977fb7e3aa17",
