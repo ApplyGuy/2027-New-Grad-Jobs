@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:10:09.634Z",
+  "updatedAt": "2026-12-09T09:20:17.883Z",
   "jobs": [
     {
       "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
@@ -362,6 +362,32 @@
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
     },
     {
+      "id": "custom:microsoft:442e8d5dab9a4b94b597",
+      "company": "Microsoft",
+      "title": "Software Engineer - CTJ - POLY",
+      "location": "MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "5d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+      "applySupported": false
+    },
+    {
+      "id": "custom:microsoft:e786f1049c966782798d",
+      "company": "Microsoft",
+      "title": "Software Engineer - Red Team",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "5d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
+      "applySupported": false
+    },
+    {
       "id": "c9070d99-61cb-46d2-8871-853011221f8d",
       "company": "Northwesternmutual",
       "title": "Associate Software Engineer",
@@ -578,6 +604,19 @@
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
     },
     {
+      "id": "custom:microsoft:25dae0737b280d944110",
+      "company": "Microsoft",
+      "title": "Software Engineer",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-02",
+      "age": "7d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+      "applySupported": false
+    },
+    {
       "id": "dfc2da48-02bf-49c9-aeb7-15ba364d9466",
       "company": "RTX",
       "title": "Associate Software Engineer I – CDS / Engine System Software - Onsite",
@@ -588,18 +627,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=dfc2da48-02bf-49c9-aeb7-15ba364d9466&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098"
-    },
-    {
-      "id": "2c402c50-c47c-4876-9b60-ff53ac8a96f1",
-      "company": "RTX",
-      "title": "Software Engineer I (Onsite)",
-      "location": "Sterling, VA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=2c402c50-c47c-4876-9b60-ff53ac8a96f1&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--Onsite-_01892376"
     },
     {
       "id": "9a566cdb-3b27-4c4f-9c1c-c8d78075ca5d",
