@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-09T17:40:07.496Z",
+  "updatedAt": "2026-12-09T17:50:10.807Z",
   "jobs": [
+    {
+      "id": "custom:amazon:8c89c86380832db7e0ec",
+      "company": "Amazon",
+      "title": "Software Engineer I, Ads",
+      "location": "San Francisco, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-09",
+      "age": "Today",
+      "url": "https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
+      "listingUrl": "https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
+      "applySupported": false
+    },
     {
       "id": "75e83e81-69db-4c6e-9521-5ce3e6d99884",
       "company": "Comcast",
