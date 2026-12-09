@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:30:11.410Z",
+  "updatedAt": "2026-12-09T22:40:06.229Z",
   "jobs": [
     {
       "id": "custom:amazon:8c89c86380832db7e0ec",
@@ -25,6 +25,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Comcast&job=75e83e81-69db-4c6e-9521-5ce3e6d99884&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162"
+    },
+    {
+      "id": "8f4e7fb4-8c15-4837-bad2-5a6cc2436f0a",
+      "company": "Esri",
+      "title": "Software Development Engineer I – AI Assistant, ArcGIS Enterprise",
+      "location": "Redlands, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-09",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Esri&job=8f4e7fb4-8c15-4837-bad2-5a6cc2436f0a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://www.esri.com/careers/5309833007?gh_jid=5309833007"
     },
     {
       "id": "9f4d3445-d824-4871-81de-4c95eddfdd73",
