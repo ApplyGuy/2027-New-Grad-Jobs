@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-10T21:50:05.682Z",
+  "updatedAt": "2026-12-10T22:05:06.541Z",
   "jobs": [
+    {
+      "id": "custom:amazon:119c9e70c5a40d3c003d",
+      "company": "Amazon",
+      "title": "Software Engineer I, Payments",
+      "location": "San Francisco, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
+      "listingUrl": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
+      "applySupported": false
+    },
     {
       "id": "3de2ea0c-86d3-4f28-ae51-0bc4976e9bf9",
       "company": "RTX",
