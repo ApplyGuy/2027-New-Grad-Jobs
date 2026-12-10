@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:50:04.711Z",
+  "updatedAt": "2026-12-10T08:10:05.009Z",
   "jobs": [
     {
       "id": "custom:amazon:8c89c86380832db7e0ec",
@@ -482,19 +482,6 @@
       "age": "6d",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
       "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "applySupported": false
-    },
-    {
-      "id": "custom:microsoft:e786f1049c966782798d",
-      "company": "Microsoft",
-      "title": "Software Engineer - Red Team",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "6d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
       "applySupported": false
     },
     {
