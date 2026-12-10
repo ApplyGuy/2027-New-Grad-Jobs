@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:20:07.712Z",
+  "updatedAt": "2026-12-10T23:30:06.340Z",
   "jobs": [
     {
       "id": "custom:amazon:119c9e70c5a40d3c003d",
@@ -13,6 +13,30 @@
       "url": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
       "applySupported": false
+    },
+    {
+      "id": "1819148a-824a-4935-95e5-588a0991224c",
+      "company": "Gd Ais",
+      "title": "Software Engineer &ndash; Entry Level for Crypto and Cross Domain Solutions",
+      "location": "Scottsdale, AZ",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=1819148a-824a-4935-95e5-588a0991224c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers-gdms.icims.com/jobs/89328/software-engineer-%e2%80%93-entry-level-for-crypto-and-cross-domain-solutions/job"
+    },
+    {
+      "id": "95c03244-ec59-4b01-b38a-e1125d4d6fa8",
+      "company": "Pae",
+      "title": "Software (FSW) Requirements Engineer (Early Career) ES3",
+      "location": "Huntsville, AL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-10",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Pae&job=95c03244-ec59-4b01-b38a-e1125d4d6fa8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863"
     },
     {
       "id": "3de2ea0c-86d3-4f28-ae51-0bc4976e9bf9",
@@ -652,18 +676,6 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Esri&job=bff5e059-3a96-465b-a6cd-1d62e59cba67&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://www.esri.com/careers/5312170007?gh_jid=5312170007"
-    },
-    {
-      "id": "d706c0cd-0c1f-4716-8bc4-097d117ac295",
-      "company": "Gd Ais",
-      "title": "Software Engineer &ndash; Entry Level",
-      "location": "Huntsville, AL",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-02",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=d706c0cd-0c1f-4716-8bc4-097d117ac295&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://careers-gdms.icims.com/jobs/84313/software-engineer-%e2%80%93-entry-level/job"
     },
     {
       "id": "44edf739-10a6-42bb-be8b-a464b6b0116f",
