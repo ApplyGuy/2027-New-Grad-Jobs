@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:50:10.535Z",
+  "updatedAt": "2026-12-10T18:10:07.215Z",
   "jobs": [
     {
       "id": "158bab11-9779-4449-8cea-c915a6eacf9c",
@@ -637,18 +637,6 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Gelber+Group&job=44edf739-10a6-42bb-be8b-a464b6b0116f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/gelbergroup/jobs/4733502006"
-    },
-    {
-      "id": "036057d3-f200-411f-b5e0-d5e791a227a8",
-      "company": "General Dynamics Mission Systems",
-      "title": "Software Engineer &ndash; Entry Level",
-      "location": "Huntsville, AL",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-02",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=036057d3-f200-411f-b5e0-d5e791a227a8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://careers-gdms.icims.com/jobs/84313/software-engineer-%e2%80%93-entry-level/job"
     },
     {
       "id": "c2bf3cf4-34a6-4f17-871d-5165a09e6753",
