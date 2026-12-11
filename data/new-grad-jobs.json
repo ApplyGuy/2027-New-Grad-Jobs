@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:25:05.743Z",
+  "updatedAt": "2026-12-11T20:40:05.360Z",
   "jobs": [
     {
       "id": "f15137d5-5f95-4631-96cc-8dbb853f2705",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=CACI&job=f15137d5-5f95-4631-96cc-8dbb853f2705&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://caci.wd1.myworkdayjobs.com/external/job/Florham-Park-NJ-US/Junior-Software-Engineer---Cybersecurity-R-D_335944"
+    },
+    {
+      "id": "91468f1e-6cce-49e9-a29d-daee58387912",
+      "company": "Entrust",
+      "title": "Software Developer I",
+      "location": "Shakopee, MN",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Entrust&job=91468f1e-6cce-49e9-a29d-daee58387912&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509"
     },
     {
       "id": "52963fcb-2edc-4d30-b258-2419cc95aae5",
@@ -61,18 +73,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
       "applySupported": false
-    },
-    {
-      "id": "2914da65-f965-4aa9-9263-ae67250551ce",
-      "company": "Entrust",
-      "title": "Software Developer I",
-      "location": "Shakopee, MN",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-10",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=Entrust&job=2914da65-f965-4aa9-9263-ae67250551ce&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517"
     },
     {
       "id": "1819148a-824a-4935-95e5-588a0991224c",
@@ -674,18 +674,6 @@
       "age": "9d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=dfc2da48-02bf-49c9-aeb7-15ba364d9466&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098"
-    },
-    {
-      "id": "918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5",
-      "company": "AST SpaceMobile",
-      "title": "ATE Associate Software Engineer",
-      "location": "Midland, TX",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-01",
-      "age": "10d",
-      "url": "https://applyguy.ai/jobs?company=AST+SpaceMobile&job=918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://ast-science.com/company/careers/?gh_jid=4758334005"
     },
     {
       "id": "a1183af5-4137-48a7-9f4c-84cb00c65212",
