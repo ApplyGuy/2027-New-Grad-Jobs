@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:10:05.786Z",
+  "updatedAt": "2026-12-11T21:20:11.198Z",
   "jobs": [
     {
       "id": "f15137d5-5f95-4631-96cc-8dbb853f2705",
@@ -120,19 +120,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Entrust&job=91468f1e-6cce-49e9-a29d-daee58387912&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509"
-    },
-    {
-      "id": "custom:microsoft:97ae11184b2204ecf6e1",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - TS/SCI",
-      "location": "Reston, VA · Redmond, WA · MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-11",
-      "age": "Today",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
-      "applySupported": false
     },
     {
       "id": "52963fcb-2edc-4d30-b258-2419cc95aae5",
@@ -303,19 +290,6 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Lifefitness&job=9f4d3445-d824-4871-81de-4c95eddfdd73&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://lifefitness.wd1.myworkdayjobs.com/searchlfn/job/Schaumburg-IL/Software-Engineer-I_JR-025378"
-    },
-    {
-      "id": "custom:microsoft:115532aec6b6eaf888a0",
-      "company": "Microsoft",
-      "title": "Site Reliability Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-09",
-      "age": "2d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557115217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557115217",
-      "applySupported": false
     },
     {
       "id": "17cf2b07-625d-405b-a78a-b82e210e774e",
@@ -546,19 +520,6 @@
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1"
     },
     {
-      "id": "custom:microsoft:03bdde1a679f53a6015d",
-      "company": "Microsoft",
-      "title": "Software Engineering, CoreAI",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-07",
-      "age": "4d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
-      "applySupported": false
-    },
-    {
       "id": "158c962c-748e-4e93-9fa8-357f63c2cc97",
       "company": "Shield",
       "title": "Engineer I, Software Integration - New Grad - 6214",
@@ -665,19 +626,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
-    },
-    {
-      "id": "custom:microsoft:442e8d5dab9a4b94b597",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - POLY",
-      "location": "MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "7d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "applySupported": false
     },
     {
       "id": "0665f1ef-b0a8-4d50-a186-467d09e06a64",
@@ -810,19 +758,6 @@
       "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
-    },
-    {
-      "id": "custom:microsoft:25dae0737b280d944110",
-      "company": "Microsoft",
-      "title": "Software Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "9d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "applySupported": false
     },
     {
       "id": "dfc2da48-02bf-49c9-aeb7-15ba364d9466",
