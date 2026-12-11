@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:35:05.445Z",
+  "updatedAt": "2026-12-11T07:40:14.384Z",
   "jobs": [
     {
       "id": "52963fcb-2edc-4d30-b258-2419cc95aae5",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Netic&job=52963fcb-2edc-4d30-b258-2419cc95aae5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf"
+    },
+    {
+      "id": "ff3e7632-87e0-4a0e-886e-6fcd777f28ea",
+      "company": "Roku",
+      "title": "AI Software Engineer, Early Careers",
+      "location": "San Jose, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Roku&job=ff3e7632-87e0-4a0e-886e-6fcd777f28ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://www.weareroku.com/jobs/8475677?gh_jid=8475677"
     },
     {
       "id": "custom:amazon:119c9e70c5a40d3c003d",
