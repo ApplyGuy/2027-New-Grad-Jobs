@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T02:25:08.798Z",
+  "updatedAt": "2026-12-11T02:55:09.563Z",
   "jobs": [
     {
       "id": "custom:amazon:119c9e70c5a40d3c003d",
@@ -472,18 +472,6 @@
       "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1"
     },
     {
-      "id": "c7a25a4e-fcb7-472b-9e01-09f5aae01407",
-      "company": "CACI",
-      "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
-      "location": "Houston, TX",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-04",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=CACI&job=c7a25a4e-fcb7-472b-9e01-09f5aae01407&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800"
-    },
-    {
       "id": "74595c5a-2960-467b-98c5-f959c701fc80",
       "company": "Clearedge",
       "title": "Software Engineer I",
@@ -674,6 +662,18 @@
       "age": "9d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=dfc2da48-02bf-49c9-aeb7-15ba364d9466&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098"
+    },
+    {
+      "id": "918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5",
+      "company": "AST SpaceMobile",
+      "title": "ATE Associate Software Engineer",
+      "location": "Midland, TX",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-01",
+      "age": "10d",
+      "url": "https://applyguy.ai/jobs?company=AST+SpaceMobile&job=918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://ast-science.com/company/careers/?gh_jid=4758334005"
     },
     {
       "id": "a1183af5-4137-48a7-9f4c-84cb00c65212",
