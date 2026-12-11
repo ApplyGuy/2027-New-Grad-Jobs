@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:50:07.303Z",
+  "updatedAt": "2026-12-11T18:10:08.905Z",
   "jobs": [
     {
       "id": "5967534a-340f-4c80-8ed9-3487d6e0fe66",
@@ -36,6 +36,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Roku&job=ff3e7632-87e0-4a0e-886e-6fcd777f28ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://www.weareroku.com/jobs/8475677?gh_jid=8475677"
+    },
+    {
+      "id": "9a43f319-9d46-4722-8562-0610a362d11b",
+      "company": "Unum",
+      "title": "Software Engineer I",
+      "location": "Columbia South Carolina",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Unum&job=9a43f319-9d46-4722-8562-0610a362d11b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://unum.wd1.myworkdayjobs.com/external/job/Columbia-South-Carolina-USA/Software-Engineer-I_836662"
     },
     {
       "id": "custom:amazon:119c9e70c5a40d3c003d",
