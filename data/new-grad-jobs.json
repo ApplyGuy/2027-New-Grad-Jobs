@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:50:08.897Z",
+  "updatedAt": "2026-12-11T22:05:10.893Z",
   "jobs": [
     {
       "id": "f15137d5-5f95-4631-96cc-8dbb853f2705",
@@ -156,6 +156,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Unum&job=9a43f319-9d46-4722-8562-0610a362d11b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://unum.wd1.myworkdayjobs.com/external/job/Columbia-South-Carolina-USA/Software-Engineer-I_836662"
+    },
+    {
+      "id": "d3fd3b78-cea9-424d-b04c-918cb11a2b35",
+      "company": "World View",
+      "title": "Software Engineer I (Entry Level)",
+      "location": "Tucson, AZ",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=World+View&job=d3fd3b78-cea9-424d-b04c-918cb11a2b35&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://jobs.lever.co/world-view-enterprises-inc./1c81d5e6-89e8-4445-b938-c871c37d68d8"
     },
     {
       "id": "custom:amazon:119c9e70c5a40d3c003d",
