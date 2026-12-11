@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:50:05.168Z",
+  "updatedAt": "2026-12-11T02:10:10.649Z",
   "jobs": [
     {
       "id": "custom:amazon:119c9e70c5a40d3c003d",
@@ -364,18 +364,6 @@
       "listingUrl": "https://job-boards.greenhouse.io/getbuilt/jobs/4761399005"
     },
     {
-      "id": "28a98340-fd35-4f13-9881-34e9febb2e3a",
-      "company": "CACI",
-      "title": "Early Career NASA Spacecraft Data Services Web Software Developer",
-      "location": "Houston, TX",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-07",
-      "age": "4d",
-      "url": "https://applyguy.ai/jobs?company=CACI&job=28a98340-fd35-4f13-9881-34e9febb2e3a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816"
-    },
-    {
       "id": "db2524d3-6982-4e91-bb40-e37185cf6fcd",
       "company": "DHI Group, Inc.",
       "title": "Associate Software Engineer",
@@ -590,18 +578,6 @@
       "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Adobe&job=4c1622d9-988c-41d4-8c1b-adc187b3004d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575"
-    },
-    {
-      "id": "5e24df24-c84b-4229-acfd-9414bad07cb6",
-      "company": "Affirm",
-      "title": "Software Engineer I, Fullstack (Disputes Platform)",
-      "location": "Remote, U.S.",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "9d",
-      "url": "https://applyguy.ai/jobs?company=Affirm&job=5e24df24-c84b-4229-acfd-9414bad07cb6&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/affirm/jobs/8221921003"
     },
     {
       "id": "caaabde4-ecf0-49dd-834c-45c1b14e9529",
@@ -1034,18 +1010,6 @@
       "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Wsrb&job=7b6f6f03-538d-45fd-8a38-42f00d81b36c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://wsrb.bamboohr.com/careers/25"
-    },
-    {
-      "id": "0eae0794-1170-45cc-89a4-d6a4a19ad0e4",
-      "company": "Affirm",
-      "title": "Software Engineer I, Backend (Streaming Infra)",
-      "location": "Remote, U.S.",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-21",
-      "age": "20d",
-      "url": "https://applyguy.ai/jobs?company=Affirm&job=0eae0794-1170-45cc-89a4-d6a4a19ad0e4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/affirm/jobs/8201469003"
     },
     {
       "id": "9a49fa61-c579-4425-82b1-5b071f8e010d",
