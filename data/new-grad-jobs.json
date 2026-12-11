@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:10:07.207Z",
+  "updatedAt": "2026-12-11T22:20:08.698Z",
   "jobs": [
     {
       "id": "f15137d5-5f95-4631-96cc-8dbb853f2705",
@@ -132,6 +132,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Netic&job=52963fcb-2edc-4d30-b258-2419cc95aae5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf"
+    },
+    {
+      "id": "9000d7ba-9ce0-4632-83c7-afe05c29f8e8",
+      "company": "Protective",
+      "title": "Associate Data Engineer - Obsidian",
+      "location": "New York City, NY",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Protective&job=9000d7ba-9ce0-4632-83c7-afe05c29f8e8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://jobs.lever.co/protective/ca7625e3-2cdb-4f9d-b0a4-8d4c3d172a10"
     },
     {
       "id": "ff3e7632-87e0-4a0e-886e-6fcd777f28ea",
