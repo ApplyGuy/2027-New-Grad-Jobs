@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:40:05.360Z",
+  "updatedAt": "2026-12-11T20:50:20.648Z",
   "jobs": [
     {
       "id": "f15137d5-5f95-4631-96cc-8dbb853f2705",
@@ -12,6 +12,102 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=CACI&job=f15137d5-5f95-4631-96cc-8dbb853f2705&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://caci.wd1.myworkdayjobs.com/external/job/Florham-Park-NJ-US/Junior-Software-Engineer---Cybersecurity-R-D_335944"
+    },
+    {
+      "id": "3a11ad60-ea39-49ef-b3c0-65113960f270",
+      "company": "DMC Engineering - Campus Recruiting",
+      "title": "Entry Level Software Engineer (University of Dayton Spring 2027)",
+      "location": "Chicago, IL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=3a11ad60-ea39-49ef-b3c0-65113960f270&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008"
+    },
+    {
+      "id": "6daf44c0-b3a5-4bb0-a73d-e100fe0c37de",
+      "company": "DMC Engineering - Campus Recruiting",
+      "title": "Entry Level Software Engineer (University of Cincinnati Spring 2027)",
+      "location": "Chicago, IL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=6daf44c0-b3a5-4bb0-a73d-e100fe0c37de&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008"
+    },
+    {
+      "id": "bace5038-5261-4660-9438-80866cda3fa7",
+      "company": "DMC Engineering - Campus Recruiting",
+      "title": "Entry Level Software Engineer (Mizzou Spring 2027)",
+      "location": "Chicago, IL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=bace5038-5261-4660-9438-80866cda3fa7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008"
+    },
+    {
+      "id": "be6913b6-ad6d-47fc-8ea6-c91ed5a8717d",
+      "company": "DMC Engineering - Campus Recruiting",
+      "title": "Entry Level Software Engineer (Missouri S&T Spring 2027)",
+      "location": "Chicago, IL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=be6913b6-ad6d-47fc-8ea6-c91ed5a8717d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509041008"
+    },
+    {
+      "id": "04583546-787b-4425-ba25-7615a0fdc737",
+      "company": "DMC Engineering - Campus Recruiting",
+      "title": "Entry Level Software Engineer (WashU Spring 2027)",
+      "location": "Chicago, IL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=04583546-787b-4425-ba25-7615a0fdc737&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509038008"
+    },
+    {
+      "id": "4f1f846a-74f6-4a82-8e73-aa57e80cf27a",
+      "company": "DMC Engineering - Campus Recruiting",
+      "title": "Entry Level Software Engineer (UIUC Spring 2027)",
+      "location": "Chicago, IL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=4f1f846a-74f6-4a82-8e73-aa57e80cf27a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008"
+    },
+    {
+      "id": "ed9f72b6-9d66-4021-b245-2db1643f14b6",
+      "company": "DMC Engineering - Campus Recruiting",
+      "title": "Entry Level Software Engineer (NC State Spring 2027)",
+      "location": "Chicago, IL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=ed9f72b6-9d66-4021-b245-2db1643f14b6&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008"
+    },
+    {
+      "id": "6ee6dc9e-cda0-4031-9c54-61198ed8b33a",
+      "company": "DMC Engineering - Campus Recruiting",
+      "title": "Entry Level Software Engineer (Mines Spring 2027)",
+      "location": "Chicago, IL",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-11",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=6ee6dc9e-cda0-4031-9c54-61198ed8b33a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008"
     },
     {
       "id": "91468f1e-6cce-49e9-a29d-daee58387912",
