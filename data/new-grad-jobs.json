@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:20:05.964Z",
+  "updatedAt": "2026-12-11T09:30:11.434Z",
   "jobs": [
     {
       "id": "52963fcb-2edc-4d30-b258-2419cc95aae5",
@@ -340,30 +340,6 @@
       "listingUrl": "https://job-boards.greenhouse.io/rocketlab/jobs/7785980003"
     },
     {
-      "id": "3f3ef361-c211-408b-a2a8-7e1080e00f57",
-      "company": "RTX",
-      "title": "Software Engineer I (Onsite)",
-      "location": "Cedar Rapids, IA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-08",
-      "age": "3d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=3f3ef361-c211-408b-a2a8-7e1080e00f57&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01874693"
-    },
-    {
-      "id": "a8c3c747-a046-473e-9fba-63fcf429018c",
-      "company": "RTX",
-      "title": "Software Engineer I, Mission Systems (Onsite)",
-      "location": "Fullerton, CA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-08",
-      "age": "3d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=a8c3c747-a046-473e-9fba-63fcf429018c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineer-I--Mission-Systems--Onsite-_01893685"
-    },
-    {
       "id": "9f1699b1-83e1-4234-a1a9-1672e5e85009",
       "company": "Spatial Front, Inc",
       "title": "Associate Software Developer — Soon to be or Recent Graduates",
@@ -626,18 +602,6 @@
       "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Blackrock&job=caaabde4-ecf0-49dd-834c-45c1b14e9529&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/NY7---50-Hudson-Yards-New-York/Associate-Data-Engineer--Data-Management---Data-Office_R266266"
-    },
-    {
-      "id": "791be174-c0be-4766-90ee-dda21a4efa71",
-      "company": "Boeing",
-      "title": "Associate Software Engineer",
-      "location": "Daytona Beach, FL",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "9d",
-      "url": "https://applyguy.ai/jobs?company=Boeing&job=791be174-c0be-4766-90ee-dda21a4efa71&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Daytona-Beach-FL/Associate-Software-Engineer_JR2026528753-1"
     },
     {
       "id": "1ba008ab-c50b-4846-999a-9febcc517fb1",
@@ -1060,18 +1024,6 @@
       "listingUrl": "https://wsrb.bamboohr.com/careers/25"
     },
     {
-      "id": "9a49fa61-c579-4425-82b1-5b071f8e010d",
-      "company": "Boeing",
-      "title": "Entry-Level Software Engineer–Developer",
-      "location": "Richardson, TX",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-20",
-      "age": "21d",
-      "url": "https://applyguy.ai/jobs?company=Boeing&job=9a49fa61-c579-4425-82b1-5b071f8e010d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382"
-    },
-    {
       "id": "c424b317-8841-4943-8fb8-5755e6c7e0f1",
       "company": "Diversified Services Network, Inc.",
       "title": "(1121223) Embedded Software Engineer- Entry Level role",
@@ -1445,6 +1397,18 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Edmentum&job=356a5167-757c-4549-812e-6f56540b519e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/edmentum/jobs/6255572004"
+    },
+    {
+      "id": "4c90151e-da8d-466b-b3ee-12c50382b6ad",
+      "company": "RTX",
+      "title": "Software Engineer I (Onsite)",
+      "location": "Cedar Rapids, IA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-11",
+      "age": "30d",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=4c90151e-da8d-466b-b3ee-12c50382b6ad&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214"
     },
     {
       "id": "a863da16-1e5b-46e8-b4bc-88eabdb35585",
