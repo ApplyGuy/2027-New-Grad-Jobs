@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:40:05.686Z",
+  "updatedAt": "2026-12-11T03:50:12.169Z",
   "jobs": [
     {
       "id": "custom:amazon:119c9e70c5a40d3c003d",
@@ -470,6 +470,18 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Boeing&job=e995c99d-2df5-4a34-bca3-5f1fde2db2e7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1"
+    },
+    {
+      "id": "c7a25a4e-fcb7-472b-9e01-09f5aae01407",
+      "company": "CACI",
+      "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
+      "location": "Houston, TX",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-04",
+      "age": "7d",
+      "url": "https://applyguy.ai/jobs?company=CACI&job=c7a25a4e-fcb7-472b-9e01-09f5aae01407&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800"
     },
     {
       "id": "74595c5a-2960-467b-98c5-f959c701fc80",
