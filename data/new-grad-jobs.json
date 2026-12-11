@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:00:07.917Z",
+  "updatedAt": "2026-12-11T15:10:05.247Z",
   "jobs": [
     {
       "id": "5967534a-340f-4c80-8ed9-3487d6e0fe66",
@@ -182,19 +182,6 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Lifefitness&job=9f4d3445-d824-4871-81de-4c95eddfdd73&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://lifefitness.wd1.myworkdayjobs.com/searchlfn/job/Schaumburg-IL/Software-Engineer-I_JR-025378"
-    },
-    {
-      "id": "custom:microsoft:115532aec6b6eaf888a0",
-      "company": "Microsoft",
-      "title": "Site Reliability Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-09",
-      "age": "2d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557115217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557115217",
-      "applySupported": false
     },
     {
       "id": "17cf2b07-625d-405b-a78a-b82e210e774e",
@@ -533,19 +520,6 @@
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
     },
     {
-      "id": "custom:microsoft:442e8d5dab9a4b94b597",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - POLY",
-      "location": "MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "7d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "applySupported": false
-    },
-    {
       "id": "0665f1ef-b0a8-4d50-a186-467d09e06a64",
       "company": "Twitch",
       "title": "Software Engineer I, Ads",
@@ -676,19 +650,6 @@
       "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
-    },
-    {
-      "id": "custom:microsoft:25dae0737b280d944110",
-      "company": "Microsoft",
-      "title": "Software Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-02",
-      "age": "9d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-      "applySupported": false
     },
     {
       "id": "dfc2da48-02bf-49c9-aeb7-15ba364d9466",
