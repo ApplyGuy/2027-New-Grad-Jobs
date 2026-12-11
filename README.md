@@ -1,6 +1,6 @@
 # 2027 New Grad Software Engineering Jobs
 
-[![Active New Grad jobs](https://img.shields.io/badge/active%20jobs-189-C26300?style=flat-square)](data/new-grad-jobs.json) [![Verified dates](https://img.shields.io/badge/posting%20dates-ATS%20verified-16A34A?style=flat-square)](data/new-grad-jobs.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/new-grad?utm_source=github&utm_medium=repository&utm_campaign=new-grad-jobs)
+[![Active New Grad jobs](https://img.shields.io/badge/active%20jobs-190-C26300?style=flat-square)](data/new-grad-jobs.json) [![Verified dates](https://img.shields.io/badge/posting%20dates-ATS%20verified-16A34A?style=flat-square)](data/new-grad-jobs.json) [![Refresh cadence](https://img.shields.io/badge/updated-every%2010%20minutes-2563EB?style=flat-square)](https://applyguy.ai/new-grad?utm_source=github&utm_medium=repository&utm_campaign=new-grad-jobs)
 
 A continuously verified list of **2027 New Grad software engineering jobs**, **entry-level software engineer jobs**, and early-career developer roles in the United States. Listings come directly from employer career pages and are maintained by [Apply Guy](https://applyguy.ai/?utm_source=github&utm_medium=repository&utm_campaign=new-grad-jobs).
 
@@ -22,9 +22,9 @@ A continuously verified list of **2027 New Grad software engineering jobs**, **e
 
 🎒 **Looking for internships?** Browse [2027 SWE & Product Internships →](https://github.com/ApplyGuy/2027-Internships)
 
-- **189** active U.S. software roles posted within the last **60 days**
-- **75** explicitly labeled New Grad / university graduate / early career
-- Last refresh: **Dec 11, 2026, 1:50 PM PST**
+- **190** active U.S. software roles posted within the last **60 days**
+- **76** explicitly labeled New Grad / university graduate / early career
+- Last refresh: **Dec 11, 2026, 2:05 PM PST**
 - Machine-readable feed: [data/new-grad-jobs.json](data/new-grad-jobs.json)
 
 Listings with the orange **Apply Guy** button support one-click apply through [Apply Guy](https://applyguy.ai/new-grad?utm_source=github&utm_medium=repository&utm_campaign=new-grad-jobs). Blue **View** buttons open the employer's career site directly.
@@ -46,6 +46,7 @@ Listings with the orange **Apply Guy** button support one-click apply through [A
 | Netic | Software Engineer, Product (New Grad) | San Francisco, CA | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Netic&job=52963fcb-2edc-4d30-b258-2419cc95aae5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf) |
 | Roku | AI Software Engineer, Early Careers | San Jose, CA | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Roku&job=ff3e7632-87e0-4a0e-886e-6fcd777f28ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://www.weareroku.com/jobs/8475677?gh_jid=8475677) |
 | Unum | Software Engineer I | Columbia South Carolina | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Unum&job=9a43f319-9d46-4722-8562-0610a362d11b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://unum.wd1.myworkdayjobs.com/external/job/Columbia-South-Carolina-USA/Software-Engineer-I_836662) |
+| World View | Software Engineer I (Entry Level) | Tucson, AZ | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=World+View&job=d3fd3b78-cea9-424d-b04c-918cb11a2b35&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://jobs.lever.co/world-view-enterprises-inc./1c81d5e6-89e8-4445-b938-c871c37d68d8) |
 | Amazon | Software Engineer I, Payments | San Francisco, CA | 1d | [![View original listing](assets/view-listing.svg)](https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments) |
 | Gd Ais | Software Engineer &ndash; Entry Level for Crypto and Cross Domain Solutions | Scottsdale, AZ | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Gd+Ais&job=1819148a-824a-4935-95e5-588a0991224c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://careers-gdms.icims.com/jobs/89328/software-engineer-%e2%80%93-entry-level-for-crypto-and-cross-domain-solutions/job) |
 | General Dynamics Mission Systems | Software Engineer &ndash; Entry Level for Crypto and Cross Domain Solutions | Scottsdale, AZ | 1d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=7c8b284c-643e-4a26-90a1-9d404dbfeacf&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://careers-gdms.icims.com/jobs/89328/software-engineer-%e2%80%93-entry-level-for-crypto-and-cross-domain-solutions/job) |
