@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T02:10:10.649Z",
+  "updatedAt": "2026-12-11T02:25:08.798Z",
   "jobs": [
     {
       "id": "custom:amazon:119c9e70c5a40d3c003d",
@@ -13,6 +13,18 @@
       "url": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
       "applySupported": false
+    },
+    {
+      "id": "2914da65-f965-4aa9-9263-ae67250551ce",
+      "company": "Entrust",
+      "title": "Software Developer I",
+      "location": "Shakopee, MN",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-10",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Entrust&job=2914da65-f965-4aa9-9263-ae67250551ce&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517"
     },
     {
       "id": "1819148a-824a-4935-95e5-588a0991224c",
