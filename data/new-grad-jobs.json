@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:40:06.974Z",
+  "updatedAt": "2026-12-12T10:50:07.604Z",
   "jobs": [
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
@@ -146,19 +146,6 @@
       "listingUrl": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509"
     },
     {
-      "id": "custom:microsoft:97ae11184b2204ecf6e1",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - TS/SCI",
-      "location": "Reston, VA · Redmond, WA · MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-11",
-      "age": "1d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
-      "applySupported": false
-    },
-    {
       "id": "52963fcb-2edc-4d30-b258-2419cc95aae5",
       "company": "Netic",
       "title": "Software Engineer, Product (New Grad)",
@@ -205,6 +192,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=SpaceX&job=cc66ab29-60d7-42d0-8ffb-c379b92a6346&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002"
+    },
+    {
+      "id": "f5c7716c-d007-46f5-8c6a-120e6cb3fa08",
+      "company": "Unum",
+      "title": "Software Engineer I -  AWS and hands-on .NET development is required",
+      "location": "Chattanooga Tennessee",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-11",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Unum&job=f5c7716c-d007-46f5-8c6a-120e6cb3fa08&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://unum.wd1.myworkdayjobs.com/external/job/Chattanooga-Tennessee-USA/Software-Engineer-I----AWS-and-hands-on-NET-development-is-required_836885"
     },
     {
       "id": "9a43f319-9d46-4722-8562-0610a362d11b",
@@ -363,19 +362,6 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Lifefitness&job=9f4d3445-d824-4871-81de-4c95eddfdd73&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://lifefitness.wd1.myworkdayjobs.com/searchlfn/job/Schaumburg-IL/Software-Engineer-I_JR-025378"
-    },
-    {
-      "id": "custom:microsoft:115532aec6b6eaf888a0",
-      "company": "Microsoft",
-      "title": "Site Reliability Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-09",
-      "age": "3d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557115217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557115217",
-      "applySupported": false
     },
     {
       "id": "17cf2b07-625d-405b-a78a-b82e210e774e",
@@ -594,19 +580,6 @@
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1"
     },
     {
-      "id": "custom:microsoft:03bdde1a679f53a6015d",
-      "company": "Microsoft",
-      "title": "Software Engineering, CoreAI",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-07",
-      "age": "5d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
-      "applySupported": false
-    },
-    {
       "id": "158c962c-748e-4e93-9fa8-357f63c2cc97",
       "company": "Shield",
       "title": "Engineer I, Software Integration - New Grad - 6214",
@@ -713,19 +686,6 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
-    },
-    {
-      "id": "custom:microsoft:442e8d5dab9a4b94b597",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - POLY",
-      "location": "MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "8d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "applySupported": false
     },
     {
       "id": "0665f1ef-b0a8-4d50-a186-467d09e06a64",
