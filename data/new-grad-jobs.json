@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:30:38.756Z",
+  "updatedAt": "2026-12-12T22:40:13.180Z",
   "jobs": [
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
@@ -701,6 +701,18 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Amat&job=3bf1be64-852b-401a-872b-2e74e1d335ec&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1"
+    },
+    {
+      "id": "b8ccb56f-441c-4eac-85ec-18735c65cc0f",
+      "company": "By Light HQ",
+      "title": "Software Engineer I",
+      "location": "Orlando, FL",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "8d",
+      "url": "https://applyguy.ai/jobs?company=By+Light+HQ&job=b8ccb56f-441c-4eac-85ec-18735c65cc0f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://jobs-vincir.icims.com/jobs/12637/software-engineer-i/job"
     },
     {
       "id": "c7a25a4e-fcb7-472b-9e01-09f5aae01407",
