@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:20:20.640Z",
+  "updatedAt": "2026-12-12T22:30:38.756Z",
   "jobs": [
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
@@ -207,6 +207,18 @@
       "listingUrl": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002"
     },
     {
+      "id": "956fe48b-e5e4-4e7d-8f59-ff759a06fa94",
+      "company": "Trinzic",
+      "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
+      "location": "Moffett Field, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-11",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Trinzic&job=956fe48b-e5e4-4e7d-8f59-ff759a06fa94&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1"
+    },
+    {
       "id": "f5c7716c-d007-46f5-8c6a-120e6cb3fa08",
       "company": "Unum",
       "title": "Software Engineer I -  AWS and hands-on .NET development is required",
@@ -290,6 +302,18 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Northwesternmutual&job=c9070d99-61cb-46d2-8871-853011221f8d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Associate-Software-Engineer_JR-46340"
+    },
+    {
+      "id": "239ac968-fde7-4c0f-847e-31b9c5081a30",
+      "company": "NXP Semiconductors",
+      "title": "Entry Level HPC/Linux DevOps Engineer",
+      "location": "Austin, TX",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-10",
+      "age": "2d",
+      "url": "https://applyguy.ai/jobs?company=NXP+Semiconductors&job=239ac968-fde7-4c0f-847e-31b9c5081a30&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://nxp.wd116.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-HPC-Linux-DevOps-Engineer_R-10068433"
     },
     {
       "id": "95c03244-ec59-4b01-b38a-e1125d4d6fa8",
@@ -424,6 +448,18 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Predictant+LLC&job=5512e5c8-e2c9-4389-88c3-4864e4f2cc4f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4723476"
+    },
+    {
+      "id": "8b27beee-1fb4-4546-b1d9-16c9df63ee28",
+      "company": "Trinzic",
+      "title": "Jr Software Developer Astro Engineer",
+      "location": "Colorado Springs, CO",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-09",
+      "age": "3d",
+      "url": "https://applyguy.ai/jobs?company=Trinzic&job=8b27beee-1fb4-4546-b1d9-16c9df63ee28&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Colorado-Springs-Colorado/Jr-Software-Developer-Astro-Engineer_R2129077"
     },
     {
       "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
@@ -1303,6 +1339,18 @@
       "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Themis+Insight&job=a76d77c4-61f4-4f47-928f-830c1e5e4935&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://themis-insight.breezy.hr/p/95e32cca797f-software-engineer-1-3-data"
+    },
+    {
+      "id": "048ee054-b293-499d-8eb4-79365a02ab53",
+      "company": "Trinzic",
+      "title": "Junior Software Engineer",
+      "location": "Beavercreek, OH",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-19",
+      "age": "23d",
+      "url": "https://applyguy.ai/jobs?company=Trinzic&job=048ee054-b293-499d-8eb4-79365a02ab53&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3001689"
     },
     {
       "id": "custom:amazon:7fa8c5c978dbc33b20fc",
