@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:30:08.664Z",
+  "updatedAt": "2026-12-13T09:40:08.693Z",
   "jobs": [
     {
       "id": "2209b795-e768-4dd8-b85e-0e52a848e02d",
@@ -24,18 +24,6 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Ace&job=5de66a6c-838d-48a2-836f-a926b03a75ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/D---A-Associate-Data-Engineer_JR202640887"
-    },
-    {
-      "id": "367e23ee-73d7-4135-9087-66ac505bd3df",
-      "company": "Boeing",
-      "title": "Entry-level Software Engineer–Developers",
-      "location": "El Segundo, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-11",
-      "age": "2d",
-      "url": "https://applyguy.ai/jobs?company=Boeing&job=367e23ee-73d7-4135-9087-66ac505bd3df&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1"
     },
     {
       "id": "f15137d5-5f95-4631-96cc-8dbb853f2705",
