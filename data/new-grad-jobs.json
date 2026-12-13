@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-13T03:30:07.544Z",
+  "updatedAt": "2026-12-13T03:40:06.277Z",
   "jobs": [
+    {
+      "id": "2209b795-e768-4dd8-b85e-0e52a848e02d",
+      "company": "Boeing",
+      "title": "Associate Software Engineer",
+      "location": "Berkeley, MO",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-12",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Boeing&job=2209b795-e768-4dd8-b85e-0e52a848e02d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131"
+    },
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
       "company": "Ace",
