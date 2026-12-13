@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:10:07.061Z",
+  "updatedAt": "2026-12-13T15:20:06.471Z",
   "jobs": [
     {
       "id": "2209b795-e768-4dd8-b85e-0e52a848e02d",
@@ -2358,18 +2358,6 @@
       "age": "59d",
       "url": "https://applyguy.ai/jobs?company=SirenOpt&job=8703eabc-5fa5-42db-9786-dfc9a33fd321&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/sirenopt/jobs/4452002009"
-    },
-    {
-      "id": "265754fa-6d05-4dc2-a93c-cd599f96ed33",
-      "company": "CLEAR - Corporate",
-      "title": "Software Development Engineer I",
-      "location": "Austin, TX",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-10-14",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=CLEAR+-+Corporate&job=265754fa-6d05-4dc2-a93c-cd599f96ed33&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/clear/jobs/8241829"
     },
     {
       "id": "431f291b-d5c7-4fc3-ab3d-5794639e3011",
