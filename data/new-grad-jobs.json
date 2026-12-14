@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:10:09.352Z",
+  "updatedAt": "2026-12-14T20:20:44.568Z",
   "jobs": [
     {
       "id": "89546e59-d969-4319-a0ca-0ee21bc9a8d9",
@@ -799,18 +799,6 @@
       "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Twitch&job=0665f1ef-b0a8-4d50-a186-467d09e06a64&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8971865002"
-    },
-    {
-      "id": "5ca39604-fdaa-4190-b587-d12a7580bdf8",
-      "company": "Bcbst",
-      "title": "Associate Data Engineer I",
-      "location": "Remote, U.S.",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-03",
-      "age": "11d",
-      "url": "https://applyguy.ai/jobs?company=Bcbst&job=5ca39604-fdaa-4190-b587-d12a7580bdf8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187"
     },
     {
       "id": "b3cd644c-f874-40f7-9ec8-533fda433120",
