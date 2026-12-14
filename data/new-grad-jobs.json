@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:10:08.405Z",
+  "updatedAt": "2026-12-14T00:25:07.010Z",
   "jobs": [
     {
       "id": "2209b795-e768-4dd8-b85e-0e52a848e02d",
@@ -2334,18 +2334,6 @@
       "age": "59d",
       "url": "https://applyguy.ai/jobs?company=Philadelphia+Corporation+for+Aging&job=f7ebb508-0882-4155-97d4-7fb2c364b3bc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4594019"
-    },
-    {
-      "id": "8703eabc-5fa5-42db-9786-dfc9a33fd321",
-      "company": "SirenOpt",
-      "title": "Software Engineer (Early Career) – C++ & Systems",
-      "location": "San Leandro, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-15",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=SirenOpt&job=8703eabc-5fa5-42db-9786-dfc9a33fd321&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/sirenopt/jobs/4452002009"
     }
   ]
 }
