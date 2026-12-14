@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-14T23:40:17.721Z",
+  "updatedAt": "2026-12-14T23:50:14.165Z",
   "jobs": [
+    {
+      "id": "1b16e98f-8241-4803-b604-c635656efb43",
+      "company": "Pae",
+      "title": "Jr Software Developer/Engineer",
+      "location": "Hanover, MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-14",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Pae&job=1b16e98f-8241-4803-b604-c635656efb43&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Jr-Software-Developer-Engineer_R0178106"
+    },
     {
       "id": "b57d32fb-04a4-4b6c-85ef-ad811b63edd0",
       "company": "Peraton",
