@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:40:07.115Z",
+  "updatedAt": "2026-12-15T22:50:09.486Z",
   "jobs": [
     {
       "id": "0d7bc809-c1bf-4d4d-baac-2f74202500f7",
@@ -36,6 +36,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Shorts+Travel+Management+Inc&job=4b5c1160-fd64-4325-bf80-4083e8ce761a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735244"
+    },
+    {
+      "id": "246a348d-ca51-4d4f-8b6b-514d8f230c12",
+      "company": "Trinzic",
+      "title": "Junior Software Engineer",
+      "location": "Beavercreek, OH",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-15",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Trinzic&job=246a348d-ca51-4d4f-8b6b-514d8f230c12&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3002261"
     },
     {
       "id": "833023fb-fb79-42cc-8621-4e6d074c9da3",
@@ -434,18 +446,6 @@
       "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Pae&job=8279f72f-43a4-48b2-b7f3-1a586fa82a2e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259"
-    },
-    {
-      "id": "8b27beee-1fb4-4546-b1d9-16c9df63ee28",
-      "company": "Trinzic",
-      "title": "Jr Software Developer Astro Engineer",
-      "location": "Colorado Springs, CO",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-09",
-      "age": "6d",
-      "url": "https://applyguy.ai/jobs?company=Trinzic&job=8b27beee-1fb4-4546-b1d9-16c9df63ee28&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Colorado-Springs-Colorado/Jr-Software-Developer-Astro-Engineer_R2129077"
     },
     {
       "id": "6ded1160-ccfa-4518-a105-e29a47a0bb4a",
@@ -1263,18 +1263,6 @@
       "age": "26d",
       "url": "https://applyguy.ai/jobs?company=Themis+Insight&job=a76d77c4-61f4-4f47-928f-830c1e5e4935&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://themis-insight.breezy.hr/p/95e32cca797f-software-engineer-1-3-data"
-    },
-    {
-      "id": "048ee054-b293-499d-8eb4-79365a02ab53",
-      "company": "Trinzic",
-      "title": "Junior Software Engineer",
-      "location": "Beavercreek, OH",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-19",
-      "age": "26d",
-      "url": "https://applyguy.ai/jobs?company=Trinzic&job=048ee054-b293-499d-8eb4-79365a02ab53&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3001689"
     },
     {
       "id": "custom:amazon:7fa8c5c978dbc33b20fc",
