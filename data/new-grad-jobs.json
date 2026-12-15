@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:50:06.834Z",
+  "updatedAt": "2026-12-15T20:05:12.499Z",
   "jobs": [
     {
       "id": "a7068d18-22b9-4251-88c3-f154c7296d85",
@@ -2226,18 +2226,6 @@
       "age": "57d",
       "url": "https://applyguy.ai/jobs?company=Palantir+Technologies&job=c09d79c4-a6ac-43c1-aee9-01ab920c3ee5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac"
-    },
-    {
-      "id": "f7ebb508-0882-4155-97d4-7fb2c364b3bc",
-      "company": "Philadelphia Corporation for Aging",
-      "title": "Junior Software Developer",
-      "location": "Philadelphia, PA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-10-16",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Philadelphia+Corporation+for+Aging&job=f7ebb508-0882-4155-97d4-7fb2c364b3bc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4594019"
     }
   ]
 }
