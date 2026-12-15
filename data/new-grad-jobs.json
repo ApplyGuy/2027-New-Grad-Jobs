@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:50:09.486Z",
+  "updatedAt": "2026-12-15T23:00:08.742Z",
   "jobs": [
     {
       "id": "0d7bc809-c1bf-4d4d-baac-2f74202500f7",
@@ -24,6 +24,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Mdtkangaroo&job=a7068d18-22b9-4251-88c3-f154c7296d85&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737"
+    },
+    {
+      "id": "9b3867f2-ca2c-4967-82b4-d466f6f238f5",
+      "company": "Nordsonhcm",
+      "title": "Software Engineer I",
+      "location": "Carlsbad, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-15",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Nordsonhcm&job=9b3867f2-ca2c-4967-82b4-d466f6f238f5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101"
     },
     {
       "id": "4b5c1160-fd64-4325-bf80-4083e8ce761a",
