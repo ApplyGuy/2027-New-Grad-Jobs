@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:20:06.808Z",
+  "updatedAt": "2026-12-15T21:30:12.225Z",
   "jobs": [
     {
       "id": "0d7bc809-c1bf-4d4d-baac-2f74202500f7",
@@ -24,6 +24,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Mdtkangaroo&job=a7068d18-22b9-4251-88c3-f154c7296d85&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737"
+    },
+    {
+      "id": "4b5c1160-fd64-4325-bf80-4083e8ce761a",
+      "company": "Shorts Travel Management Inc",
+      "title": "Software Engineer I (remote)",
+      "location": "Remote, U.S.",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-15",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Shorts+Travel+Management+Inc&job=4b5c1160-fd64-4325-bf80-4083e8ce761a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735244"
     },
     {
       "id": "833023fb-fb79-42cc-8621-4e6d074c9da3",
@@ -518,18 +530,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=MetroStar&job=3010f6e0-2d7d-40e7-999c-002dd7654b72&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://metrostar.com/job-post/?gh_jid=8228702003"
-    },
-    {
-      "id": "11d64b88-1c71-4617-9764-22e1d33a2c74",
-      "company": "Motorolasolutions",
-      "title": "Entry level software engineer",
-      "location": "Schaumburg, IL",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-08",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Motorolasolutions&job=11d64b88-1c71-4617-9764-22e1d33a2c74&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668"
     },
     {
       "id": "36b4a612-9a18-4e72-8334-d54cdb977628",
