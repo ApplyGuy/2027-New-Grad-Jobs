@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:20:08.872Z",
+  "updatedAt": "2026-12-16T04:30:11.243Z",
   "jobs": [
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
@@ -566,18 +566,6 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=GRVTY&job=4d4d3f5a-f2a8-49be-aca5-d312f3217933&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/grvty/jobs/4540874009"
-    },
-    {
-      "id": "d701cf5c-ed36-4cc4-84a6-695902fef63c",
-      "company": "GRVTY",
-      "title": "Junior Software Engineer",
-      "location": "Cambridge, MA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-08",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=GRVTY&job=d701cf5c-ed36-4cc4-84a6-695902fef63c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/grvty/jobs/4541078009"
     },
     {
       "id": "93962371-407f-483f-8a99-ade6057db7b1",
