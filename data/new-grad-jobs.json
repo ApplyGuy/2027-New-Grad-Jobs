@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:40:07.473Z",
+  "updatedAt": "2026-12-16T08:50:10.058Z",
   "jobs": [
     {
       "id": "0809ebeb-20f3-47af-8bc5-4b13cebbb6d8",
@@ -336,18 +336,6 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=6ee6dc9e-cda0-4031-9c54-61198ed8b33a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008"
-    },
-    {
-      "id": "91468f1e-6cce-49e9-a29d-daee58387912",
-      "company": "Entrust",
-      "title": "Software Developer I",
-      "location": "Shakopee, MN",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-11",
-      "age": "5d",
-      "url": "https://applyguy.ai/jobs?company=Entrust&job=91468f1e-6cce-49e9-a29d-daee58387912&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509"
     },
     {
       "id": "52963fcb-2edc-4d30-b258-2419cc95aae5",
