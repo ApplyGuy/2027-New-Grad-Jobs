@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-16T02:10:10.260Z",
+  "updatedAt": "2026-12-16T02:20:07.711Z",
   "jobs": [
+    {
+      "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
+      "company": "Ace",
+      "title": "D & A Associate Data Engineer",
+      "location": "Costa Mesa, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-15",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Ace&job=5de66a6c-838d-48a2-836f-a926b03a75ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/D---A-Associate-Data-Engineer_JR202640887"
+    },
     {
       "id": "0d7bc809-c1bf-4d4d-baac-2f74202500f7",
       "company": "DMC Engineering - Campus Recruiting",
@@ -60,6 +72,54 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Pae&job=e3f3f719-146b-419e-a2e2-56b0ab7d0998&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710"
+    },
+    {
+      "id": "58fda6ba-84d7-4d6f-a88c-c4f514359092",
+      "company": "Roblox",
+      "title": "[2027] Engine Software Engineer, Early Career",
+      "location": "San Mateo, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-15",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Roblox&job=58fda6ba-84d7-4d6f-a88c-c4f514359092&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers.roblox.com/jobs/8435831?gh_jid=8435831"
+    },
+    {
+      "id": "35f97738-f090-40af-8279-9e4d1c10808a",
+      "company": "Roblox",
+      "title": "[2027] Frontend Software Engineer, Early Career",
+      "location": "San Mateo, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-15",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Roblox&job=35f97738-f090-40af-8279-9e4d1c10808a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269"
+    },
+    {
+      "id": "c333f6b1-274c-457e-92e3-83b49acc807d",
+      "company": "Roblox",
+      "title": "[2027] Security Software Engineer, Early Career",
+      "location": "San Mateo, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-15",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Roblox&job=c333f6b1-274c-457e-92e3-83b49acc807d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers.roblox.com/jobs/8431693?gh_jid=8431693"
+    },
+    {
+      "id": "a08f006d-f454-42c9-b280-f8078b288f73",
+      "company": "Roblox",
+      "title": "[2027] Machine Learning Engineer, Early Career",
+      "location": "San Mateo, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-15",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Roblox&job=a08f006d-f454-42c9-b280-f8078b288f73&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186"
     },
     {
       "id": "4b5c1160-fd64-4325-bf80-4083e8ce761a",
