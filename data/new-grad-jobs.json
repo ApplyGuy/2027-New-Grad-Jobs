@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:50:06.925Z",
+  "updatedAt": "2026-12-16T20:05:30.343Z",
   "jobs": [
     {
       "id": "0809ebeb-20f3-47af-8bc5-4b13cebbb6d8",
@@ -216,18 +216,6 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Peraton&job=b57d32fb-04a4-4b6c-85ef-ad811b63edd0&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-peraton.icims.com/jobs/183654/junior-software-engineer---java---space-missions/job"
-    },
-    {
-      "id": "89546e59-d969-4319-a0ca-0ee21bc9a8d9",
-      "company": "Quickenloans",
-      "title": "Software Engineer I",
-      "location": "Detroit, MI",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-14",
-      "age": "2d",
-      "url": "https://applyguy.ai/jobs?company=Quickenloans&job=89546e59-d969-4319-a0ca-0ee21bc9a8d9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858"
     },
     {
       "id": "2209b795-e768-4dd8-b85e-0e52a848e02d",
@@ -1360,6 +1348,18 @@
       "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Kira&job=10d9e5b3-78ca-4963-a9e9-0f988e62e888&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7"
+    },
+    {
+      "id": "7da3e9ab-204b-45e9-8873-1fb2d959bab6",
+      "company": "Quickenloans",
+      "title": "Software Engineer I",
+      "location": "Detroit, MI",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-18",
+      "age": "28d",
+      "url": "https://applyguy.ai/jobs?company=Quickenloans&job=7da3e9ab-204b-45e9-8873-1fb2d959bab6&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083877"
     },
     {
       "id": "a35acf4e-7070-40d8-b770-773404dcb6bc",
