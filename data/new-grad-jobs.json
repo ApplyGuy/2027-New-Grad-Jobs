@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:40:05.315Z",
+  "updatedAt": "2026-12-16T17:50:07.469Z",
   "jobs": [
     {
       "id": "0809ebeb-20f3-47af-8bc5-4b13cebbb6d8",
@@ -518,18 +518,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
       "applySupported": false
-    },
-    {
-      "id": "75e83e81-69db-4c6e-9521-5ce3e6d99884",
-      "company": "Comcast",
-      "title": "Software Engineer 1",
-      "location": "New York, NY",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-09",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Comcast&job=75e83e81-69db-4c6e-9521-5ce3e6d99884&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162"
     },
     {
       "id": "17cf2b07-625d-405b-a78a-b82e210e774e",
