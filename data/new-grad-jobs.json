@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-16T20:40:08.472Z",
+  "updatedAt": "2026-12-16T20:50:09.718Z",
   "jobs": [
+    {
+      "id": "93db883e-c5bd-488f-ad8b-e6cca380425b",
+      "company": "Immersion Consulting, LLC",
+      "title": "ANALYST (Jr Software Engineer)",
+      "location": "Annapolis, MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-16",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Immersion+Consulting%2C+LLC&job=93db883e-c5bd-488f-ad8b-e6cca380425b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154"
+    },
     {
       "id": "0809ebeb-20f3-47af-8bc5-4b13cebbb6d8",
       "company": "Lean TECHniques",
