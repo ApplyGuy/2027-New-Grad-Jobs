@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:20:10.960Z",
+  "updatedAt": "2026-12-16T11:30:09.785Z",
   "jobs": [
     {
       "id": "0809ebeb-20f3-47af-8bc5-4b13cebbb6d8",
@@ -592,18 +592,6 @@
       "listingUrl": "https://metrostar.com/job-post/?gh_jid=8228702003"
     },
     {
-      "id": "36b4a612-9a18-4e72-8334-d54cdb977628",
-      "company": "Nike",
-      "title": "Software Engineer I",
-      "location": "Beaverton, OR",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-08",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=Nike&job=36b4a612-9a18-4e72-8334-d54cdb977628&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294"
-    },
-    {
       "id": "941be51f-2b3e-44c0-8080-0d88965ac592",
       "company": "Quantum Space",
       "title": "Flight Software Engineer I",
@@ -806,6 +794,18 @@
       "age": "12d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
+    },
+    {
+      "id": "6f4f9df8-3016-45a1-8a2d-37715a0dd0af",
+      "company": "Nike",
+      "title": "Software Engineer I",
+      "location": "Beaverton, OR",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "12d",
+      "url": "https://applyguy.ai/jobs?company=Nike&job=6f4f9df8-3016-45a1-8a2d-37715a0dd0af&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392"
     },
     {
       "id": "0665f1ef-b0a8-4d50-a186-467d09e06a64",
