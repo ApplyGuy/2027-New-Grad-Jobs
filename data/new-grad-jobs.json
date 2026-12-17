@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:40:14.601Z",
+  "updatedAt": "2026-12-17T18:50:30.300Z",
   "jobs": [
     {
       "id": "8128f5ab-e2b6-4b94-af52-60ffc2f7dbdb",
@@ -36,18 +36,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Lean+TECHniques&job=0809ebeb-20f3-47af-8bc5-4b13cebbb6d8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/leantechniques/0cd3a861-10d8-47cf-895c-201d42c9cc95"
-    },
-    {
-      "id": "193e4a80-cfe5-405f-93dd-d9b6b2ee8035",
-      "company": "Wiley",
-      "title": "Associate Software Engineer - Build & Release Engineer",
-      "location": "Remote, U.S.",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-16",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=Wiley&job=193e4a80-cfe5-405f-93dd-d9b6b2ee8035&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://wiley.wd1.myworkdayjobs.com/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602"
     },
     {
       "id": "0d7bc809-c1bf-4d4d-baac-2f74202500f7",
