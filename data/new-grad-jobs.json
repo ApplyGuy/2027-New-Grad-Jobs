@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:10:05.423Z",
+  "updatedAt": "2026-12-17T02:20:16.106Z",
   "jobs": [
     {
       "id": "93db883e-c5bd-488f-ad8b-e6cca380425b",
@@ -36,18 +36,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Wiley&job=193e4a80-cfe5-405f-93dd-d9b6b2ee8035&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://wiley.wd1.myworkdayjobs.com/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602"
-    },
-    {
-      "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
-      "company": "Ace",
-      "title": "D & A Associate Data Engineer",
-      "location": "Costa Mesa, CA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-15",
-      "age": "2d",
-      "url": "https://applyguy.ai/jobs?company=Ace&job=5de66a6c-838d-48a2-836f-a926b03a75ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/D---A-Associate-Data-Engineer_JR202640887"
     },
     {
       "id": "0d7bc809-c1bf-4d4d-baac-2f74202500f7",
