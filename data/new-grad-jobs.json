@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:40:09.797Z",
+  "updatedAt": "2026-12-18T04:50:08.769Z",
   "jobs": [
     {
       "id": "custom:amazon:765f0b9074277312322c",
@@ -133,6 +133,30 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Medtronic&job=0c55dad5-a418-4ab8-a684-766dbc1452dd&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-I-in-Test--SDET---Onsite_R83967-1"
+    },
+    {
+      "id": "b5ba41e9-4e30-43bd-a61f-34b4f96741c6",
+      "company": "Northrop Grumman",
+      "title": "2027 Associate Software Engineer / Software Engineer",
+      "location": "Melbourne, FL",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-16",
+      "age": "2d",
+      "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=b5ba41e9-4e30-43bd-a61f-34b4f96741c6&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Florida-Melbourne/XMLNAME-2027-Associate-Software-Engineer---Software-Engineer_R10264636-1"
+    },
+    {
+      "id": "b1e45755-b6f9-4544-8682-ca88ad68b974",
+      "company": "Northrop Grumman",
+      "title": "Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT)",
+      "location": "Manhattan Beach, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-16",
+      "age": "2d",
+      "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=b1e45755-b6f9-4544-8682-ca88ad68b974&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666"
     },
     {
       "id": "193e4a80-cfe5-405f-93dd-d9b6b2ee8035",
@@ -566,18 +590,6 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Northwesternmutual&job=c9070d99-61cb-46d2-8871-853011221f8d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Associate-Software-Engineer_JR-46340"
-    },
-    {
-      "id": "239ac968-fde7-4c0f-847e-31b9c5081a30",
-      "company": "NXP Semiconductors",
-      "title": "Entry Level HPC/Linux DevOps Engineer",
-      "location": "Austin, TX",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-10",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=NXP+Semiconductors&job=239ac968-fde7-4c0f-847e-31b9c5081a30&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://nxp.wd116.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-HPC-Linux-DevOps-Engineer_R-10068433"
     },
     {
       "id": "95c03244-ec59-4b01-b38a-e1125d4d6fa8",
