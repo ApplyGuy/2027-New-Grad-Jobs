@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:20:14.672Z",
+  "updatedAt": "2026-12-18T16:30:09.876Z",
   "jobs": [
     {
       "id": "a19b1b34-8311-4e23-9e43-70454c81deff",
@@ -73,19 +73,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Gauntlet&job=8128f5ab-e2b6-4b94-af52-60ffc2f7dbdb&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565"
-    },
-    {
-      "id": "custom:microsoft:6d6c90f7032131386171",
-      "company": "Microsoft",
-      "title": "Software Engineer IDNA",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-17",
-      "age": "1d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
-      "applySupported": false
     },
     {
       "id": "d3d413c1-2294-4364-8a61-3564fc02fa4f",
@@ -254,6 +241,18 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=b1e45755-b6f9-4544-8682-ca88ad68b974&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666"
+    },
+    {
+      "id": "011407d9-7db8-4d68-bb35-de98018e1ce9",
+      "company": "Protective",
+      "title": "Associate Data Engineer (Fabric, Power BI, SQL) – P&C Specialty Insurance",
+      "location": "New York City, NY",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-16",
+      "age": "2d",
+      "url": "https://applyguy.ai/jobs?company=Protective&job=011407d9-7db8-4d68-bb35-de98018e1ce9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://jobs.lever.co/protective/cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0"
     },
     {
       "id": "193e4a80-cfe5-405f-93dd-d9b6b2ee8035",
@@ -436,19 +435,6 @@
       "listingUrl": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858"
     },
     {
-      "id": "custom:microsoft:ac55e085bb4043fc28dc",
-      "company": "Microsoft",
-      "title": "Software Engineer - Red Team",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-13",
-      "age": "5d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557136543",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557136543",
-      "applySupported": false
-    },
-    {
       "id": "2209b795-e768-4dd8-b85e-0e52a848e02d",
       "company": "Boeing",
       "title": "Associate Software Engineer",
@@ -569,19 +555,6 @@
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008"
     },
     {
-      "id": "custom:microsoft:97ae11184b2204ecf6e1",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - TS/SCI",
-      "location": "Reston, VA · Redmond, WA · MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-11",
-      "age": "7d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
-      "applySupported": false
-    },
-    {
       "id": "52963fcb-2edc-4d30-b258-2419cc95aae5",
       "company": "Netic",
       "title": "Software Engineer, Product (New Grad)",
@@ -592,18 +565,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Netic&job=52963fcb-2edc-4d30-b258-2419cc95aae5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf"
-    },
-    {
-      "id": "9000d7ba-9ce0-4632-83c7-afe05c29f8e8",
-      "company": "Protective",
-      "title": "Associate Data Engineer - Obsidian",
-      "location": "New York City, NY",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-11",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Protective&job=9000d7ba-9ce0-4632-83c7-afe05c29f8e8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://jobs.lever.co/protective/ca7625e3-2cdb-4f9d-b0a4-8d4c3d172a10"
     },
     {
       "id": "ff3e7632-87e0-4a0e-886e-6fcd777f28ea",
@@ -740,19 +701,6 @@
       "applySupported": false
     },
     {
-      "id": "custom:microsoft:115532aec6b6eaf888a0",
-      "company": "Microsoft",
-      "title": "Site Reliability Engineer",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-09",
-      "age": "9d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557115217",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557115217",
-      "applySupported": false
-    },
-    {
       "id": "17cf2b07-625d-405b-a78a-b82e210e774e",
       "company": "nCino, Inc.",
       "title": "Associate Software Engineer - AWS Platform",
@@ -885,19 +833,6 @@
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1"
     },
     {
-      "id": "custom:microsoft:03bdde1a679f53a6015d",
-      "company": "Microsoft",
-      "title": "Software Engineering, CoreAI",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-07",
-      "age": "11d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
-      "applySupported": false
-    },
-    {
       "id": "158c962c-748e-4e93-9fa8-357f63c2cc97",
       "company": "Shield",
       "title": "Engineer I, Software Integration - New Grad - 6214",
@@ -992,19 +927,6 @@
       "age": "14d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
-    },
-    {
-      "id": "custom:microsoft:442e8d5dab9a4b94b597",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - POLY",
-      "location": "MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "14d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "applySupported": false
     },
     {
       "id": "0665f1ef-b0a8-4d50-a186-467d09e06a64",
