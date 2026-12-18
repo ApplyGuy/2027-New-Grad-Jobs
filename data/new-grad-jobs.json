@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:50:05.947Z",
+  "updatedAt": "2026-12-18T03:05:11.387Z",
   "jobs": [
     {
       "id": "custom:amazon:765f0b9074277312322c",
@@ -147,7 +147,7 @@
       "listingUrl": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737"
     },
     {
-      "id": "8858b872-b47b-4aa0-bfc9-b5325ed5e175",
+      "id": "ecfbdfe1-8555-4b27-a729-2203aa1fa704",
       "company": "NVIDIA",
       "title": "Systems Software Engineer - New College Grad 2026",
       "location": "Hillsboro, OR",
@@ -155,8 +155,8 @@
       "matchKind": "explicit",
       "posted": "2026-12-15",
       "age": "3d",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=8858b872-b47b-4aa0-bfc9-b5325ed5e175&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=ecfbdfe1-8555-4b27-a729-2203aa1fa704&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
     },
     {
       "id": "e3f3f719-146b-419e-a2e2-56b0ab7d0998",
@@ -231,6 +231,30 @@
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735244"
     },
     {
+      "id": "7fd6d372-5666-4714-ad4a-a1b42d2a3e0a",
+      "company": "Tandemdiabetes",
+      "title": "Embedded Software Engineer I",
+      "location": "High Bluff, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-15",
+      "age": "3d",
+      "url": "https://applyguy.ai/jobs?company=Tandemdiabetes&job=7fd6d372-5666-4714-ad4a-a1b42d2a3e0a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1"
+    },
+    {
+      "id": "246a348d-ca51-4d4f-8b6b-514d8f230c12",
+      "company": "Trinzic",
+      "title": "Junior Software Engineer",
+      "location": "Beavercreek, OH",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-15",
+      "age": "3d",
+      "url": "https://applyguy.ai/jobs?company=Trinzic&job=246a348d-ca51-4d4f-8b6b-514d8f230c12&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3002261"
+    },
+    {
       "id": "833023fb-fb79-42cc-8621-4e6d074c9da3",
       "company": "Engrain",
       "title": "Junior Software Engineer",
@@ -265,6 +289,30 @@
       "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Peraton&job=b57d32fb-04a4-4b6c-85ef-ad811b63edd0&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-peraton.icims.com/jobs/183654/junior-software-engineer---java---space-missions/job"
+    },
+    {
+      "id": "89546e59-d969-4319-a0ca-0ee21bc9a8d9",
+      "company": "Quickenloans",
+      "title": "Software Engineer I",
+      "location": "Detroit, MI",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-14",
+      "age": "4d",
+      "url": "https://applyguy.ai/jobs?company=Quickenloans&job=89546e59-d969-4319-a0ca-0ee21bc9a8d9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858"
+    },
+    {
+      "id": "2209b795-e768-4dd8-b85e-0e52a848e02d",
+      "company": "Boeing",
+      "title": "Associate Software Engineer",
+      "location": "Berkeley, MO",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-12",
+      "age": "6d",
+      "url": "https://applyguy.ai/jobs?company=Boeing&job=2209b795-e768-4dd8-b85e-0e52a848e02d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131"
     },
     {
       "id": "f15137d5-5f95-4631-96cc-8dbb853f2705",
@@ -423,6 +471,42 @@
       "listingUrl": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002"
     },
     {
+      "id": "956fe48b-e5e4-4e7d-8f59-ff759a06fa94",
+      "company": "Trinzic",
+      "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
+      "location": "Moffett Field, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-11",
+      "age": "7d",
+      "url": "https://applyguy.ai/jobs?company=Trinzic&job=956fe48b-e5e4-4e7d-8f59-ff759a06fa94&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1"
+    },
+    {
+      "id": "f5c7716c-d007-46f5-8c6a-120e6cb3fa08",
+      "company": "Unum",
+      "title": "Software Engineer I -  AWS and hands-on .NET development is required",
+      "location": "Chattanooga Tennessee",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-11",
+      "age": "7d",
+      "url": "https://applyguy.ai/jobs?company=Unum&job=f5c7716c-d007-46f5-8c6a-120e6cb3fa08&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://unum.wd1.myworkdayjobs.com/external/job/Chattanooga-Tennessee-USA/Software-Engineer-I----AWS-and-hands-on-NET-development-is-required_836885"
+    },
+    {
+      "id": "9a43f319-9d46-4722-8562-0610a362d11b",
+      "company": "Unum",
+      "title": "Software Engineer I",
+      "location": "Columbia South Carolina",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-11",
+      "age": "7d",
+      "url": "https://applyguy.ai/jobs?company=Unum&job=9a43f319-9d46-4722-8562-0610a362d11b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://unum.wd1.myworkdayjobs.com/external/job/Columbia-South-Carolina-USA/Software-Engineer-I_836662"
+    },
+    {
       "id": "d3fd3b78-cea9-424d-b04c-918cb11a2b35",
       "company": "World View",
       "title": "Software Engineer I (Entry Level)",
@@ -446,6 +530,18 @@
       "url": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
       "applySupported": false
+    },
+    {
+      "id": "c9070d99-61cb-46d2-8871-853011221f8d",
+      "company": "Northwesternmutual",
+      "title": "Associate Software Engineer",
+      "location": "Milwaukee, WI Corporate",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-10",
+      "age": "8d",
+      "url": "https://applyguy.ai/jobs?company=Northwesternmutual&job=c9070d99-61cb-46d2-8871-853011221f8d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Associate-Software-Engineer_JR-46340"
     },
     {
       "id": "239ac968-fde7-4c0f-847e-31b9c5081a30",
@@ -482,6 +578,18 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=3de2ea0c-86d3-4f28-ae51-0bc4976e9bf9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CORALVILLE-155--2855-Heartland-Dr--HEARTLAND-BLDG-155/Software-Engineer--Hybrid-_01893326"
+    },
+    {
+      "id": "b5357911-1fd6-403d-b39a-53c13fa5e98b",
+      "company": "U.S. Bank",
+      "title": "Software Engineer 1 (Mainframe/Cobol)",
+      "location": "Irving, TX",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-10",
+      "age": "8d",
+      "url": "https://applyguy.ai/jobs?company=U.S.+Bank&job=b5357911-1fd6-403d-b39a-53c13fa5e98b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Irving-TX/Software-Engineer-1--Mainframe-Cobol-_2026-0038224"
     },
     {
       "id": "custom:amazon:8c89c86380832db7e0ec",
@@ -641,6 +749,18 @@
       "listingUrl": "https://www.ds2.com/jobs/?gh_jid=4535099009"
     },
     {
+      "id": "22218cbc-a175-4bee-af70-c916777a4d2c",
+      "company": "Leidos",
+      "title": "Junior Software Engineer",
+      "location": "Clarksburg, WV",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-07",
+      "age": "11d",
+      "url": "https://applyguy.ai/jobs?company=Leidos&job=22218cbc-a175-4bee-af70-c916777a4d2c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1"
+    },
+    {
       "id": "158c962c-748e-4e93-9fa8-357f63c2cc97",
       "company": "Shield",
       "title": "Engineer I, Software Integration - New Grad - 6214",
@@ -651,6 +771,18 @@
       "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=158c962c-748e-4e93-9fa8-357f63c2cc97&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252"
+    },
+    {
+      "id": "aae36a28-8d59-44ec-9220-5ad11a3f4d17",
+      "company": "Wgu",
+      "title": "Associate Software Engineer",
+      "location": "Salt Lake City, UT",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-07",
+      "age": "11d",
+      "url": "https://applyguy.ai/jobs?company=Wgu&job=aae36a28-8d59-44ec-9220-5ad11a3f4d17&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://wgu.wd5.myworkdayjobs.com/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835"
     },
     {
       "id": "e99f3751-eb45-42a2-8693-107fa517dc9d",
@@ -701,6 +833,18 @@
       "listingUrl": "https://jobs.lever.co/clearedge/247984c5-4d91-4e5a-8252-05334488b19c"
     },
     {
+      "id": "91facc32-b508-4808-a069-ab25884f8fde",
+      "company": "Generalmotors",
+      "title": "Software Engineer AV HIL Platform and Services (Early Career)",
+      "location": "Sunnyvale, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-04",
+      "age": "14d",
+      "url": "https://applyguy.ai/jobs?company=Generalmotors&job=91facc32-b508-4808-a069-ab25884f8fde&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139"
+    },
+    {
       "id": "25661e86-3517-46ef-82d4-78c11387721a",
       "company": "Leidos",
       "title": "Junior Software Engineer",
@@ -747,6 +891,30 @@
       "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Relativity+Space&job=d973421d-1638-4232-b08c-e13f2012a396&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002"
+    },
+    {
+      "id": "d9beae8a-db21-41e4-9573-ea489acd3759",
+      "company": "Visa",
+      "title": "Associate Data Engineer",
+      "location": "Foster City, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-03",
+      "age": "15d",
+      "url": "https://applyguy.ai/jobs?company=Visa&job=d9beae8a-db21-41e4-9573-ea489acd3759&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://visa.wd5.myworkdayjobs.com/visa/job/US---Foster-City-CA/Associate-Data-Engineer_REF089618W"
+    },
+    {
+      "id": "4c1622d9-988c-41d4-8c1b-adc187b3004d",
+      "company": "Adobe",
+      "title": "2027 University Graduate - Machine Learning Engineer",
+      "location": "San Jose, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-02",
+      "age": "16d",
+      "url": "https://applyguy.ai/jobs?company=Adobe&job=4c1622d9-988c-41d4-8c1b-adc187b3004d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575"
     },
     {
       "id": "caaabde4-ecf0-49dd-834c-45c1b14e9529",
@@ -845,6 +1013,18 @@
       "listingUrl": "https://job-boards.greenhouse.io/verkada/jobs/5298961007"
     },
     {
+      "id": "4380e5a9-3511-40cc-8603-e403a8479e06",
+      "company": "Marvell",
+      "title": "Software/Firmware Engineer - Early Career (Dec 2026/Jan 2027 Start)",
+      "location": "Santa Clara, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-11-30",
+      "age": "18d",
+      "url": "https://applyguy.ai/jobs?company=Marvell&job=4380e5a9-3511-40cc-8603-e403a8479e06&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2"
+    },
+    {
       "id": "055e83a6-71fb-4750-b3da-2878925f274f",
       "company": "Meyer Distributing",
       "title": "Junior Full Stack Developer",
@@ -855,6 +1035,18 @@
       "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Meyer+Distributing&job=055e83a6-71fb-4750-b3da-2878925f274f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129"
+    },
+    {
+      "id": "a7db34d9-f7ad-41d3-b0cf-f7376b93efe7",
+      "company": "NVIDIA",
+      "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
+      "location": "Santa Clara, CA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-11-30",
+      "age": "18d",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=a7db34d9-f7ad-41d3-b0cf-f7376b93efe7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
     },
     {
       "id": "8330be4c-1227-4680-a595-b0f146b09768",
@@ -917,6 +1109,30 @@
       "listingUrl": "https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c"
     },
     {
+      "id": "f2ed72cf-9812-4b1f-ac4e-36c14a8fe309",
+      "company": "Usaa",
+      "title": "Software Engineer I",
+      "location": "Plano Legacy",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-25",
+      "age": "23d",
+      "url": "https://applyguy.ai/jobs?company=Usaa&job=f2ed72cf-9812-4b1f-ac4e-36c14a8fe309&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/Plano-Legacy/Software-Engineer-I_R0122824"
+    },
+    {
+      "id": "ab1ca117-d1a9-44ee-9198-6842ab8bb097",
+      "company": "Visa",
+      "title": "Associate Data Engineer, AI Studio",
+      "location": "Austin, TX",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-25",
+      "age": "23d",
+      "url": "https://applyguy.ai/jobs?company=Visa&job=ab1ca117-d1a9-44ee-9198-6842ab8bb097&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://visa.wd5.myworkdayjobs.com/visa/job/US---Austin-TX/Associate-Data-Engineer--AI-Studio_REF090692W"
+    },
+    {
       "id": "d9273f53-708a-4d8d-a3f1-121b2f544705",
       "company": "XPENG",
       "title": "Software Engineer - Computing Platform (New Graduate)",
@@ -975,6 +1191,18 @@
       "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Serko+Ltd&job=ec3a9a13-e7d9-4409-b9e5-1ac7971a7d7e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.workable.com/view/tja2RLmDxi4fs9WjwRwRRa/hybrid-software-engineer-1-in-seattle-at-serko-ltd"
+    },
+    {
+      "id": "60f743b9-bba3-4042-9f87-0b88f27d223d",
+      "company": "Tplink",
+      "title": "2026 Early Career Embedded Software Engineer",
+      "location": "US 10 Mauchly",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-11-24",
+      "age": "24d",
+      "url": "https://applyguy.ai/jobs?company=Tplink&job=60f743b9-bba3-4042-9f87-0b88f27d223d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://tplink.wd503.myworkdayjobs.com/External/job/US-10-Mauchly/XMLNAME-2026-Early-Career-Embedded-Software-Engineer_R26_0000000032"
     },
     {
       "id": "4b8e85b0-30c8-4b65-9b30-864c1c0f2351",
@@ -1158,18 +1386,6 @@
       "listingUrl": "https://themis-insight.breezy.hr/p/95e32cca797f-software-engineer-1-3-data"
     },
     {
-      "id": "048ee054-b293-499d-8eb4-79365a02ab53",
-      "company": "Trinzic",
-      "title": "Junior Software Engineer",
-      "location": "Beavercreek, OH",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-19",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=Trinzic&job=048ee054-b293-499d-8eb4-79365a02ab53&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3001689"
-    },
-    {
       "id": "custom:amazon:7fa8c5c978dbc33b20fc",
       "company": "Amazon",
       "title": "Software Engineer I",
@@ -1193,18 +1409,6 @@
       "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Kira&job=10d9e5b3-78ca-4963-a9e9-0f988e62e888&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7"
-    },
-    {
-      "id": "7da3e9ab-204b-45e9-8873-1fb2d959bab6",
-      "company": "Quickenloans",
-      "title": "Software Engineer I",
-      "location": "Detroit, MI",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-18",
-      "age": "30d",
-      "url": "https://applyguy.ai/jobs?company=Quickenloans&job=7da3e9ab-204b-45e9-8873-1fb2d959bab6&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083877"
     },
     {
       "id": "a35acf4e-7070-40d8-b770-773404dcb6bc",
@@ -1665,6 +1869,18 @@
       "listingUrl": "https://jorieai.bamboohr.com/careers/165"
     },
     {
+      "id": "eb52706c-00ef-48bd-9611-6ee568f4fcc3",
+      "company": "Cisive",
+      "title": "Associate Software Developer",
+      "location": "Headquarters, MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-05",
+      "age": "43d",
+      "url": "https://applyguy.ai/jobs?company=Cisive&job=eb52706c-00ef-48bd-9611-6ee568f4fcc3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://cisive.wd108.myworkdayjobs.com/Cisive/job/Headquarters-MD/Associate-Software-Developer_JR100449-1"
+    },
+    {
       "id": "e9349f85-f5bc-4da3-912c-12f82f7dd381",
       "company": "Cmu",
       "title": "Associate Software Engineer",
@@ -1725,7 +1941,7 @@
       "listingUrl": "https://maxar.wd1.myworkdayjobs.com/vantor/job/Herndon-VA/Junior-Data-Engineer--TS-SCI-_R24862-3"
     },
     {
-      "id": "860f87e7-252a-49e5-bdef-d43408c88f1c",
+      "id": "93a9b971-43bb-4614-98a5-f36531806b93",
       "company": "Relx",
       "title": "Tech Accelerate Graduate Program - Software Engineer I",
       "location": "Alpharetta, GA",
@@ -1733,8 +1949,8 @@
       "matchKind": "explicit",
       "posted": "2026-11-03",
       "age": "45d",
-      "url": "https://applyguy.ai/jobs?company=Relx&job=860f87e7-252a-49e5-bdef-d43408c88f1c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://relx.wd3.myworkdayjobs.com/relx/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836-1"
+      "url": "https://applyguy.ai/jobs?company=Relx&job=93a9b971-43bb-4614-98a5-f36531806b93&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://relx.wd3.myworkdayjobs.com/risksolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836"
     },
     {
       "id": "c6c15d25-c05d-4aca-b999-c84e2492df48",
