@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-18T10:10:07.032Z",
+  "updatedAt": "2026-12-18T10:20:08.185Z",
   "jobs": [
+    {
+      "id": "f1ce9f14-86f8-4778-bffe-e8cb4047efd5",
+      "company": "U.S. Bank",
+      "title": "Software Engineer 1 2026-0034153 Associate Software Engineer (Back-end Distributed systems)",
+      "location": "Atlanta, GA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=U.S.+Bank&job=f1ce9f14-86f8-4778-bffe-e8cb4047efd5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Atlanta-GA/Software-Engineer-1-2026-0034153-Associate-Software-Engineer--Back-end-Distributed-systems-_2026-0038960"
+    },
     {
       "id": "custom:amazon:765f0b9074277312322c",
       "company": "Amazon",
@@ -713,18 +725,6 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=3de2ea0c-86d3-4f28-ae51-0bc4976e9bf9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CORALVILLE-155--2855-Heartland-Dr--HEARTLAND-BLDG-155/Software-Engineer--Hybrid-_01893326"
-    },
-    {
-      "id": "b5357911-1fd6-403d-b39a-53c13fa5e98b",
-      "company": "U.S. Bank",
-      "title": "Software Engineer 1 (Mainframe/Cobol)",
-      "location": "Irving, TX",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-10",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=U.S.+Bank&job=b5357911-1fd6-403d-b39a-53c13fa5e98b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Irving-TX/Software-Engineer-1--Mainframe-Cobol-_2026-0038224"
     },
     {
       "id": "custom:amazon:8c89c86380832db7e0ec",
