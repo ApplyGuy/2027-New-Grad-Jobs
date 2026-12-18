@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:00:08.476Z",
+  "updatedAt": "2026-12-18T23:10:05.833Z",
   "jobs": [
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
@@ -49,6 +49,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Dtna&job=c869cea6-4c40-40cd-90e2-1508e55c7c31&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://dtna.wd5.myworkdayjobs.com/dtna_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129"
+    },
+    {
+      "id": "1b598e0e-5c36-4ae4-8c6b-00e44fcd71e8",
+      "company": "Leidos",
+      "title": "Junior Software Developer",
+      "location": "Washington, DC",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Leidos&job=1b598e0e-5c36-4ae4-8c6b-00e44fcd71e8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Washington-DC/Junior-Software-Developer_R-00199175"
     },
     {
       "id": "9f25e816-da52-466f-beb3-abd340687a3b",
