@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:20:08.280Z",
+  "updatedAt": "2026-12-18T23:30:11.087Z",
   "jobs": [
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
@@ -49,6 +49,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Dtna&job=c869cea6-4c40-40cd-90e2-1508e55c7c31&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://dtna.wd5.myworkdayjobs.com/dtna_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129"
+    },
+    {
+      "id": "70efd270-5f37-4cd9-a0a3-42bedd0ac848",
+      "company": "Expression",
+      "title": "Junior Data Engineer (DEA)",
+      "location": "Arlington, VA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Expression&job=70efd270-5f37-4cd9-a0a3-42bedd0ac848&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://expression-networks.breezy.hr/p/84ba5b50591e-junior-data-engineer-dea"
     },
     {
       "id": "1b598e0e-5c36-4ae4-8c6b-00e44fcd71e8",
