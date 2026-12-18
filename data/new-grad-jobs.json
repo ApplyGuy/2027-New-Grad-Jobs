@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:30:06.657Z",
+  "updatedAt": "2026-12-18T21:40:05.263Z",
   "jobs": [
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
@@ -12,6 +12,19 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Ace&job=5de66a6c-838d-48a2-836f-a926b03a75ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/D---A-Associate-Data-Engineer_JR202640887"
+    },
+    {
+      "id": "custom:amazon:66861f223b4a4feb220c",
+      "company": "Amazon",
+      "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+      "location": "San Francisco, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations",
+      "listingUrl": "https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations",
+      "applySupported": false
     },
     {
       "id": "c869cea6-4c40-40cd-90e2-1508e55c7c31",
