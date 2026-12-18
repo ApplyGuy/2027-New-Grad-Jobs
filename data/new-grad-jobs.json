@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:10:12.072Z",
+  "updatedAt": "2026-12-18T05:20:11.024Z",
   "jobs": [
     {
       "id": "custom:amazon:765f0b9074277312322c",
@@ -37,6 +37,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Gauntlet&job=8128f5ab-e2b6-4b94-af52-60ffc2f7dbdb&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565"
+    },
+    {
+      "id": "86438d58-eab6-43b0-9818-04392ba56ad3",
+      "company": "NVIDIA",
+      "title": "Software Verification Engineer - New College Grad 2027",
+      "location": "Westford, MA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-17",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=86438d58-eab6-43b0-9818-04392ba56ad3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657"
     },
     {
       "id": "9135478d-7902-4989-8082-136442404d7f",
@@ -975,18 +987,6 @@
       "age": "16d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=dfc2da48-02bf-49c9-aeb7-15ba364d9466&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098"
-    },
-    {
-      "id": "a1183af5-4137-48a7-9f4c-84cb00c65212",
-      "company": "Gruve",
-      "title": "Junior Full Stack Developer",
-      "location": "California",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-01",
-      "age": "17d",
-      "url": "https://applyguy.ai/jobs?company=Gruve&job=a1183af5-4137-48a7-9f4c-84cb00c65212&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://gruve.ai/careers/?gh_jid=5496553008"
     },
     {
       "id": "8d559019-e732-4d5f-af02-a3f70a0f7f27",
