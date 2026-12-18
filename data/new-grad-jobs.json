@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:00:08.117Z",
+  "updatedAt": "2026-12-18T11:10:05.391Z",
   "jobs": [
     {
       "id": "f1ce9f14-86f8-4778-bffe-e8cb4047efd5",
@@ -63,6 +63,19 @@
       "listingUrl": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565"
     },
     {
+      "id": "custom:microsoft:6d6c90f7032131386171",
+      "company": "Microsoft",
+      "title": "Software Engineer IDNA",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-17",
+      "age": "1d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
+      "applySupported": false
+    },
+    {
       "id": "d3d413c1-2294-4364-8a61-3564fc02fa4f",
       "company": "Nike",
       "title": "Software Engineer I",
@@ -75,7 +88,7 @@
       "listingUrl": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041"
     },
     {
-      "id": "3fd8c457-c339-44f6-89ce-1a3473f23c18",
+      "id": "86438d58-eab6-43b0-9818-04392ba56ad3",
       "company": "NVIDIA",
       "title": "Software Verification Engineer - New College Grad 2027",
       "location": "Westford, MA",
@@ -83,8 +96,8 @@
       "matchKind": "explicit",
       "posted": "2026-12-17",
       "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=3fd8c457-c339-44f6-89ce-1a3473f23c18&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657"
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=86438d58-eab6-43b0-9818-04392ba56ad3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657"
     },
     {
       "id": "f8db64d2-e7ba-4438-b388-81f256494caf",
@@ -423,6 +436,19 @@
       "listingUrl": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858"
     },
     {
+      "id": "custom:microsoft:ac55e085bb4043fc28dc",
+      "company": "Microsoft",
+      "title": "Software Engineer - Red Team",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-13",
+      "age": "5d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557136543",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557136543",
+      "applySupported": false
+    },
+    {
       "id": "2209b795-e768-4dd8-b85e-0e52a848e02d",
       "company": "Boeing",
       "title": "Associate Software Engineer",
@@ -541,6 +567,19 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=6ee6dc9e-cda0-4031-9c54-61198ed8b33a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008"
+    },
+    {
+      "id": "custom:microsoft:97ae11184b2204ecf6e1",
+      "company": "Microsoft",
+      "title": "Software Engineer - CTJ - TS/SCI",
+      "location": "Reston, VA · Redmond, WA · MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-11",
+      "age": "7d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
+      "applySupported": false
     },
     {
       "id": "52963fcb-2edc-4d30-b258-2419cc95aae5",
@@ -701,6 +740,19 @@
       "applySupported": false
     },
     {
+      "id": "custom:microsoft:115532aec6b6eaf888a0",
+      "company": "Microsoft",
+      "title": "Site Reliability Engineer",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-09",
+      "age": "9d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557115217",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557115217",
+      "applySupported": false
+    },
+    {
       "id": "17cf2b07-625d-405b-a78a-b82e210e774e",
       "company": "nCino, Inc.",
       "title": "Associate Software Engineer - AWS Platform",
@@ -833,6 +885,19 @@
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1"
     },
     {
+      "id": "custom:microsoft:03bdde1a679f53a6015d",
+      "company": "Microsoft",
+      "title": "Software Engineering, CoreAI",
+      "location": "Redmond, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-07",
+      "age": "11d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
+      "applySupported": false
+    },
+    {
       "id": "158c962c-748e-4e93-9fa8-357f63c2cc97",
       "company": "Shield",
       "title": "Engineer I, Software Integration - New Grad - 6214",
@@ -927,6 +992,19 @@
       "age": "14d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
+    },
+    {
+      "id": "custom:microsoft:442e8d5dab9a4b94b597",
+      "company": "Microsoft",
+      "title": "Software Engineer - CTJ - POLY",
+      "location": "MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-04",
+      "age": "14d",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+      "applySupported": false
     },
     {
       "id": "0665f1ef-b0a8-4d50-a186-467d09e06a64",
