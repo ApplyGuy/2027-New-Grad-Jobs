@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:30:07.922Z",
+  "updatedAt": "2026-12-18T03:40:40.129Z",
   "jobs": [
     {
       "id": "custom:amazon:765f0b9074277312322c",
@@ -110,6 +110,18 @@
       "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Lean+TECHniques&job=0809ebeb-20f3-47af-8bc5-4b13cebbb6d8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/leantechniques/0cd3a861-10d8-47cf-895c-201d42c9cc95"
+    },
+    {
+      "id": "c2bf3cf4-34a6-4f17-871d-5165a09e6753",
+      "company": "Litera",
+      "title": "Associate Software Engineer",
+      "location": "Denver, CO",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-16",
+      "age": "2d",
+      "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
     },
     {
       "id": "0c55dad5-a418-4ab8-a684-766dbc1452dd",
