@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:40:05.424Z",
+  "updatedAt": "2026-12-18T19:50:05.075Z",
   "jobs": [
     {
       "id": "a19b1b34-8311-4e23-9e43-70454c81deff",
@@ -24,19 +24,6 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=U.S.+Bank&job=f1ce9f14-86f8-4778-bffe-e8cb4047efd5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Atlanta-GA/Software-Engineer-1-2026-0034153-Associate-Software-Engineer--Back-end-Distributed-systems-_2026-0038960"
-    },
-    {
-      "id": "custom:amazon:765f0b9074277312322c",
-      "company": "Amazon",
-      "title": "Software Engineer I, Creator Monetization",
-      "location": "San Francisco, CA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-17",
-      "age": "1d",
-      "url": "https://www.amazon.jobs/en/jobs/10629030/software-engineer-i-creator-monetization",
-      "listingUrl": "https://www.amazon.jobs/en/jobs/10629030/software-engineer-i-creator-monetization",
-      "applySupported": false
     },
     {
       "id": "bc249fb0-ff34-4e0b-a634-301dc2807930",
