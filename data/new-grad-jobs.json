@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:10:08.160Z",
+  "updatedAt": "2026-12-18T12:20:17.514Z",
   "jobs": [
     {
       "id": "f1ce9f14-86f8-4778-bffe-e8cb4047efd5",
@@ -266,18 +266,6 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=0d7bc809-c1bf-4d4d-baac-2f74202500f7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008"
-    },
-    {
-      "id": "a7068d18-22b9-4251-88c3-f154c7296d85",
-      "company": "Mdtkangaroo",
-      "title": "Software Engineer I - Mobile Apps",
-      "location": "San Diego, CA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-15",
-      "age": "3d",
-      "url": "https://applyguy.ai/jobs?company=Mdtkangaroo&job=a7068d18-22b9-4251-88c3-f154c7296d85&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737"
     },
     {
       "id": "ecfbdfe1-8555-4b27-a729-2203aa1fa704",
