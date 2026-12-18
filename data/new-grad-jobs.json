@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:50:06.945Z",
+  "updatedAt": "2026-12-18T06:10:08.115Z",
   "jobs": [
     {
       "id": "custom:amazon:765f0b9074277312322c",
@@ -25,6 +25,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Boeing&job=bc249fb0-ff34-4e0b-a634-301dc2807930&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026527390-1"
+    },
+    {
+      "id": "82ba239c-d36c-431b-a024-8d6b4ca6bcc7",
+      "company": "Buildforce",
+      "title": "Associate Software Engineer",
+      "location": "Austin, TX",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-17",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Buildforce&job=82ba239c-d36c-431b-a024-8d6b4ca6bcc7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://jobs.ashbyhq.com/buildforce/7abfe40f-70e9-4793-a480-398014f5dae0"
     },
     {
       "id": "8128f5ab-e2b6-4b94-af52-60ffc2f7dbdb",
@@ -61,6 +73,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=86438d58-eab6-43b0-9818-04392ba56ad3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657"
+    },
+    {
+      "id": "f8db64d2-e7ba-4438-b388-81f256494caf",
+      "company": "Pae",
+      "title": "Software Engineer 1",
+      "location": "Hanover, MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-17",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Pae&job=f8db64d2-e7ba-4438-b388-81f256494caf&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1"
     },
     {
       "id": "9135478d-7902-4989-8082-136442404d7f",
