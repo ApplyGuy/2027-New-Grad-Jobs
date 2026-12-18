@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:50:07.711Z",
+  "updatedAt": "2026-12-18T22:05:08.832Z",
   "jobs": [
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
@@ -27,6 +27,18 @@
       "applySupported": false
     },
     {
+      "id": "2043ebd5-89b6-4a0f-9d43-9d3badb9a24f",
+      "company": "Boeing",
+      "title": "Associate Software Engineer",
+      "location": "Maryland Heights, MO",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Boeing&job=2043ebd5-89b6-4a0f-9d43-9d3badb9a24f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526323-1"
+    },
+    {
       "id": "c869cea6-4c40-40cd-90e2-1508e55c7c31",
       "company": "Dtna",
       "title": "Junior Full Stack Developer / BSA - CHEC",
@@ -37,6 +49,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Dtna&job=c869cea6-4c40-40cd-90e2-1508e55c7c31&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://dtna.wd5.myworkdayjobs.com/dtna_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129"
+    },
+    {
+      "id": "9f25e816-da52-466f-beb3-abd340687a3b",
+      "company": "Mastercard",
+      "title": "Software Engineer I",
+      "location": "O'Fallon, MO",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-18",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Mastercard&job=9f25e816-da52-466f-beb3-abd340687a3b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725"
     },
     {
       "id": "a19b1b34-8311-4e23-9e43-70454c81deff",
