@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:20:25.035Z",
+  "updatedAt": "2026-12-18T03:30:07.922Z",
   "jobs": [
     {
       "id": "custom:amazon:765f0b9074277312322c",
@@ -1426,18 +1426,6 @@
       "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Formlabs&job=ac523264-70e7-47ec-81e1-10910e61986a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093"
-    },
-    {
-      "id": "9d460b0a-54e0-40cb-9542-d65d2c6c756b",
-      "company": "Hpe",
-      "title": "Systems / Software Engineer I Graduate",
-      "location": "Sunnyvale, CA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-19",
-      "age": "29d",
-      "url": "https://applyguy.ai/jobs?company=Hpe&job=9d460b0a-54e0-40cb-9542-d65d2c6c756b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems---Software-Engineer-I-Graduate_1214972-1"
     },
     {
       "id": "9150b6a1-f3a7-467b-91dd-57d9b2d28538",
