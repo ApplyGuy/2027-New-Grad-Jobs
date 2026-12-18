@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:40:09.240Z",
+  "updatedAt": "2026-12-18T16:50:07.047Z",
   "jobs": [
     {
       "id": "a19b1b34-8311-4e23-9e43-70454c81deff",
@@ -589,18 +589,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=SpaceX&job=cc66ab29-60d7-42d0-8ffb-c379b92a6346&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002"
-    },
-    {
-      "id": "956fe48b-e5e4-4e7d-8f59-ff759a06fa94",
-      "company": "Trinzic",
-      "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
-      "location": "Moffett Field, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-11",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Trinzic&job=956fe48b-e5e4-4e7d-8f59-ff759a06fa94&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1"
     },
     {
       "id": "f5c7716c-d007-46f5-8c6a-120e6cb3fa08",
