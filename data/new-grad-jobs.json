@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:20:10.777Z",
+  "updatedAt": "2026-12-19T02:30:07.228Z",
   "jobs": [
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
@@ -121,6 +121,18 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Thomsonreuters&job=a19b1b34-8311-4e23-9e43-70454c81deff&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/XMLNAME-100198---Software-Engineer-I-TR6_JREQ206320"
+    },
+    {
+      "id": "da3fa482-6382-488e-a8af-e27bf99f4fe0",
+      "company": "Twitch",
+      "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+      "location": "San Francisco, CA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-18",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Twitch&job=da3fa482-6382-488e-a8af-e27bf99f4fe0&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8993679002"
     },
     {
       "id": "f1ce9f14-86f8-4778-bffe-e8cb4047efd5",
