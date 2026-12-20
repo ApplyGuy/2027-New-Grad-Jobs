@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-20T08:30:05.646Z",
+  "updatedAt": "2026-12-20T08:40:07.260Z",
   "jobs": [
+    {
+      "id": "51060508-7555-4547-8197-8009d8c0ebbb",
+      "company": "Bristolmyerssquibb",
+      "title": "Associate Software Engineer",
+      "location": "Indiana",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-20",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Bristolmyerssquibb&job=51060508-7555-4547-8197-8009d8c0ebbb&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Hyderabad---TS---IN/Associate-Software-Engineer_R1609137"
+    },
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
       "company": "Ace",
