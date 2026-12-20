@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:50:05.302Z",
+  "updatedAt": "2026-12-20T08:05:08.325Z",
   "jobs": [
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
@@ -529,19 +529,6 @@
       "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Quickenloans&job=89546e59-d969-4319-a0ca-0ee21bc9a8d9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858"
-    },
-    {
-      "id": "custom:microsoft:ac55e085bb4043fc28dc",
-      "company": "Microsoft",
-      "title": "Software Engineer - Red Team",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-13",
-      "age": "7d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557136543",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557136543",
-      "applySupported": false
     },
     {
       "id": "2209b795-e768-4dd8-b85e-0e52a848e02d",
