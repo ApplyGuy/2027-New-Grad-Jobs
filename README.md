@@ -23,8 +23,8 @@ A continuously verified list of **2027 New Grad software engineering jobs**, **e
 🎒 **Looking for internships?** Browse [2027 SWE & Product Internships →](https://github.com/ApplyGuy/2027-Internships)
 
 - **196** active U.S. software roles posted within the last **60 days**
-- **75** explicitly labeled New Grad / university graduate / early career
-- Last refresh: **Dec 21, 2026, 1:30 PM PST**
+- **74** explicitly labeled New Grad / university graduate / early career
+- Last refresh: **Dec 21, 2026, 1:40 PM PST**
 - Machine-readable feed: [data/new-grad-jobs.json](data/new-grad-jobs.json)
 
 Listings with the orange **Apply Guy** button support one-click apply through [Apply Guy](https://applyguy.ai/new-grad?utm_source=github&utm_medium=repository&utm_campaign=new-grad-jobs). Blue **View** buttons open the employer's career site directly.
@@ -33,6 +33,7 @@ Listings with the orange **Apply Guy** button support one-click apply through [A
 
 | Company | Role | Location | Posted | Actions |
 |---|---|---|---:|---|
+| Aptima Inc. (All Jobs) | Associate Software Engineer | USA | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Aptima+Inc.+%28All+Jobs%29&job=bdf2e61a-7273-4fd0-a2f8-ac444f66c965&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748709) |
 | Elliottdavis | Associate Data Engineer | Greenville, SC | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Elliottdavis&job=dd8794a4-622b-432f-a399-4fdee66f8b83&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) |
 | RTX | Software Engineer New Grad (Onsite) | Annapolis, MD | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=RTX&job=abe56957-dab0-4cd8-bfef-24e6bfbf28c9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343) |
 | tastylive | Junior Software Engineer | Chicago, IL | Today | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=tastylive&job=46399236-d7db-4150-bcbe-1f56202c5a93&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://job-boards.greenhouse.io/tastylive/jobs/6303684004) |
@@ -228,7 +229,6 @@ Listings with the orange **Apply Guy** button support one-click apply through [A
 | Hntb | Returning New Grad Software Engineer I (For Current/Previous HNTB Interns ONLY) | Tallahassee, FL | 56d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Hntb&job=eabc1542-d688-4816-9d9e-06ec8cfadd26&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://hntb.wd5.myworkdayjobs.com/hntb_university_careers/job/Tallahassee-FL/Returning-New-Grad-Software-Engineer-I--For-Current-Previous-HNTB-Interns-ONLY-_R-32175) |
 | Twitch | Software Engineer I - Engagement Growth | San Francisco, CA | 56d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Twitch&job=2d2e3717-6fe4-479e-bdc6-93e9eaf272d5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://job-boards.greenhouse.io/twitch/jobs/8917377002) |
 | Zact Inc. | Software Development Engineer in Test (SDET) – US Recent Grad (Remote) | Remote, U.S. | 58d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Zact+Inc.&job=8db7a074-ab13-42b0-8faa-9f6185d856ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://zact-inc.breezy.hr/p/ad4e8b4a2a69-software-development-engineer-in-test-sdet-us-recent-grad-remote) |
-| Palantir Technologies | Forward Deployed Software Engineer, New Grad - Warp Speed | New York City, NY | 60d | [![Apply with Apply Guy](assets/apply-with-apply-guy-v2.svg)](https://applyguy.ai/jobs?company=Palantir+Technologies&job=349ddc0b-5eb8-4daa-80c4-676d4ed3657b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs) [![View original listing](assets/view-listing.svg)](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7) |
 
 ## Contributing
 
