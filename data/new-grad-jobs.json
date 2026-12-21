@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:20:21.522Z",
+  "updatedAt": "2026-12-21T18:35:18.893Z",
   "jobs": [
     {
       "id": "80ba1658-b0de-4dd4-bf0d-0e79442def88",
@@ -109,18 +109,6 @@
       "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Mastercard&job=9f25e816-da52-466f-beb3-abd340687a3b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725"
-    },
-    {
-      "id": "e1291870-9978-42fa-b2d9-83f95065b859",
-      "company": "Pae",
-      "title": "Entry Level Software Engineer",
-      "location": "Dahlgren, VA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-18",
-      "age": "3d",
-      "url": "https://applyguy.ai/jobs?company=Pae&job=e1291870-9978-42fa-b2d9-83f95065b859&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908"
     },
     {
       "id": "397e29bb-893d-401b-901d-0944e52dd5dc",
@@ -421,6 +409,18 @@
       "age": "6d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=ecfbdfe1-8555-4b27-a729-2203aa1fa704&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
+    },
+    {
+      "id": "e3f3f719-146b-419e-a2e2-56b0ab7d0998",
+      "company": "Pae",
+      "title": "Entry Level Software Engineer",
+      "location": "Dahlgren, VA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-15",
+      "age": "6d",
+      "url": "https://applyguy.ai/jobs?company=Pae&job=e3f3f719-146b-419e-a2e2-56b0ab7d0998&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710"
     },
     {
       "id": "58fda6ba-84d7-4d6f-a88c-c4f514359092",
@@ -2398,18 +2398,6 @@
       "age": "60d",
       "url": "https://applyguy.ai/jobs?company=Palantir+Technologies&job=349ddc0b-5eb8-4daa-80c4-676d4ed3657b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7"
-    },
-    {
-      "id": "85f8d136-1ee0-4ea8-ba5b-277b967d064f",
-      "company": "Rendezvous Robotics",
-      "title": "Flight Software Engineer (Early Career)",
-      "location": "Golden, CO",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-22",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Rendezvous+Robotics&job=85f8d136-1ee0-4ea8-ba5b-277b967d064f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4464270009"
     }
   ]
 }
