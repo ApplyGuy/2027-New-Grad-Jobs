@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:50:06.698Z",
+  "updatedAt": "2026-12-21T22:05:09.537Z",
   "jobs": [
     {
       "id": "bdf2e61a-7273-4fd0-a2f8-ac444f66c965",
@@ -12,6 +12,30 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Aptima+Inc.+%28All+Jobs%29&job=bdf2e61a-7273-4fd0-a2f8-ac444f66c965&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748709"
+    },
+    {
+      "id": "aec63289-6a36-451e-8d83-fc5a78480252",
+      "company": "Boeing",
+      "title": "Embedded Software Engineer - Entry-Level",
+      "location": "Multiple U.S. locations",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-21",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Boeing&job=aec63289-6a36-451e-8d83-fc5a78480252&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Hazelwood-MO/Embedded-Software-Engineer---Entry-Level_JR2026522089-1"
+    },
+    {
+      "id": "751a0ee0-2ebd-48ce-9942-b1b0935effee",
+      "company": "CyberMedia Technologies",
+      "title": "Junior Software Developer/Cobol Developer",
+      "location": "Cleveland, OH",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-21",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=CyberMedia+Technologies&job=751a0ee0-2ebd-48ce-9942-b1b0935effee&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/cybermediatechnologies/jobs/5517676008"
     },
     {
       "id": "dd8794a4-622b-432f-a399-4fdee66f8b83",
