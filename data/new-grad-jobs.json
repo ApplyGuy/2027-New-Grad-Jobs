@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:40:07.473Z",
+  "updatedAt": "2026-12-21T00:50:47.663Z",
   "jobs": [
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
@@ -1555,6 +1555,18 @@
       "listingUrl": "https://boards.greenhouse.io/relativity/jobs/8949325002?gh_jid=8949325002"
     },
     {
+      "id": "97aee489-a02f-4839-9ee1-217382efa6c9",
+      "company": "PDW",
+      "title": "Associate Software Engineer",
+      "location": "Burlington, MA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-16",
+      "age": "35d",
+      "url": "https://applyguy.ai/jobs?company=PDW&job=97aee489-a02f-4839-9ee1-217382efa6c9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://ats.rippling.com/pdwcareers/jobs/28b02dab-230c-4aee-a89e-5dfebb83c8a5"
+    },
+    {
       "id": "aadd820a-b444-4aef-a1e0-f549b64c7472",
       "company": "Peraton",
       "title": "Entry-level Software Engineer - TS/SCI w Poly",
@@ -2059,6 +2071,18 @@
       "age": "49d",
       "url": "https://applyguy.ai/jobs?company=Verkada&job=5898180b-9794-4331-8752-af1325f2592f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/verkada/jobs/5280545007"
+    },
+    {
+      "id": "4e0aa01b-5be5-4ee6-aa06-c7bdf056c578",
+      "company": "650 Industries, Inc. (\"Expo\")",
+      "title": "Platform Engineer (Early Career)",
+      "location": "Remote, U.S.",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-10-30",
+      "age": "52d",
+      "url": "https://applyguy.ai/jobs?company=650+Industries%2C+Inc.+%28%22Expo%22%29&job=4e0aa01b-5be5-4ee6-aa06-c7bdf056c578&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://ats.rippling.com/expo/jobs/a5b1330b-7061-4e37-8a2e-7ef1f77ee4aa"
     },
     {
       "id": "d2ae74e3-21ac-4447-8fce-e94faf6dd843",
