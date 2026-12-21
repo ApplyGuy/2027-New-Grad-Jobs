@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-21T21:30:08.653Z",
+  "updatedAt": "2026-12-21T21:40:05.212Z",
   "jobs": [
+    {
+      "id": "bdf2e61a-7273-4fd0-a2f8-ac444f66c965",
+      "company": "Aptima Inc. (All Jobs)",
+      "title": "Associate Software Engineer",
+      "location": "USA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-21",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Aptima+Inc.+%28All+Jobs%29&job=bdf2e61a-7273-4fd0-a2f8-ac444f66c965&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748709"
+    },
     {
       "id": "dd8794a4-622b-432f-a399-4fdee66f8b83",
       "company": "Elliottdavis",
@@ -2347,18 +2359,6 @@
       "age": "58d",
       "url": "https://applyguy.ai/jobs?company=Zact+Inc.&job=8db7a074-ab13-42b0-8faa-9f6185d856ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://zact-inc.breezy.hr/p/ad4e8b4a2a69-software-development-engineer-in-test-sdet-us-recent-grad-remote"
-    },
-    {
-      "id": "349ddc0b-5eb8-4daa-80c4-676d4ed3657b",
-      "company": "Palantir Technologies",
-      "title": "Forward Deployed Software Engineer, New Grad - Warp Speed",
-      "location": "New York City, NY",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-22",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Palantir+Technologies&job=349ddc0b-5eb8-4daa-80c4-676d4ed3657b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7"
     }
   ]
 }
