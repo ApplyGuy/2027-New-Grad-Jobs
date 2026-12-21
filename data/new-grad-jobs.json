@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:30:10.274Z",
+  "updatedAt": "2026-12-21T20:40:11.909Z",
   "jobs": [
     {
       "id": "80ba1658-b0de-4dd4-bf0d-0e79442def88",
@@ -48,6 +48,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=tastylive&job=46399236-d7db-4150-bcbe-1f56202c5a93&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/tastylive/jobs/6303684004"
+    },
+    {
+      "id": "9dcf9204-ff83-4b88-a793-d02445172cba",
+      "company": "tastytrade",
+      "title": "Junior Software Engineer",
+      "location": "Chicago, IL",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-21",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=tastytrade&job=9dcf9204-ff83-4b88-a793-d02445172cba&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004"
     },
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
