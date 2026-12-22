@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:50:25.025Z",
+  "updatedAt": "2026-12-22T01:00:16.702Z",
   "jobs": [
     {
       "id": "bdf2e61a-7273-4fd0-a2f8-ac444f66c965",
@@ -50,6 +50,18 @@
       "listingUrl": "https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237"
     },
     {
+      "id": "c2bf3cf4-34a6-4f17-871d-5165a09e6753",
+      "company": "Litera",
+      "title": "Associate Software Engineer",
+      "location": "Denver, CO",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-21",
+      "age": "1d",
+      "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
+    },
+    {
       "id": "ccd6ade3-16a9-42ca-ab60-dc77ee9c7c6c",
       "company": "Meow",
       "title": "Software Engineer - December 2026 Graduates",
@@ -96,18 +108,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=tastytrade&job=9dcf9204-ff83-4b88-a793-d02445172cba&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004"
-    },
-    {
-      "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
-      "company": "Ace",
-      "title": "D & A Associate Data Engineer",
-      "location": "Costa Mesa, CA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-18",
-      "age": "4d",
-      "url": "https://applyguy.ai/jobs?company=Ace&job=5de66a6c-838d-48a2-836f-a926b03a75ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/D---A-Associate-Data-Engineer_JR202640887"
     },
     {
       "id": "custom:amazon:66861f223b4a4feb220c",
@@ -373,18 +373,6 @@
       "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Lean+TECHniques&job=0809ebeb-20f3-47af-8bc5-4b13cebbb6d8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/leantechniques/0cd3a861-10d8-47cf-895c-201d42c9cc95"
-    },
-    {
-      "id": "c2bf3cf4-34a6-4f17-871d-5165a09e6753",
-      "company": "Litera",
-      "title": "Associate Software Engineer",
-      "location": "Denver, CO",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-16",
-      "age": "6d",
-      "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
     },
     {
       "id": "3f03be74-0c19-4421-9762-73190c141a5e",
@@ -735,19 +723,6 @@
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008"
     },
     {
-      "id": "custom:microsoft:97ae11184b2204ecf6e1",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - TS/SCI",
-      "location": "Reston, VA · Redmond, WA · MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-11",
-      "age": "11d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
-      "applySupported": false
-    },
-    {
       "id": "52963fcb-2edc-4d30-b258-2419cc95aae5",
       "company": "Netic",
       "title": "Software Engineer, Product (New Grad)",
@@ -1002,19 +977,6 @@
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1"
     },
     {
-      "id": "custom:microsoft:03bdde1a679f53a6015d",
-      "company": "Microsoft",
-      "title": "Software Engineering, CoreAI",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-07",
-      "age": "15d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
-      "applySupported": false
-    },
-    {
       "id": "158c962c-748e-4e93-9fa8-357f63c2cc97",
       "company": "Shield",
       "title": "Engineer I, Software Integration - New Grad - 6214",
@@ -1109,19 +1071,6 @@
       "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
-    },
-    {
-      "id": "custom:microsoft:442e8d5dab9a4b94b597",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - POLY",
-      "location": "MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "18d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "applySupported": false
     },
     {
       "id": "0665f1ef-b0a8-4d50-a186-467d09e06a64",
