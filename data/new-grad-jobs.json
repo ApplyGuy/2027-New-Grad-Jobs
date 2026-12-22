@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-22T20:20:12.663Z",
+  "updatedAt": "2026-12-22T20:30:11.165Z",
   "jobs": [
     {
-      "id": "cfbfb867-56e4-4570-ac05-bd3be3a80400",
-      "company": "Castandcrew",
+      "id": "b19dd93d-8d82-49da-b90b-0c20786db9a3",
+      "company": "castandcrew",
       "title": "Junior Software Engineer",
       "location": "California",
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-22",
       "age": "Today",
-      "url": "https://applyguy.ai/jobs?company=Castandcrew&job=cfbfb867-56e4-4570-ac05-bd3be3a80400&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://castandcrew.wd503.myworkdayjobs.com/CastandCrew/job/California/Junior-Software-Engineer_JR100785-1"
+      "url": "https://applyguy.ai/jobs?company=castandcrew&job=b19dd93d-8d82-49da-b90b-0c20786db9a3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://castandcrew.wd503.myworkdayjobs.com/backstage/job/California/Junior-Software-Engineer_JR100785"
     },
     {
       "id": "a58a3b3c-1bc0-4f5f-966b-1fa2103caa39",
@@ -132,18 +132,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Seic&job=723a2dac-effc-4799-ab7d-0e91e7f6ec61&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---Chicago/Software-Engineer-I_R0039079-1"
-    },
-    {
-      "id": "46399236-d7db-4150-bcbe-1f56202c5a93",
-      "company": "tastylive",
-      "title": "Junior Software Engineer",
-      "location": "Chicago, IL",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-21",
-      "age": "1d",
-      "url": "https://applyguy.ai/jobs?company=tastylive&job=46399236-d7db-4150-bcbe-1f56202c5a93&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/tastylive/jobs/6303684004"
     },
     {
       "id": "9dcf9204-ff83-4b88-a793-d02445172cba",
