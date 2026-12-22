@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:20:29.149Z",
+  "updatedAt": "2026-12-22T10:30:08.576Z",
   "jobs": [
     {
       "id": "bdf2e61a-7273-4fd0-a2f8-ac444f66c965",
@@ -1857,18 +1857,6 @@
       "age": "41d",
       "url": "https://applyguy.ai/jobs?company=Boeing&job=7c2897b8-b173-4d85-8909-8460aa62732c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Albuquerque-NM/Associate-Software-Engineer_JR2026528420-1"
-    },
-    {
-      "id": "4c90151e-da8d-466b-b3ee-12c50382b6ad",
-      "company": "RTX",
-      "title": "Software Engineer I (Onsite)",
-      "location": "Cedar Rapids, IA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-11",
-      "age": "41d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=4c90151e-da8d-466b-b3ee-12c50382b6ad&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214"
     },
     {
       "id": "a863da16-1e5b-46e8-b4bc-88eabdb35585",
