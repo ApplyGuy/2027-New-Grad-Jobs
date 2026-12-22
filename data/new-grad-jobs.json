@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:40:07.335Z",
+  "updatedAt": "2026-12-22T22:50:06.867Z",
   "jobs": [
     {
       "id": "b19dd93d-8d82-49da-b90b-0c20786db9a3",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=castandcrew&job=b19dd93d-8d82-49da-b90b-0c20786db9a3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://castandcrew.wd503.myworkdayjobs.com/backstage/job/California/Junior-Software-Engineer_JR100785"
+    },
+    {
+      "id": "d37bcef6-cea9-45db-a520-8d3472b5a41b",
+      "company": "Isu",
+      "title": "Software Developer I",
+      "location": "Ames, IA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-22",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Isu&job=d37bcef6-cea9-45db-a520-8d3472b5a41b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://isu.wd1.myworkdayjobs.com/iowastatejobs/job/Ames-IA/Software-Developer-I_R20451"
     },
     {
       "id": "a58a3b3c-1bc0-4f5f-966b-1fa2103caa39",
