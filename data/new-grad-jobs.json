@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-22T18:20:19.913Z",
+  "updatedAt": "2026-12-22T18:35:10.928Z",
   "jobs": [
+    {
+      "id": "a58a3b3c-1bc0-4f5f-966b-1fa2103caa39",
+      "company": "Pae",
+      "title": "Software Engineer 1",
+      "location": "Hanover, MD",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-22",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Pae&job=a58a3b3c-1bc0-4f5f-966b-1fa2103caa39&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178798-1"
+    },
     {
       "id": "bdf2e61a-7273-4fd0-a2f8-ac444f66c965",
       "company": "Aptima Inc. (All Jobs)",
@@ -301,18 +313,6 @@
       "age": "5d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=86438d58-eab6-43b0-9818-04392ba56ad3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657"
-    },
-    {
-      "id": "f8db64d2-e7ba-4438-b388-81f256494caf",
-      "company": "Pae",
-      "title": "Software Engineer 1",
-      "location": "Hanover, MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-17",
-      "age": "5d",
-      "url": "https://applyguy.ai/jobs?company=Pae&job=f8db64d2-e7ba-4438-b388-81f256494caf&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1"
     },
     {
       "id": "9135478d-7902-4989-8082-136442404d7f",
