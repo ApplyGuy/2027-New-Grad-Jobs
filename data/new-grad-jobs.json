@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:10:10.250Z",
+  "updatedAt": "2026-12-23T22:20:23.758Z",
   "jobs": [
     {
       "id": "8f9e38f0-1cd8-478a-970a-ef88eb6d0ddc",
@@ -24,6 +24,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Greatamerica&job=a96b7180-f5fb-4056-a128-f8862480c605&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://greatamerica.wd12.myworkdayjobs.com/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1"
+    },
+    {
+      "id": "b1cf20cd-808f-4e91-9b2f-4a3af22203a9",
+      "company": "Highmarkhealth",
+      "title": "Associate Software Engineer",
+      "location": "Working at Home - Pennsylvania, PA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-23",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Highmarkhealth&job=b1cf20cd-808f-4e91-9b2f-4a3af22203a9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J290145"
     },
     {
       "id": "f05368f4-f0a2-4ac2-8c5f-82b0b017556a",
