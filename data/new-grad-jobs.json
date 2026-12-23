@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:10:06.013Z",
+  "updatedAt": "2026-12-23T21:20:07.982Z",
   "jobs": [
     {
       "id": "8f9e38f0-1cd8-478a-970a-ef88eb6d0ddc",
@@ -879,18 +879,6 @@
       "age": "14d",
       "url": "https://applyguy.ai/jobs?company=nCino%2C+Inc.&job=17cf2b07-625d-405b-a78a-b82e210e774e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009"
-    },
-    {
-      "id": "6ded1160-ccfa-4518-a105-e29a47a0bb4a",
-      "company": "Accenture Federal Services",
-      "title": "Cleared Junior Data Engineer",
-      "location": "Crystal City, VA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-08",
-      "age": "15d",
-      "url": "https://applyguy.ai/jobs?company=Accenture+Federal+Services&job=6ded1160-ccfa-4518-a105-e29a47a0bb4a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://boards.greenhouse.io/accenturefederalservices/jobs/4735029006?gh_jid=4735029006"
     },
     {
       "id": "4d4d3f5a-f2a8-49be-aca5-d312f3217933",
