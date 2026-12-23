@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:40:13.475Z",
+  "updatedAt": "2026-12-23T12:50:27.252Z",
   "jobs": [
     {
       "id": "custom:microsoft:6d6c90f7032131386171",
@@ -338,18 +338,6 @@
       "age": "6d",
       "url": "https://applyguy.ai/jobs?company=Nike&job=d3d413c1-2294-4364-8a61-3564fc02fa4f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041"
-    },
-    {
-      "id": "3fd8c457-c339-44f6-89ce-1a3473f23c18",
-      "company": "NVIDIA",
-      "title": "Software Verification Engineer - New College Grad 2027",
-      "location": "Westford, MA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-17",
-      "age": "6d",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=3fd8c457-c339-44f6-89ce-1a3473f23c18&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657"
     },
     {
       "id": "9135478d-7902-4989-8082-136442404d7f",
