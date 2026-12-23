@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-23T15:40:09.382Z",
+  "updatedAt": "2026-12-23T15:50:08.299Z",
   "jobs": [
+    {
+      "id": "8f9e38f0-1cd8-478a-970a-ef88eb6d0ddc",
+      "company": "Ddcdine",
+      "title": "Junior Software Developer--IMDS CDB/MSM",
+      "location": "Remote, U.S.",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-23",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Ddcdine&job=8f9e38f0-1cd8-478a-970a-ef88eb6d0ddc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524"
+    },
     {
       "id": "b19dd93d-8d82-49da-b90b-0c20786db9a3",
       "company": "castandcrew",
