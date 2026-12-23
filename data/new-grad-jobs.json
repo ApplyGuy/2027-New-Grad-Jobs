@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:20:31.554Z",
+  "updatedAt": "2026-12-23T04:35:11.805Z",
   "jobs": [
     {
       "id": "b19dd93d-8d82-49da-b90b-0c20786db9a3",
@@ -2395,18 +2395,6 @@
       "age": "58d",
       "url": "https://applyguy.ai/jobs?company=Twitch&job=2d2e3717-6fe4-479e-bdc6-93e9eaf272d5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8917377002"
-    },
-    {
-      "id": "8db7a074-ab13-42b0-8faa-9f6185d856ea",
-      "company": "Zact Inc.",
-      "title": "Software Development Engineer in Test (SDET) – US Recent Grad (Remote)",
-      "location": "Remote, U.S.",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-24",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Zact+Inc.&job=8db7a074-ab13-42b0-8faa-9f6185d856ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://zact-inc.breezy.hr/p/ad4e8b4a2a69-software-development-engineer-in-test-sdet-us-recent-grad-remote"
     }
   ]
 }
