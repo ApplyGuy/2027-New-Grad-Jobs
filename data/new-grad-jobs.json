@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:30:13.852Z",
+  "updatedAt": "2026-12-23T18:40:18.831Z",
   "jobs": [
     {
       "id": "8f9e38f0-1cd8-478a-970a-ef88eb6d0ddc",
@@ -1882,18 +1882,6 @@
       "age": "42d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=ee3f0358-6828-42c0-9ec0-ead3ad638793&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/a97fe80e-3ff6-427c-8789-2a7480326bc3"
-    },
-    {
-      "id": "c801a654-15f5-4bec-acb9-207f5ffec9c3",
-      "company": "Shield",
-      "title": "Engineer I, Software - Perception - New Grad - 6135",
-      "location": "Arlington, VA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-11",
-      "age": "42d",
-      "url": "https://applyguy.ai/jobs?company=Shield&job=c801a654-15f5-4bec-acb9-207f5ffec9c3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://jobs.ashbyhq.com/shield/e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7"
     },
     {
       "id": "a5ed4e57-761a-4a9a-aa57-195f5e34a11e",
