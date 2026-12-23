@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:50:27.772Z",
+  "updatedAt": "2026-12-23T01:00:15.355Z",
   "jobs": [
     {
       "id": "b19dd93d-8d82-49da-b90b-0c20786db9a3",
@@ -1398,18 +1398,6 @@
       "age": "28d",
       "url": "https://applyguy.ai/jobs?company=Usaa&job=f2ed72cf-9812-4b1f-ac4e-36c14a8fe309&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/Plano-Legacy/Software-Engineer-I_R0122824"
-    },
-    {
-      "id": "ab1ca117-d1a9-44ee-9198-6842ab8bb097",
-      "company": "Visa",
-      "title": "Associate Data Engineer, AI Studio",
-      "location": "Austin, TX",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-25",
-      "age": "28d",
-      "url": "https://applyguy.ai/jobs?company=Visa&job=ab1ca117-d1a9-44ee-9198-6842ab8bb097&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://visa.wd5.myworkdayjobs.com/visa/job/US---Austin-TX/Associate-Data-Engineer--AI-Studio_REF090692W"
     },
     {
       "id": "3669db57-a8c1-4e28-94db-7b1590b188f9",
