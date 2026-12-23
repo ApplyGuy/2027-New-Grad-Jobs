@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:40:04.792Z",
+  "updatedAt": "2026-12-23T21:50:09.520Z",
   "jobs": [
     {
       "id": "8f9e38f0-1cd8-478a-970a-ef88eb6d0ddc",
@@ -12,6 +12,18 @@
       "age": "Today",
       "url": "https://applyguy.ai/jobs?company=Ddcdine&job=8f9e38f0-1cd8-478a-970a-ef88eb6d0ddc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524"
+    },
+    {
+      "id": "a96b7180-f5fb-4056-a128-f8862480c605",
+      "company": "Greatamerica",
+      "title": "Software Engineer I",
+      "location": "Cedar Rapids, IA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-23",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Greatamerica&job=a96b7180-f5fb-4056-a128-f8862480c605&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://greatamerica.wd12.myworkdayjobs.com/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1"
     },
     {
       "id": "f05368f4-f0a2-4ac2-8c5f-82b0b017556a",
