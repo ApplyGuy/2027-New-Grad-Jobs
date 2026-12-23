@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:20:05.837Z",
+  "updatedAt": "2026-12-23T17:30:10.438Z",
   "jobs": [
     {
       "id": "8f9e38f0-1cd8-478a-970a-ef88eb6d0ddc",
@@ -1721,18 +1721,6 @@
       "age": "41d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=5c2cfe9a-7660-4245-9a93-2a7b637769c8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-gdms.icims.com/jobs/80580/platform-services-software-engineer-%e2%80%93-entry-level-sign-on-%26-referral-bonus/job"
-    },
-    {
-      "id": "de072ba6-7947-4a9e-a15f-da4b6627a754",
-      "company": "Leidos",
-      "title": "Jr Software Engineer",
-      "location": "Gaithersburg, MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-12",
-      "age": "41d",
-      "url": "https://applyguy.ai/jobs?company=Leidos&job=de072ba6-7947-4a9e-a15f-da4b6627a754&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Gaithersburg-MD/Jr-Software-Engineer_R-00196853"
     },
     {
       "id": "37538e7f-0215-4fdb-9a07-3aeb3dbb7204",
