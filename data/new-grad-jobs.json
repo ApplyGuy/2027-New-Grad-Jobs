@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:20:06.619Z",
+  "updatedAt": "2026-12-24T20:30:06.766Z",
   "jobs": [
     {
       "id": "14b4fd19-b051-4214-865e-8cc705c150ca",
@@ -422,18 +422,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Twitch&job=f015b356-11b7-4230-a3c8-8fdc80d413aa&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8986120002"
-    },
-    {
-      "id": "432f4def-efad-42e8-b893-7e670114ceb1",
-      "company": "Wawa",
-      "title": "Associate Data Engineer",
-      "location": "WAWA - Wawa, Inc.",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-17",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Wawa&job=432f4def-efad-42e8-b893-7e670114ceb1&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072"
     },
     {
       "id": "e785a3aa-bb44-4f54-b3a4-c58d5ef66f35",
