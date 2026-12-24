@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:30:05.027Z",
+  "updatedAt": "2026-12-24T11:40:05.066Z",
   "jobs": [
     {
       "id": "12cbaa8b-2f0d-4709-97cb-1228afe1d61c",
@@ -374,18 +374,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Gauntlet&job=8128f5ab-e2b6-4b94-af52-60ffc2f7dbdb&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565"
-    },
-    {
-      "id": "d3d413c1-2294-4364-8a61-3564fc02fa4f",
-      "company": "Nike",
-      "title": "Software Engineer I",
-      "location": "Beaverton, OR",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-17",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Nike&job=d3d413c1-2294-4364-8a61-3564fc02fa4f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041"
     },
     {
       "id": "9135478d-7902-4989-8082-136442404d7f",
