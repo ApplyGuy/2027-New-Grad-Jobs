@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:10:11.262Z",
+  "updatedAt": "2026-12-25T04:20:14.677Z",
   "jobs": [
     {
       "id": "14b4fd19-b051-4214-865e-8cc705c150ca",
@@ -577,18 +577,6 @@
       "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Roblox&job=a08f006d-f454-42c9-b280-f8078b288f73&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186"
-    },
-    {
-      "id": "4b5c1160-fd64-4325-bf80-4083e8ce761a",
-      "company": "Shorts Travel Management Inc",
-      "title": "Software Engineer I (remote)",
-      "location": "Remote, U.S.",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-15",
-      "age": "10d",
-      "url": "https://applyguy.ai/jobs?company=Shorts+Travel+Management+Inc&job=4b5c1160-fd64-4325-bf80-4083e8ce761a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735244"
     },
     {
       "id": "7fd6d372-5666-4714-ad4a-a1b42d2a3e0a",
