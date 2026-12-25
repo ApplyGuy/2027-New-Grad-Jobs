@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:50:06.134Z",
+  "updatedAt": "2026-12-25T00:10:10.464Z",
   "jobs": [
     {
       "id": "14b4fd19-b051-4214-865e-8cc705c150ca",
@@ -9,7 +9,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-24",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Axon&job=14b4fd19-b051-4214-865e-8cc705c150ca&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/axon/jobs/8242783003"
     },
@@ -21,7 +21,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-24",
-      "age": "Today",
+      "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Hpe&job=e67c6203-f828-4a08-9f42-76262a42816b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3"
     },
@@ -33,7 +33,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-23",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Axon&job=12cbaa8b-2f0d-4709-97cb-1228afe1d61c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/axon/jobs/8242781003"
     },
@@ -45,7 +45,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-23",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Ddcdine&job=8f9e38f0-1cd8-478a-970a-ef88eb6d0ddc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524"
     },
@@ -57,7 +57,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-23",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Genpt&job=d0c8f0a9-4538-47b3-96d0-279d39f18c7f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://genpt.wd1.myworkdayjobs.com/careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860"
     },
@@ -69,7 +69,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-23",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Greatamerica&job=a96b7180-f5fb-4056-a128-f8862480c605&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://greatamerica.wd12.myworkdayjobs.com/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1"
     },
@@ -81,22 +81,9 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-23",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Highmarkhealth&job=b1cf20cd-808f-4e91-9b2f-4a3af22203a9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J290145"
-    },
-    {
-      "id": "custom:microsoft:6d6c90f7032131386171",
-      "company": "Microsoft",
-      "title": "Software Engineer IDNA",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-23",
-      "age": "1d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
-      "applySupported": false
     },
     {
       "id": "efcc7a32-7b72-46ff-bb9e-4e5049f0367d",
@@ -106,7 +93,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-23",
-      "age": "1d",
+      "age": "2d",
       "url": "https://applyguy.ai/jobs?company=Soleo+Health+Inc&job=efcc7a32-7b72-46ff-bb9e-4e5049f0367d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796"
     },
@@ -118,7 +105,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-22",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Dow&job=f05368f4-f0a2-4ac2-8c5f-82b0b017556a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://dow.wd1.myworkdayjobs.com/externalcareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479"
     },
@@ -130,7 +117,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-22",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Isu&job=d37bcef6-cea9-45db-a520-8d3472b5a41b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://isu.wd1.myworkdayjobs.com/iowastatejobs/job/Ames-IA/Software-Developer-I_R20451"
     },
@@ -142,7 +129,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-22",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=46202f4c-401d-4362-83df-51babe9f93cd&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572"
     },
@@ -154,7 +141,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-22",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=Pae&job=a58a3b3c-1bc0-4f5f-966b-1fa2103caa39&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178798-1"
     },
@@ -166,7 +153,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-22",
-      "age": "2d",
+      "age": "3d",
       "url": "https://applyguy.ai/jobs?company=The+Hartford&job=1707d384-280c-4bf7-bfcc-9ffbf911dd07&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Hartford-CT/Associate-Data-Engineer---Tech-Catalyst-Program--All-Locations-_R2627076"
     },
@@ -178,7 +165,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-21",
-      "age": "3d",
+      "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Aptima+Inc.+%28All+Jobs%29&job=bdf2e61a-7273-4fd0-a2f8-ac444f66c965&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748709"
     },
@@ -190,7 +177,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-21",
-      "age": "3d",
+      "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Boeing&job=aec63289-6a36-451e-8d83-fc5a78480252&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Hazelwood-MO/Embedded-Software-Engineer---Entry-Level_JR2026522089-1"
     },
@@ -202,7 +189,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-21",
-      "age": "3d",
+      "age": "4d",
       "url": "https://applyguy.ai/jobs?company=CyberMedia+Technologies&job=751a0ee0-2ebd-48ce-9942-b1b0935effee&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/cybermediatechnologies/jobs/5517676008"
     },
@@ -214,7 +201,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-21",
-      "age": "3d",
+      "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Elliottdavis&job=dd8794a4-622b-432f-a399-4fdee66f8b83&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237"
     },
@@ -226,7 +213,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-21",
-      "age": "3d",
+      "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
     },
@@ -238,7 +225,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-21",
-      "age": "3d",
+      "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Meow&job=ccd6ade3-16a9-42ca-ab60-dc77ee9c7c6c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f"
     },
@@ -250,7 +237,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-21",
-      "age": "3d",
+      "age": "4d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=71eb468f-9388-4742-ba72-bc80d590ae8d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573"
     },
@@ -262,7 +249,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-21",
-      "age": "3d",
+      "age": "4d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=abe56957-dab0-4cd8-bfef-24e6bfbf28c9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343"
     },
@@ -274,7 +261,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-21",
-      "age": "3d",
+      "age": "4d",
       "url": "https://applyguy.ai/jobs?company=Seic&job=723a2dac-effc-4799-ab7d-0e91e7f6ec61&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---Chicago/Software-Engineer-I_R0039079-1"
     },
@@ -286,7 +273,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-18",
-      "age": "6d",
+      "age": "7d",
       "url": "https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations",
       "applySupported": false
@@ -299,7 +286,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-18",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Boeing&job=2043ebd5-89b6-4a0f-9d43-9d3badb9a24f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526323-1"
     },
@@ -311,7 +298,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-18",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Dtna&job=c869cea6-4c40-40cd-90e2-1508e55c7c31&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://dtna.wd5.myworkdayjobs.com/dtna_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129"
     },
@@ -323,7 +310,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-18",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Expression&job=70efd270-5f37-4cd9-a0a3-42bedd0ac848&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://expression-networks.breezy.hr/p/84ba5b50591e-junior-data-engineer-dea"
     },
@@ -335,7 +322,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-18",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=SteerBridge&job=397e29bb-893d-401b-901d-0944e52dd5dc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a"
     },
@@ -347,7 +334,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-18",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Thomsonreuters&job=a19b1b34-8311-4e23-9e43-70454c81deff&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/XMLNAME-100198---Software-Engineer-I-TR6_JREQ206320"
     },
@@ -359,7 +346,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-18",
-      "age": "6d",
+      "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Twitch&job=da3fa482-6382-488e-a8af-e27bf99f4fe0&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8993679002"
     },
@@ -371,7 +358,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-17",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Boeing&job=bc249fb0-ff34-4e0b-a634-301dc2807930&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026527390-1"
     },
@@ -383,7 +370,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-17",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Buildforce&job=82ba239c-d36c-431b-a024-8d6b4ca6bcc7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/buildforce/7abfe40f-70e9-4793-a480-398014f5dae0"
     },
@@ -395,7 +382,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-17",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Gauntlet&job=8128f5ab-e2b6-4b94-af52-60ffc2f7dbdb&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565"
     },
@@ -407,7 +394,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-17",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=PRECISE+SOFTWARE+SOLUTIONS+INCORPORATED&job=9135478d-7902-4989-8082-136442404d7f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4349407"
     },
@@ -419,7 +406,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-17",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Symbotic&job=3786e2f3-e029-49a2-aa82-44f6e7809b33&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497"
     },
@@ -431,7 +418,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-17",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Twitch&job=f015b356-11b7-4230-a3c8-8fdc80d413aa&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8986120002"
     },
@@ -443,7 +430,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-17",
-      "age": "7d",
+      "age": "8d",
       "url": "https://applyguy.ai/jobs?company=World+Class+Industries%2C+Inc.&job=e785a3aa-bb44-4f54-b3a4-c58d5ef66f35&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740646"
     },
@@ -455,7 +442,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-16",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Immersion+Consulting%2C+LLC&job=93db883e-c5bd-488f-ad8b-e6cca380425b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154"
     },
@@ -467,7 +454,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-16",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Lean+TECHniques&job=0809ebeb-20f3-47af-8bc5-4b13cebbb6d8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/leantechniques/0cd3a861-10d8-47cf-895c-201d42c9cc95"
     },
@@ -479,7 +466,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-16",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Northrop+Grumman&job=b1e45755-b6f9-4544-8682-ca88ad68b974&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666"
     },
@@ -491,7 +478,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-16",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Protective&job=011407d9-7db8-4d68-bb35-de98018e1ce9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.lever.co/protective/cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0"
     },
@@ -503,7 +490,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-16",
-      "age": "8d",
+      "age": "9d",
       "url": "https://applyguy.ai/jobs?company=Wiley&job=193e4a80-cfe5-405f-93dd-d9b6b2ee8035&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://wiley.wd1.myworkdayjobs.com/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602"
     },
@@ -515,7 +502,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-15",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=0d7bc809-c1bf-4d4d-baac-2f74202500f7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008"
     },
@@ -527,7 +514,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-15",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=ecfbdfe1-8555-4b27-a729-2203aa1fa704&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
     },
@@ -539,7 +526,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-15",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Pae&job=e3f3f719-146b-419e-a2e2-56b0ab7d0998&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710"
     },
@@ -551,7 +538,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-15",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Roblox&job=58fda6ba-84d7-4d6f-a88c-c4f514359092&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers.roblox.com/jobs/8435831?gh_jid=8435831"
     },
@@ -563,7 +550,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-15",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Roblox&job=35f97738-f090-40af-8279-9e4d1c10808a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269"
     },
@@ -575,7 +562,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-15",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Roblox&job=c333f6b1-274c-457e-92e3-83b49acc807d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers.roblox.com/jobs/8431693?gh_jid=8431693"
     },
@@ -587,7 +574,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-15",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Roblox&job=a08f006d-f454-42c9-b280-f8078b288f73&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186"
     },
@@ -599,7 +586,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-15",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Shorts+Travel+Management+Inc&job=4b5c1160-fd64-4325-bf80-4083e8ce761a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735244"
     },
@@ -611,7 +598,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-15",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Tandemdiabetes&job=7fd6d372-5666-4714-ad4a-a1b42d2a3e0a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1"
     },
@@ -623,7 +610,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-15",
-      "age": "9d",
+      "age": "10d",
       "url": "https://applyguy.ai/jobs?company=Trinzic&job=246a348d-ca51-4d4f-8b6b-514d8f230c12&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3002261"
     },
@@ -635,7 +622,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-14",
-      "age": "10d",
+      "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Engrain&job=833023fb-fb79-42cc-8621-4e6d074c9da3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733474"
     },
@@ -647,7 +634,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-14",
-      "age": "10d",
+      "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Pae&job=1b16e98f-8241-4803-b604-c635656efb43&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Jr-Software-Developer-Engineer_R0178106"
     },
@@ -659,7 +646,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-14",
-      "age": "10d",
+      "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Peraton&job=b57d32fb-04a4-4b6c-85ef-ad811b63edd0&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-peraton.icims.com/jobs/183654/junior-software-engineer---java---space-missions/job"
     },
@@ -671,7 +658,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-14",
-      "age": "10d",
+      "age": "11d",
       "url": "https://applyguy.ai/jobs?company=Quickenloans&job=89546e59-d969-4319-a0ca-0ee21bc9a8d9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858"
     },
@@ -683,7 +670,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-12",
-      "age": "12d",
+      "age": "13d",
       "url": "https://applyguy.ai/jobs?company=Boeing&job=2209b795-e768-4dd8-b85e-0e52a848e02d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131"
     },
@@ -695,7 +682,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=CACI&job=f15137d5-5f95-4631-96cc-8dbb853f2705&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://caci.wd1.myworkdayjobs.com/external/job/Florham-Park-NJ-US/Junior-Software-Engineer---Cybersecurity-R-D_335944"
     },
@@ -707,7 +694,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=3a11ad60-ea39-49ef-b3c0-65113960f270&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008"
     },
@@ -719,7 +706,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=6daf44c0-b3a5-4bb0-a73d-e100fe0c37de&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008"
     },
@@ -731,7 +718,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=bace5038-5261-4660-9438-80866cda3fa7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008"
     },
@@ -743,7 +730,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=be6913b6-ad6d-47fc-8ea6-c91ed5a8717d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509041008"
     },
@@ -755,7 +742,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=04583546-787b-4425-ba25-7615a0fdc737&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509038008"
     },
@@ -767,7 +754,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=4f1f846a-74f6-4a82-8e73-aa57e80cf27a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008"
     },
@@ -779,7 +766,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=ed9f72b6-9d66-4021-b245-2db1643f14b6&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008"
     },
@@ -791,22 +778,9 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=DMC+Engineering+-+Campus+Recruiting&job=6ee6dc9e-cda0-4031-9c54-61198ed8b33a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008"
-    },
-    {
-      "id": "custom:microsoft:97ae11184b2204ecf6e1",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - TS/SCI",
-      "location": "Reston, VA · Redmond, WA · MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-11",
-      "age": "13d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
-      "applySupported": false
     },
     {
       "id": "52963fcb-2edc-4d30-b258-2419cc95aae5",
@@ -816,7 +790,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=Netic&job=52963fcb-2edc-4d30-b258-2419cc95aae5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf"
     },
@@ -828,7 +802,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=Roku&job=ff3e7632-87e0-4a0e-886e-6fcd777f28ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://www.weareroku.com/jobs/8475677?gh_jid=8475677"
     },
@@ -840,7 +814,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=SpaceX&job=cc66ab29-60d7-42d0-8ffb-c379b92a6346&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002"
     },
@@ -852,7 +826,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=Unum&job=f5c7716c-d007-46f5-8c6a-120e6cb3fa08&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://unum.wd1.myworkdayjobs.com/external/job/Chattanooga-Tennessee-USA/Software-Engineer-I----AWS-and-hands-on-NET-development-is-required_836885"
     },
@@ -864,7 +838,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-11",
-      "age": "13d",
+      "age": "14d",
       "url": "https://applyguy.ai/jobs?company=World+View&job=d3fd3b78-cea9-424d-b04c-918cb11a2b35&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.lever.co/world-view-enterprises-inc./1c81d5e6-89e8-4445-b938-c871c37d68d8"
     },
@@ -876,7 +850,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-10",
-      "age": "14d",
+      "age": "15d",
       "url": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
       "applySupported": false
@@ -889,7 +863,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-10",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Northwesternmutual&job=c9070d99-61cb-46d2-8871-853011221f8d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Associate-Software-Engineer_JR-46340"
     },
@@ -901,7 +875,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-10",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=Pae&job=95c03244-ec59-4b01-b38a-e1125d4d6fa8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863"
     },
@@ -913,7 +887,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-10",
-      "age": "14d",
+      "age": "15d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=3de2ea0c-86d3-4f28-ae51-0bc4976e9bf9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CORALVILLE-155--2855-Heartland-Dr--HEARTLAND-BLDG-155/Software-Engineer--Hybrid-_01893326"
     },
@@ -925,7 +899,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-09",
-      "age": "15d",
+      "age": "16d",
       "url": "https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
       "applySupported": false
@@ -938,7 +912,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-09",
-      "age": "15d",
+      "age": "16d",
       "url": "https://applyguy.ai/jobs?company=nCino%2C+Inc.&job=17cf2b07-625d-405b-a78a-b82e210e774e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009"
     },
@@ -950,7 +924,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-08",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=GRVTY&job=4d4d3f5a-f2a8-49be-aca5-d312f3217933&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/grvty/jobs/4540874009"
     },
@@ -962,7 +936,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-08",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=GRVTY&job=93962371-407f-483f-8a99-ade6057db7b1&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/grvty/jobs/4540894009"
     },
@@ -974,7 +948,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-08",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=MetroStar&job=3010f6e0-2d7d-40e7-999c-002dd7654b72&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://metrostar.com/job-post/?gh_jid=8228702003"
     },
@@ -986,7 +960,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-08",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Rocket+Lab+Corporation&job=395fb083-2ebe-4a5a-a310-4fa62af2a0a4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/rocketlab/jobs/7785980003"
     },
@@ -998,7 +972,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-08",
-      "age": "16d",
+      "age": "17d",
       "url": "https://applyguy.ai/jobs?company=Spatial+Front%2C+Inc&job=9f1699b1-83e1-4234-a1a9-1672e5e85009&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717504"
     },
@@ -1010,7 +984,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-07",
-      "age": "17d",
+      "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Built+Technologies&job=b563ce4c-1f37-47cd-8a22-1352fae39e47&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/getbuilt/jobs/4761399005"
     },
@@ -1022,7 +996,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-07",
-      "age": "17d",
+      "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Ds+2+Llc&job=580d576e-df6f-4818-b28c-877e6c40f8e9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://www.ds2.com/jobs/?gh_jid=4535099009"
     },
@@ -1034,22 +1008,9 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-07",
-      "age": "17d",
+      "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=22218cbc-a175-4bee-af70-c916777a4d2c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1"
-    },
-    {
-      "id": "custom:microsoft:03bdde1a679f53a6015d",
-      "company": "Microsoft",
-      "title": "Software Engineering, CoreAI",
-      "location": "Redmond, WA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-07",
-      "age": "17d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
-      "applySupported": false
     },
     {
       "id": "158c962c-748e-4e93-9fa8-357f63c2cc97",
@@ -1059,7 +1020,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-07",
-      "age": "17d",
+      "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=158c962c-748e-4e93-9fa8-357f63c2cc97&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252"
     },
@@ -1071,7 +1032,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-07",
-      "age": "17d",
+      "age": "18d",
       "url": "https://applyguy.ai/jobs?company=Wgu&job=aae36a28-8d59-44ec-9220-5ad11a3f4d17&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://wgu.wd5.myworkdayjobs.com/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835"
     },
@@ -1083,7 +1044,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-04",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Affirm&job=e99f3751-eb45-42a2-8693-107fa517dc9d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
     },
@@ -1095,7 +1056,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-04",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Amat&job=3bf1be64-852b-401a-872b-2e74e1d335ec&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1"
     },
@@ -1107,7 +1068,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-04",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=By+Light+HQ&job=b8ccb56f-441c-4eac-85ec-18735c65cc0f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs-vincir.icims.com/jobs/12637/software-engineer-i/job"
     },
@@ -1119,7 +1080,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-04",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Clearedge&job=74595c5a-2960-467b-98c5-f959c701fc80&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.lever.co/clearedge/247984c5-4d91-4e5a-8252-05334488b19c"
     },
@@ -1131,7 +1092,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-04",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Generalmotors&job=91facc32-b508-4808-a069-ab25884f8fde&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139"
     },
@@ -1143,22 +1104,9 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-04",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=25661e86-3517-46ef-82d4-78c11387721a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
-    },
-    {
-      "id": "custom:microsoft:442e8d5dab9a4b94b597",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - POLY",
-      "location": "MD",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-04",
-      "age": "20d",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "listingUrl": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-      "applySupported": false
     },
     {
       "id": "0665f1ef-b0a8-4d50-a186-467d09e06a64",
@@ -1168,7 +1116,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-04",
-      "age": "20d",
+      "age": "21d",
       "url": "https://applyguy.ai/jobs?company=Twitch&job=0665f1ef-b0a8-4d50-a186-467d09e06a64&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8971865002"
     },
@@ -1180,7 +1128,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-03",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Leidos&job=b3cd644c-f874-40f7-9ec8-533fda433120&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://leidos.wd5.myworkdayjobs.com/external/job/St-Louis-MO/Junior-Software-Developer_R-00198349"
     },
@@ -1192,7 +1140,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-03",
-      "age": "21d",
+      "age": "22d",
       "url": "https://applyguy.ai/jobs?company=Relativity+Space&job=d973421d-1638-4232-b08c-e13f2012a396&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002"
     },
@@ -1204,7 +1152,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-02",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Adobe&job=4c1622d9-988c-41d4-8c1b-adc187b3004d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575"
     },
@@ -1216,7 +1164,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-02",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Blackrock&job=caaabde4-ecf0-49dd-834c-45c1b14e9529&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/NY7---50-Hudson-Yards-New-York/Associate-Data-Engineer--Data-Management---Data-Office_R266266"
     },
@@ -1228,7 +1176,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-02",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=Gelber+Group&job=44edf739-10a6-42bb-be8b-a464b6b0116f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/gelbergroup/jobs/4733502006"
     },
@@ -1240,7 +1188,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-02",
-      "age": "22d",
+      "age": "23d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=dfc2da48-02bf-49c9-aeb7-15ba364d9466&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098"
     },
@@ -1252,7 +1200,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-01",
-      "age": "23d",
+      "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Infleqtion&job=8d559019-e732-4d5f-af02-a3f70a0f7f27&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.workable.com/view/x3eRFgGx3R9oqicKyEJQr9/hybrid-associate-machine-learning-engineer-in-chicago-at-infleqtion"
     },
@@ -1264,7 +1212,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-01",
-      "age": "23d",
+      "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Scout+AI&job=16198577-79af-4cb8-a935-1ccb1fb50011&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e"
     },
@@ -1276,7 +1224,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-12-01",
-      "age": "23d",
+      "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Sparksoft+Corporation&job=4600597b-ee57-4da6-b281-459b934f0f75&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007"
     },
@@ -1288,7 +1236,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-12-01",
-      "age": "23d",
+      "age": "24d",
       "url": "https://applyguy.ai/jobs?company=Verkada&job=5e7ac56d-d505-4dac-8c7e-7b7c37c6a772&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/verkada/jobs/5298961007"
     },
@@ -1300,7 +1248,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-30",
-      "age": "24d",
+      "age": "25d",
       "url": "https://applyguy.ai/jobs?company=Marvell&job=4380e5a9-3511-40cc-8603-e403a8479e06&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2"
     },
@@ -1312,7 +1260,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-30",
-      "age": "24d",
+      "age": "25d",
       "url": "https://applyguy.ai/jobs?company=Meyer+Distributing&job=055e83a6-71fb-4750-b3da-2878925f274f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129"
     },
@@ -1324,7 +1272,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-30",
-      "age": "24d",
+      "age": "25d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=a7db34d9-f7ad-41d3-b0cf-f7376b93efe7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
     },
@@ -1336,7 +1284,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-29",
-      "age": "25d",
+      "age": "26d",
       "url": "https://applyguy.ai/jobs?company=Rivet+Industries&job=8330be4c-1227-4680-a595-b0f146b09768&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df"
     },
@@ -1348,7 +1296,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-27",
-      "age": "27d",
+      "age": "28d",
       "url": "https://applyguy.ai/jobs?company=HireHawk&job=9bb12c0f-6316-4f02-845c-5ad34a9051a0&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.workable.com/view/tYMFUP84Ychfr8o5RbAFJu/associate-software-engineer-(remote)-%7C-united-states-in-portland-at-hirehawk"
     },
@@ -1360,7 +1308,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-26",
-      "age": "28d",
+      "age": "29d",
       "url": "https://applyguy.ai/jobs?company=Scout+AI&job=98f1ca91-f9f6-4eb7-b077-335908258422&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897"
     },
@@ -1372,7 +1320,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-25",
-      "age": "29d",
+      "age": "30d",
       "url": "https://applyguy.ai/jobs?company=GreatWater+360+Auto+Care&job=21b80d3b-cb50-4e7a-b705-0e76c2dfd88c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693401"
     },
@@ -1384,7 +1332,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-25",
-      "age": "29d",
+      "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Parallel+Web+Systems&job=1a7cd59b-e91e-4aec-9e5e-08742896d5fc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c"
     },
@@ -1396,7 +1344,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-25",
-      "age": "29d",
+      "age": "30d",
       "url": "https://applyguy.ai/jobs?company=Usaa&job=f2ed72cf-9812-4b1f-ac4e-36c14a8fe309&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/Plano-Legacy/Software-Engineer-I_R0122824"
     },
@@ -1408,7 +1356,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-24",
-      "age": "30d",
+      "age": "31d",
       "url": "https://applyguy.ai/jobs?company=Freedom+Technology+Solutions+Group&job=3669db57-a8c1-4e28-94db-7b1590b188f9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/freedomconsulting/jobs/5308625007"
     },
@@ -1420,7 +1368,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-24",
-      "age": "30d",
+      "age": "31d",
       "url": "https://applyguy.ai/jobs?company=Serko+Ltd&job=a1c78da4-fce8-4725-b191-652df36558e3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.workable.com/view/vTJBwWgUWVRMoip8Avio3v/hybrid-software-engineer-1-in-california-city-at-serko-ltd"
     },
@@ -1432,7 +1380,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-24",
-      "age": "30d",
+      "age": "31d",
       "url": "https://applyguy.ai/jobs?company=Serko+Ltd&job=c7889160-d9c9-4604-8175-ced1693f4814&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.workable.com/view/2vqUVCvZEt5bwe5x6ZMPiA/hybrid-software-engineer-1-in-washington-at-serko-ltd"
     },
@@ -1444,7 +1392,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-24",
-      "age": "30d",
+      "age": "31d",
       "url": "https://applyguy.ai/jobs?company=Serko+Ltd&job=ec3a9a13-e7d9-4409-b9e5-1ac7971a7d7e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.workable.com/view/tja2RLmDxi4fs9WjwRwRRa/hybrid-software-engineer-1-in-seattle-at-serko-ltd"
     },
@@ -1456,7 +1404,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-24",
-      "age": "30d",
+      "age": "31d",
       "url": "https://applyguy.ai/jobs?company=Tplink&job=60f743b9-bba3-4042-9f87-0b88f27d223d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://tplink.wd503.myworkdayjobs.com/External/job/US-10-Mauchly/XMLNAME-2026-Early-Career-Embedded-Software-Engineer_R26_0000000032"
     },
@@ -1468,7 +1416,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-24",
-      "age": "30d",
+      "age": "31d",
       "url": "https://applyguy.ai/jobs?company=Veeva&job=4b8e85b0-30c8-4b65-9b30-864c1c0f2351&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f"
     },
@@ -1480,7 +1428,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-24",
-      "age": "30d",
+      "age": "31d",
       "url": "https://applyguy.ai/jobs?company=Wurl&job=e36e2e83-f495-4b38-896f-a2d1412844b9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/wurljobs/jobs/4731759006"
     },
@@ -1492,7 +1440,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-23",
-      "age": "31d",
+      "age": "32d",
       "url": "https://applyguy.ai/jobs?company=M1+Technology&job=65a80b58-8c9a-4f2e-82c1-473783fb1bf0&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://m1technology.com/careers?gh_jid=4510473009"
     },
@@ -1504,7 +1452,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-23",
-      "age": "31d",
+      "age": "32d",
       "url": "https://applyguy.ai/jobs?company=webAI&job=50ae72e2-5241-47b4-9731-174150cf6658&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df"
     },
@@ -1516,7 +1464,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-23",
-      "age": "31d",
+      "age": "32d",
       "url": "https://applyguy.ai/jobs?company=Wsrb&job=7b6f6f03-538d-45fd-8a38-42f00d81b36c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://wsrb.bamboohr.com/careers/25"
     },
@@ -1528,7 +1476,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-20",
-      "age": "34d",
+      "age": "35d",
       "url": "https://applyguy.ai/jobs?company=Boeing&job=6df94d00-1750-4239-a87b-a1b23206da47&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tinker-AFB-OK/Entry-Level-Software-Engineer-Test---Verification_JR2026523081"
     },
@@ -1540,7 +1488,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-20",
-      "age": "34d",
+      "age": "35d",
       "url": "https://applyguy.ai/jobs?company=Diversified+Services+Network%2C+Inc.&job=c424b317-8841-4943-8fb8-5755e6c7e0f1&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.workable.com/view/bheEtqKMtY5VuwSB6DU16z/(1121223)-embedded-software-engineer--entry-level-role-in-mossville-at-diversified-services-network%2C-inc."
     },
@@ -1552,7 +1500,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-20",
-      "age": "34d",
+      "age": "35d",
       "url": "https://applyguy.ai/jobs?company=Further+Early+Career+Opportunities&job=95e1d753-5602-4b34-9860-b104a50fc741&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932674002"
     },
@@ -1564,7 +1512,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-19",
-      "age": "35d",
+      "age": "36d",
       "url": "https://www.amazon.jobs/en/jobs/10607758/software-engineer-i-commerce",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10607758/software-engineer-i-commerce",
       "applySupported": false
@@ -1577,7 +1525,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-19",
-      "age": "35d",
+      "age": "36d",
       "url": "https://applyguy.ai/jobs?company=Chewy&job=8b5a3868-1d57-4cce-bd1d-704c52afc648&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://chewy.wd5.myworkdayjobs.com/external/job/Bellevue-WA/Software-Engineer-I_R30985-1"
     },
@@ -1589,7 +1537,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-19",
-      "age": "35d",
+      "age": "36d",
       "url": "https://applyguy.ai/jobs?company=Formlabs&job=ac523264-70e7-47ec-81e1-10910e61986a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093"
     },
@@ -1601,7 +1549,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-19",
-      "age": "35d",
+      "age": "36d",
       "url": "https://applyguy.ai/jobs?company=Specialized&job=9150b6a1-f3a7-467b-91dd-57d9b2d28538&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://specialized.wd5.myworkdayjobs.com/specialized_external_career_site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Data-Engineer_R0012117"
     },
@@ -1613,7 +1561,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-19",
-      "age": "35d",
+      "age": "36d",
       "url": "https://applyguy.ai/jobs?company=Themis+Insight&job=a76d77c4-61f4-4f47-928f-830c1e5e4935&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://themis-insight.breezy.hr/p/95e32cca797f-software-engineer-1-3-data"
     },
@@ -1625,7 +1573,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-18",
-      "age": "36d",
+      "age": "37d",
       "url": "https://www.amazon.jobs/en/jobs/10608848/software-engineer-i",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10608848/software-engineer-i",
       "applySupported": false
@@ -1638,7 +1586,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-18",
-      "age": "36d",
+      "age": "37d",
       "url": "https://applyguy.ai/jobs?company=Kira&job=10d9e5b3-78ca-4963-a9e9-0f988e62e888&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7"
     },
@@ -1650,7 +1598,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-18",
-      "age": "36d",
+      "age": "37d",
       "url": "https://applyguy.ai/jobs?company=Twitch&job=a35acf4e-7070-40d8-b770-773404dcb6bc&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8949388002"
     },
@@ -1662,7 +1610,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-17",
-      "age": "37d",
+      "age": "38d",
       "url": "https://applyguy.ai/jobs?company=AeroVironment&job=e7d3fb39-e76f-4c03-9fbd-a65e5fad28a2&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://avav.wd1.myworkdayjobs.com/avav/job/420-National-Business-Parkway-Jessup-MD/Junior-Software-Engineer_8322"
     },
@@ -1674,7 +1622,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-17",
-      "age": "37d",
+      "age": "38d",
       "url": "https://applyguy.ai/jobs?company=Relativity+Space&job=fe846b19-54fa-445b-90af-9fbdad78f706&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boards.greenhouse.io/relativity/jobs/8949325002?gh_jid=8949325002"
     },
@@ -1686,7 +1634,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-16",
-      "age": "38d",
+      "age": "39d",
       "url": "https://applyguy.ai/jobs?company=PDW&job=97aee489-a02f-4839-9ee1-217382efa6c9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://ats.rippling.com/pdwcareers/jobs/28b02dab-230c-4aee-a89e-5dfebb83c8a5"
     },
@@ -1698,7 +1646,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-16",
-      "age": "38d",
+      "age": "39d",
       "url": "https://applyguy.ai/jobs?company=Peraton&job=aadd820a-b444-4aef-a1e0-f549b64c7472&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-peraton.icims.com/jobs/173645/entry-level-software-engineer---ts-sci-w-poly/job"
     },
@@ -1710,7 +1658,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-16",
-      "age": "38d",
+      "age": "39d",
       "url": "https://applyguy.ai/jobs?company=Pimacounty&job=90fc8bee-671d-40a5-b941-df212b68b7f2&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://pimacounty.wd5.myworkdayjobs.com/pimacareers/job/SUPERIOR-COURT/ITSD---Software-Engineer-I_JR104876"
     },
@@ -1722,7 +1670,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-13",
-      "age": "41d",
+      "age": "42d",
       "url": "https://applyguy.ai/jobs?company=Lemonedge&job=c2dca7ae-ea57-4c3f-9c07-450b1fde9f5c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://lemonedge.bamboohr.com/careers/117"
     },
@@ -1734,7 +1682,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-13",
-      "age": "41d",
+      "age": "42d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=9e0977c6-8bbb-4d4f-aeef-b8fe4a412360&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527"
     },
@@ -1746,7 +1694,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-13",
-      "age": "41d",
+      "age": "42d",
       "url": "https://applyguy.ai/jobs?company=Snc&job=09af8bbe-5702-4e8a-9e20-366dcdd7a657&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031292"
     },
@@ -1758,7 +1706,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-12",
-      "age": "42d",
+      "age": "43d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=48338cd7-8503-4313-a838-515a539dbd06&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-gdms.icims.com/jobs/80580/platform-services-software-engineer-%e2%80%93-entry-level-sign-on-%26-referral-bonus/job"
     },
@@ -1770,7 +1718,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-12",
-      "age": "42d",
+      "age": "43d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=5c2cfe9a-7660-4245-9a93-2a7b637769c8&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-gdms.icims.com/jobs/80580/platform-services-software-engineer-%e2%80%93-entry-level-sign-on-%26-referral-bonus/job"
     },
@@ -1782,7 +1730,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-12",
-      "age": "42d",
+      "age": "43d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=37538e7f-0215-4fdb-9a07-3aeb3dbb7204&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606"
     },
@@ -1794,7 +1742,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-12",
-      "age": "42d",
+      "age": "43d",
       "url": "https://applyguy.ai/jobs?company=Skyryse&job=510ea51b-cfc2-4b43-9bdd-fe198330e266&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/skyryse/jobs/8384242"
     },
@@ -1806,7 +1754,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-12",
-      "age": "42d",
+      "age": "43d",
       "url": "https://applyguy.ai/jobs?company=SpaceX&job=90881b66-7296-41a4-ada0-b15b63deeb8f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002"
     },
@@ -1818,7 +1766,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-11",
-      "age": "43d",
+      "age": "44d",
       "url": "https://www.amazon.jobs/en/jobs/10599912/software-engineer-i-commerce",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10599912/software-engineer-i-commerce",
       "applySupported": false
@@ -1831,7 +1779,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-11",
-      "age": "43d",
+      "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Bask+Health&job=4678eba5-5085-421a-a7a1-9754bd034e87&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.workable.com/view/aAqxSxgnFjA3Lc1h8Cv1dB/remote-software-engineer%2C-early-career-in-united-states-at-bask-health"
     },
@@ -1843,7 +1791,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-11",
-      "age": "43d",
+      "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Boeing&job=7c2897b8-b173-4d85-8909-8460aa62732c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Albuquerque-NM/Associate-Software-Engineer_JR2026528420-1"
     },
@@ -1855,7 +1803,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-11",
-      "age": "43d",
+      "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Salesforce&job=a863da16-1e5b-46e8-b4bc-88eabdb35585&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://salesforce.wd12.myworkdayjobs.com/futureforce_newgradroles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047"
     },
@@ -1867,7 +1815,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-11",
-      "age": "43d",
+      "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Self+Financial&job=cfa01228-4121-42f0-b992-bf3e66010f38&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/selffinancial/jobs/6255478004"
     },
@@ -1879,7 +1827,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-11",
-      "age": "43d",
+      "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=ee3f0358-6828-42c0-9ec0-ead3ad638793&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/a97fe80e-3ff6-427c-8789-2a7480326bc3"
     },
@@ -1891,7 +1839,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-11",
-      "age": "43d",
+      "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=a5ed4e57-761a-4a9a-aa57-195f5e34a11e&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec"
     },
@@ -1903,7 +1851,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-11",
-      "age": "43d",
+      "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=90b3eb49-df8e-4893-afe3-f1962619a22b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/e7cb113f-9656-452c-a214-40241dfc04b0"
     },
@@ -1915,7 +1863,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-11",
-      "age": "43d",
+      "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=889ceb64-5830-4bdf-8897-c70b845ff468&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10"
     },
@@ -1927,7 +1875,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-11",
-      "age": "43d",
+      "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=3393f633-16a3-4821-b1be-6685f10d148f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/2aa92f37-7e2f-4c12-9f2c-1316e1a743a7"
     },
@@ -1939,7 +1887,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-11",
-      "age": "43d",
+      "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=1b060e2d-279a-41f6-9334-ddb024cdb653&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/29917792-e504-4cb5-9e70-9d74212d3b1f"
     },
@@ -1951,7 +1899,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-11",
-      "age": "43d",
+      "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Twitch&job=d5bac415-a69a-41dd-abc5-a83cf87e47b0&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8934067002"
     },
@@ -1963,7 +1911,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-11",
-      "age": "43d",
+      "age": "44d",
       "url": "https://applyguy.ai/jobs?company=Vsg&job=82da0123-c1f2-494c-b030-5a90b7d5d0a1&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://vsg.wd1.myworkdayjobs.com/vsg/job/Tampa-Bay-Lightning/Software-Engineer-I_R1264"
     },
@@ -1975,7 +1923,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-10",
-      "age": "44d",
+      "age": "45d",
       "url": "https://www.amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc",
       "applySupported": false
@@ -1988,7 +1936,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-10",
-      "age": "44d",
+      "age": "45d",
       "url": "https://applyguy.ai/jobs?company=Bakertilly&job=ee29415c-63ca-4210-9f31-ee4e29c9e596&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://bakertilly.wd5.myworkdayjobs.com/btcareers/job/Madison-WI/Associate-Data-Engineer_JR108679"
     },
@@ -2000,7 +1948,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-09",
-      "age": "45d",
+      "age": "46d",
       "url": "https://applyguy.ai/jobs?company=Peraton&job=6f7f05d5-9868-4aad-b082-977fb7e3aa17&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-peraton.icims.com/jobs/173159/junior-software-engineer-%28aws-cloud-services%29/job"
     },
@@ -2012,7 +1960,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-06",
-      "age": "48d",
+      "age": "49d",
       "url": "https://applyguy.ai/jobs?company=ASM&job=1268a5e8-04d3-491c-b50c-0f105c79b9dd&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://www.asm.com/open-vacancies/?gh_jid=5019821101"
     },
@@ -2024,7 +1972,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-06",
-      "age": "48d",
+      "age": "49d",
       "url": "https://applyguy.ai/jobs?company=Chewy&job=718ce13f-44de-48db-b7cb-423d40095cbb&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://chewy.wd5.myworkdayjobs.com/external/job/Boston-MA/Software-Engineer-I--Full-Stack--Promotions_R31442"
     },
@@ -2036,7 +1984,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-06",
-      "age": "48d",
+      "age": "49d",
       "url": "https://applyguy.ai/jobs?company=Jorieai&job=b134a460-6a4d-4ebf-b5f4-93c0fe2402bd&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jorieai.bamboohr.com/careers/165"
     },
@@ -2048,7 +1996,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-05",
-      "age": "49d",
+      "age": "50d",
       "url": "https://applyguy.ai/jobs?company=Cmu&job=e9349f85-f5bc-4da3-912c-12f82f7dd381&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Associate-Software-Engineer_2025315"
     },
@@ -2060,7 +2008,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-05",
-      "age": "49d",
+      "age": "50d",
       "url": "https://applyguy.ai/jobs?company=Priceline&job=add09e27-0922-4568-bc6b-8e50969633fb&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://priceline.wd1.myworkdayjobs.com/priceline/job/New-York/Associate-Software-Engineer_R5911"
     },
@@ -2072,7 +2020,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-05",
-      "age": "49d",
+      "age": "50d",
       "url": "https://applyguy.ai/jobs?company=StubHub&job=59b88b37-788a-4279-a252-1fbe5e72d747&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101"
     },
@@ -2084,7 +2032,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-05",
-      "age": "49d",
+      "age": "50d",
       "url": "https://applyguy.ai/jobs?company=The+Hartford&job=3bcfa991-f4ab-4e6a-baf2-dd8471549654&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Hartford-CT/Associate-Software-Engineer---Tech-Catalyst-Program--All-Locations-_R2627074"
     },
@@ -2096,7 +2044,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-04",
-      "age": "50d",
+      "age": "51d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=28571bdf-0ff9-4260-a4de-35eb36588c60&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d"
     },
@@ -2108,7 +2056,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-03",
-      "age": "51d",
+      "age": "52d",
       "url": "https://applyguy.ai/jobs?company=Maxar&job=f52a01c7-4e0d-408c-9109-5e63c36068bf&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://maxar.wd1.myworkdayjobs.com/vantor/job/Herndon-VA/Junior-Data-Engineer--TS-SCI-_R24862-3"
     },
@@ -2120,7 +2068,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-03",
-      "age": "51d",
+      "age": "52d",
       "url": "https://applyguy.ai/jobs?company=Relx&job=93a9b971-43bb-4614-98a5-f36531806b93&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://relx.wd3.myworkdayjobs.com/risksolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836"
     },
@@ -2132,7 +2080,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-03",
-      "age": "51d",
+      "age": "52d",
       "url": "https://applyguy.ai/jobs?company=SambaNova+Systems&job=c6c15d25-c05d-4aca-b999-c84e2492df48&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004"
     },
@@ -2144,7 +2092,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-11-02",
-      "age": "52d",
+      "age": "53d",
       "url": "https://applyguy.ai/jobs?company=Smartsheet&job=00b0fcb0-c058-4958-a0e5-cef1794061ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheet/jobs/8347710"
     },
@@ -2156,7 +2104,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-11-02",
-      "age": "52d",
+      "age": "53d",
       "url": "https://applyguy.ai/jobs?company=Verkada&job=5898180b-9794-4331-8752-af1325f2592f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/verkada/jobs/5280545007"
     },
@@ -2168,7 +2116,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-10-30",
-      "age": "55d",
+      "age": "56d",
       "url": "https://applyguy.ai/jobs?company=650+Industries%2C+Inc.+%28%22Expo%22%29&job=4e0aa01b-5be5-4ee6-aa06-c7bdf056c578&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://ats.rippling.com/expo/jobs/a5b1330b-7061-4e37-8a2e-7ef1f77ee4aa"
     },
@@ -2180,7 +2128,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-10-30",
-      "age": "55d",
+      "age": "56d",
       "url": "https://applyguy.ai/jobs?company=Built+Technologies&job=d2ae74e3-21ac-4447-8fce-e94faf6dd843&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/getbuilt/jobs/4749545005"
     },
@@ -2192,7 +2140,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-10-30",
-      "age": "55d",
+      "age": "56d",
       "url": "https://applyguy.ai/jobs?company=Handshake&job=ffce5aa9-cea7-4425-8f9d-124d271670e0&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/handshake/c2cea12b-4dba-4782-ac2d-279c6865a4b7"
     },
@@ -2204,7 +2152,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-10-30",
-      "age": "55d",
+      "age": "56d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=aa52da8b-17fe-4d79-b0c1-df51183432f3&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Hardware-Tools-and-Methodology---New-College-Grad-2026_JR2018659"
     },
@@ -2216,7 +2164,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-10-30",
-      "age": "55d",
+      "age": "56d",
       "url": "https://applyguy.ai/jobs?company=Tsc&job=9804d1b2-22d0-4787-a373-cc9e29e0dd3b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Silver-Spring-MD/Software-Engineer-I_JR2898"
     },
@@ -2228,7 +2176,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-10-30",
-      "age": "55d",
+      "age": "56d",
       "url": "https://applyguy.ai/jobs?company=Urban+Science&job=2b9e347e-7ecd-4cf8-a335-7f4a5826d8e9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-urbanscience.icims.com/jobs/5234/associate-software-engineer/job"
     },
@@ -2240,7 +2188,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-10-29",
-      "age": "56d",
+      "age": "57d",
       "url": "https://applyguy.ai/jobs?company=Northwood+Space&job=bdc1aa6e-8d9f-4307-b947-4b701492c2a2&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/northwoodspace/f7b9e8d5-7368-4a54-b445-ff647f12b1b6"
     },
@@ -2252,7 +2200,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-10-29",
-      "age": "56d",
+      "age": "57d",
       "url": "https://applyguy.ai/jobs?company=Tsc&job=27486e1a-f062-44c7-aa01-41299db69665&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896"
     },
@@ -2264,7 +2212,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-10-28",
-      "age": "57d",
+      "age": "58d",
       "url": "https://applyguy.ai/jobs?company=Trane+Technologies&job=3d1f7bf1-3d8d-4976-bca0-3f47e8149ad4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/La-Crosse-Wisconsin/Associate-Engineer_JR-4074-1"
     },
@@ -2276,7 +2224,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-10-27",
-      "age": "58d",
+      "age": "59d",
       "url": "https://applyguy.ai/jobs?company=AeroVironment&job=4757e6f8-ad29-4676-8aad-7192ae611dea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://avav.wd1.myworkdayjobs.com/avav/job/Jessup-MD/Jr-Software-Engineer_9123-1"
     },
@@ -2288,7 +2236,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-10-27",
-      "age": "58d",
+      "age": "59d",
       "url": "https://applyguy.ai/jobs?company=CleanSlate+Technology+Group&job=36d3cf3d-93c5-455f-a6d4-e8c87f7ef910&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4618996"
     },
@@ -2300,7 +2248,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-10-27",
-      "age": "58d",
+      "age": "59d",
       "url": "https://applyguy.ai/jobs?company=RTX&job=20b41755-8545-4e05-81e7-8a55684adb3a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01870923"
     },
@@ -2312,7 +2260,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-10-27",
-      "age": "58d",
+      "age": "59d",
       "url": "https://applyguy.ai/jobs?company=SambaNova+Systems&job=45e417db-aea0-4a87-81d0-3e7c7a7c99ad&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224940004"
     },
@@ -2324,7 +2272,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-10-27",
-      "age": "58d",
+      "age": "59d",
       "url": "https://applyguy.ai/jobs?company=SambaNova+Systems&job=a49412ce-f15c-458f-9a50-bbf1b7521e43&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224938004"
     },
@@ -2336,7 +2284,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-10-27",
-      "age": "58d",
+      "age": "59d",
       "url": "https://applyguy.ai/jobs?company=SLATE&job=86925c06-066a-46f5-9c01-bd2d96b1ef50&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recar.wd108.myworkdayjobs.com/slatecareers/job/Remote/Frontend-SDE-II_JR101148"
     },
@@ -2348,7 +2296,7 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-10-26",
-      "age": "59d",
+      "age": "60d",
       "url": "https://applyguy.ai/jobs?company=Gd+Ais&job=77df92f7-3deb-4824-9bfd-622fa941373c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-gdms.icims.com/jobs/75277/software-engineer-%e2%80%93-entry-level/job"
     },
@@ -2360,7 +2308,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-10-26",
-      "age": "59d",
+      "age": "60d",
       "url": "https://applyguy.ai/jobs?company=Gelber+Group&job=c0240670-2914-4744-9d4a-f93041b84d7c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/gelbergroup/jobs/4724799006"
     },
@@ -2372,21 +2320,9 @@
       "eligibility": "New Grad",
       "matchKind": "explicit",
       "posted": "2026-10-26",
-      "age": "59d",
+      "age": "60d",
       "url": "https://applyguy.ai/jobs?company=General+Dynamics+Mission+Systems&job=2d649494-a474-4364-a37b-02a8624aaaa7&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://careers-gdms.icims.com/jobs/75277/software-engineer-%e2%80%93-entry-level/job"
-    },
-    {
-      "id": "eabc1542-d688-4816-9d9e-06ec8cfadd26",
-      "company": "Hntb",
-      "title": "Returning New Grad Software Engineer I (For Current/Previous HNTB Interns ONLY)",
-      "location": "Tallahassee, FL",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-26",
-      "age": "59d",
-      "url": "https://applyguy.ai/jobs?company=Hntb&job=eabc1542-d688-4816-9d9e-06ec8cfadd26&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://hntb.wd5.myworkdayjobs.com/hntb_university_careers/job/Tallahassee-FL/Returning-New-Grad-Software-Engineer-I--For-Current-Previous-HNTB-Interns-ONLY-_R-32175"
     },
     {
       "id": "2d2e3717-6fe4-479e-bdc6-93e9eaf272d5",
@@ -2396,7 +2332,7 @@
       "eligibility": "Entry Level",
       "matchKind": "entry_level",
       "posted": "2026-10-26",
-      "age": "59d",
+      "age": "60d",
       "url": "https://applyguy.ai/jobs?company=Twitch&job=2d2e3717-6fe4-479e-bdc6-93e9eaf272d5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8917377002"
     }
