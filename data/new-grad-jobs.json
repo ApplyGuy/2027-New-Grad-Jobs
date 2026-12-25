@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:00:07.440Z",
+  "updatedAt": "2026-12-25T17:10:22.651Z",
   "jobs": [
     {
       "id": "14b4fd19-b051-4214-865e-8cc705c150ca",
@@ -2239,18 +2239,6 @@
       "age": "60d",
       "url": "https://applyguy.ai/jobs?company=Gelber+Group&job=c0240670-2914-4744-9d4a-f93041b84d7c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/gelbergroup/jobs/4724799006"
-    },
-    {
-      "id": "2d2e3717-6fe4-479e-bdc6-93e9eaf272d5",
-      "company": "Twitch",
-      "title": "Software Engineer I - Engagement Growth",
-      "location": "San Francisco, CA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-10-26",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Twitch&job=2d2e3717-6fe4-479e-bdc6-93e9eaf272d5&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/twitch/jobs/8917377002"
     }
   ]
 }
