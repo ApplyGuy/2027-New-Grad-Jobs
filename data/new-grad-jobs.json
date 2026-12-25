@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:50:06.467Z",
+  "updatedAt": "2026-12-25T05:05:20.194Z",
   "jobs": [
     {
       "id": "14b4fd19-b051-4214-865e-8cc705c150ca",
@@ -253,18 +253,6 @@
       "age": "4d",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=71eb468f-9388-4742-ba72-bc80d590ae8d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573"
-    },
-    {
-      "id": "abe56957-dab0-4cd8-bfef-24e6bfbf28c9",
-      "company": "RTX",
-      "title": "Software Engineer New Grad (Onsite)",
-      "location": "Annapolis, MD",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-21",
-      "age": "4d",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=abe56957-dab0-4cd8-bfef-24e6bfbf28c9&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343"
     },
     {
       "id": "723a2dac-effc-4799-ab7d-0e91e7f6ec61",
