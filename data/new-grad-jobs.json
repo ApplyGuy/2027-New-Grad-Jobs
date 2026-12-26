@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:20:06.148Z",
+  "updatedAt": "2026-12-26T19:30:06.680Z",
   "jobs": [
     {
       "id": "14b4fd19-b051-4214-865e-8cc705c150ca",
@@ -2155,30 +2155,6 @@
       "age": "59d",
       "url": "https://applyguy.ai/jobs?company=Trane+Technologies&job=3d1f7bf1-3d8d-4976-bca0-3f47e8149ad4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/La-Crosse-Wisconsin/Associate-Engineer_JR-4074-1"
-    },
-    {
-      "id": "45e417db-aea0-4a87-81d0-3e7c7a7c99ad",
-      "company": "SambaNova Systems",
-      "title": "Cloud Platform Engineer - New Grad",
-      "location": "Austin, TX",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-27",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=SambaNova+Systems&job=45e417db-aea0-4a87-81d0-3e7c7a7c99ad&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224940004"
-    },
-    {
-      "id": "a49412ce-f15c-458f-9a50-bbf1b7521e43",
-      "company": "SambaNova Systems",
-      "title": "ML Infrastructure Engineer - New Grad",
-      "location": "Austin, TX",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-10-27",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=SambaNova+Systems&job=a49412ce-f15c-458f-9a50-bbf1b7521e43&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224938004"
     }
   ]
 }
