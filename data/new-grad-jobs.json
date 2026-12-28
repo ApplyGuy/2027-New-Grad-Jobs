@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-28T20:00:06.814Z",
+  "updatedAt": "2026-12-28T20:10:07.125Z",
   "jobs": [
+    {
+      "id": "9bb44d87-df5c-4557-b17e-1e396d0461ec",
+      "company": "Symbotic",
+      "title": "New Grad- Software Engineer, Platform",
+      "location": "USA Wilmington, MA",
+      "eligibility": "New Grad",
+      "matchKind": "explicit",
+      "posted": "2026-12-28",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Symbotic&job=9bb44d87-df5c-4557-b17e-1e396d0461ec&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826"
+    },
     {
       "id": "14b4fd19-b051-4214-865e-8cc705c150ca",
       "company": "Axon",
@@ -313,18 +325,6 @@
       "age": "11d",
       "url": "https://applyguy.ai/jobs?company=PRECISE+SOFTWARE+SOLUTIONS+INCORPORATED&job=9135478d-7902-4989-8082-136442404d7f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4349407"
-    },
-    {
-      "id": "3786e2f3-e029-49a2-aa82-44f6e7809b33",
-      "company": "Symbotic",
-      "title": "New Grad- Software Engineer, Integrated Testing",
-      "location": "USA Wilmington, MA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-17",
-      "age": "11d",
-      "url": "https://applyguy.ai/jobs?company=Symbotic&job=3786e2f3-e029-49a2-aa82-44f6e7809b33&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497"
     },
     {
       "id": "f015b356-11b7-4230-a3c8-8fdc80d413aa",
