@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:30:13.752Z",
+  "updatedAt": "2026-12-28T17:40:21.045Z",
   "jobs": [
     {
       "id": "14b4fd19-b051-4214-865e-8cc705c150ca",
@@ -193,18 +193,6 @@
       "age": "7d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
-    },
-    {
-      "id": "ccd6ade3-16a9-42ca-ab60-dc77ee9c7c6c",
-      "company": "Meow",
-      "title": "Software Engineer - December 2026 Graduates",
-      "location": "New York City, NY",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-21",
-      "age": "7d",
-      "url": "https://applyguy.ai/jobs?company=Meow&job=ccd6ade3-16a9-42ca-ab60-dc77ee9c7c6c&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f"
     },
     {
       "id": "71eb468f-9388-4742-ba72-bc80d590ae8d",
