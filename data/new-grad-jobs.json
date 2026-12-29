@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-29T17:30:04.903Z",
+  "updatedAt": "2026-12-29T17:40:08.053Z",
   "jobs": [
+    {
+      "id": "e7a17e2e-c9ff-4e16-91f6-9851cd8c9e6d",
+      "company": "Swivel",
+      "title": "Junior Software Engineer",
+      "location": "San Antonio, TX",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-12-29",
+      "age": "Today",
+      "url": "https://applyguy.ai/jobs?company=Swivel&job=e7a17e2e-c9ff-4e16-91f6-9851cd8c9e6d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
+      "listingUrl": "https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Junior-Software-Engineer_R0015796"
+    },
     {
       "id": "9bb44d87-df5c-4557-b17e-1e396d0461ec",
       "company": "Symbotic",
@@ -722,18 +734,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
       "applySupported": false
-    },
-    {
-      "id": "c9070d99-61cb-46d2-8871-853011221f8d",
-      "company": "Northwesternmutual",
-      "title": "Associate Software Engineer",
-      "location": "Milwaukee, WI Corporate",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-10",
-      "age": "19d",
-      "url": "https://applyguy.ai/jobs?company=Northwesternmutual&job=c9070d99-61cb-46d2-8871-853011221f8d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Associate-Software-Engineer_JR-46340"
     },
     {
       "id": "95c03244-ec59-4b01-b38a-e1125d4d6fa8",
