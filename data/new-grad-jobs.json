@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:10:06.749Z",
+  "updatedAt": "2026-12-29T00:20:11.653Z",
   "jobs": [
     {
       "id": "9bb44d87-df5c-4557-b17e-1e396d0461ec",
@@ -180,18 +180,6 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Litera&job=c2bf3cf4-34a6-4f17-871d-5165a09e6753&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
-    },
-    {
-      "id": "71eb468f-9388-4742-ba72-bc80d590ae8d",
-      "company": "NVIDIA",
-      "title": "System Software Engineer - New College Grad 2027",
-      "location": "Santa Clara, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-21",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=71eb468f-9388-4742-ba72-bc80d590ae8d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573"
     },
     {
       "id": "723a2dac-effc-4799-ab7d-0e91e7f6ec61",
