@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:50:09.314Z",
+  "updatedAt": "2026-12-30T11:00:09.232Z",
   "jobs": [
     {
       "id": "b1cf20cd-808f-4e91-9b2f-4a3af22203a9",
@@ -108,18 +108,6 @@
       "age": "8d",
       "url": "https://applyguy.ai/jobs?company=Dow&job=f05368f4-f0a2-4ac2-8c5f-82b0b017556a&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://dow.wd1.myworkdayjobs.com/externalcareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479"
-    },
-    {
-      "id": "d37bcef6-cea9-45db-a520-8d3472b5a41b",
-      "company": "Isu",
-      "title": "Software Developer I",
-      "location": "Ames, IA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-22",
-      "age": "8d",
-      "url": "https://applyguy.ai/jobs?company=Isu&job=d37bcef6-cea9-45db-a520-8d3472b5a41b&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://isu.wd1.myworkdayjobs.com/iowastatejobs/job/Ames-IA/Software-Developer-I_R20451"
     },
     {
       "id": "a58a3b3c-1bc0-4f5f-966b-1fa2103caa39",
