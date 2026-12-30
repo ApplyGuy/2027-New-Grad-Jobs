@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:50:20.355Z",
+  "updatedAt": "2026-12-30T21:00:05.901Z",
   "jobs": [
     {
       "id": "b1cf20cd-808f-4e91-9b2f-4a3af22203a9",
@@ -1906,6 +1906,19 @@
       "age": "56d",
       "url": "https://applyguy.ai/jobs?company=Shield&job=28571bdf-0ff9-4260-a4de-35eb36588c60&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d"
+    },
+    {
+      "id": "custom:amazon:8eaec73a03631dc10fc9",
+      "company": "Amazon",
+      "title": "Software Development Engineer I",
+      "location": "Seattle, WA",
+      "eligibility": "Entry Level",
+      "matchKind": "entry_level",
+      "posted": "2026-11-03",
+      "age": "57d",
+      "url": "https://www.amazon.jobs/en/jobs/10595517/software-development-engineer-i",
+      "listingUrl": "https://www.amazon.jobs/en/jobs/10595517/software-development-engineer-i",
+      "applySupported": false
     },
     {
       "id": "f52a01c7-4e0d-408c-9109-5e63c36068bf",
