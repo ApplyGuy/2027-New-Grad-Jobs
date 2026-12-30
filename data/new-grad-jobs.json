@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:10:08.520Z",
+  "updatedAt": "2026-12-30T20:20:04.711Z",
   "jobs": [
     {
       "id": "b1cf20cd-808f-4e91-9b2f-4a3af22203a9",
@@ -795,18 +795,6 @@
       "age": "22d",
       "url": "https://applyguy.ai/jobs?company=GRVTY&job=93962371-407f-483f-8a99-ade6057db7b1&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/grvty/jobs/4540894009"
-    },
-    {
-      "id": "395fb083-2ebe-4a5a-a310-4fa62af2a0a4",
-      "company": "Rocket Lab Corporation",
-      "title": "Flight Software Engineer I",
-      "location": "Littleton, CO",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-12-08",
-      "age": "22d",
-      "url": "https://applyguy.ai/jobs?company=Rocket+Lab+Corporation&job=395fb083-2ebe-4a5a-a310-4fa62af2a0a4&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/rocketlab/jobs/7785980003"
     },
     {
       "id": "9f1699b1-83e1-4234-a1a9-1672e5e85009",
