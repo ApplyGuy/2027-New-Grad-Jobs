@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:00:05.593Z",
+  "updatedAt": "2026-12-30T14:10:16.638Z",
   "jobs": [
     {
       "id": "b1cf20cd-808f-4e91-9b2f-4a3af22203a9",
@@ -24,18 +24,6 @@
       "age": "1d",
       "url": "https://applyguy.ai/jobs?company=Swivel&job=e7a17e2e-c9ff-4e16-91f6-9851cd8c9e6d&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Junior-Software-Engineer_R0015796"
-    },
-    {
-      "id": "9bb44d87-df5c-4557-b17e-1e396d0461ec",
-      "company": "Symbotic",
-      "title": "New Grad- Software Engineer, Platform",
-      "location": "USA Wilmington, MA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-12-28",
-      "age": "2d",
-      "url": "https://applyguy.ai/jobs?company=Symbotic&job=9bb44d87-df5c-4557-b17e-1e396d0461ec&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826"
     },
     {
       "id": "14b4fd19-b051-4214-865e-8cc705c150ca",
