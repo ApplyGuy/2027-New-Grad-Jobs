@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:20:05.101Z",
+  "updatedAt": "2026-12-31T23:30:13.910Z",
   "jobs": [
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
@@ -1907,18 +1907,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10595517/software-development-engineer-i",
       "listingUrl": "https://www.amazon.jobs/en/jobs/10595517/software-development-engineer-i",
       "applySupported": false
-    },
-    {
-      "id": "f52a01c7-4e0d-408c-9109-5e63c36068bf",
-      "company": "Maxar",
-      "title": "Junior Data Engineer (TS/SCI)",
-      "location": "Herndon, VA",
-      "eligibility": "Entry Level",
-      "matchKind": "entry_level",
-      "posted": "2026-11-03",
-      "age": "58d",
-      "url": "https://applyguy.ai/jobs?company=Maxar&job=f52a01c7-4e0d-408c-9109-5e63c36068bf&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://maxar.wd1.myworkdayjobs.com/vantor/job/Herndon-VA/Junior-Data-Engineer--TS-SCI-_R24862-3"
     },
     {
       "id": "93a9b971-43bb-4614-98a5-f36531806b93",
