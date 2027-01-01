@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:40:14.029Z",
+  "updatedAt": "2027-01-01T18:50:16.668Z",
   "jobs": [
     {
       "id": "5de66a6c-838d-48a2-836f-a926b03a75ea",
@@ -1918,18 +1918,6 @@
       "age": "60d",
       "url": "https://applyguy.ai/jobs?company=Smartsheet&job=00b0fcb0-c058-4958-a0e5-cef1794061ea&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
       "listingUrl": "https://job-boards.greenhouse.io/smartsheet/jobs/8347710"
-    },
-    {
-      "id": "5898180b-9794-4331-8752-af1325f2592f",
-      "company": "Verkada",
-      "title": "Backend Software Engineer - University Graduate 2027",
-      "location": "San Mateo, CA",
-      "eligibility": "New Grad",
-      "matchKind": "explicit",
-      "posted": "2026-11-02",
-      "age": "60d",
-      "url": "https://applyguy.ai/jobs?company=Verkada&job=5898180b-9794-4331-8752-af1325f2592f&utm_source=github&utm_medium=listing&utm_campaign=new-grad-jobs",
-      "listingUrl": "https://job-boards.greenhouse.io/verkada/jobs/5280545007"
     }
   ]
 }
